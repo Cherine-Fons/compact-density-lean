@@ -1,0 +1,1310 @@
+[
+  {
+    "file": "Paper2/AcceleratedBranchOutput.lean",
+    "module": "Paper2.AcceleratedBranchOutput",
+    "sha256": "d3c04bc444aceb7637055f798d684f8d747ef29aa09ed67d659874e0a520e12f",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/AcceleratedReplaySolver.lean",
+    "module": "Paper2.AcceleratedReplaySolver",
+    "sha256": "407b9d1c411fe85d791e873886b65b9aa8d5f208fd2ad4dcccfb3379e7b8bcdb",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/ActiveEmpty.lean",
+    "module": "Paper2.ActiveEmpty",
+    "sha256": "efedb7f69d778adef320e402044c41d6d6b236486cb2aab6b6e51139f06e9c43",
+    "public_theorems": 25
+  },
+  {
+    "file": "Paper2/ActiveIndexCertificate.lean",
+    "module": "Paper2.ActiveIndexCertificate",
+    "sha256": "95dfafd9e04328c39cdf93c6d39730c53a752ad0a74a0cea1d205ff1b761e610",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/AggregationCore.lean",
+    "module": "Paper2.AggregationCore",
+    "sha256": "2eae7493a586cacfa1a37ff0919e3f1aa653f974f2d5cca67858d4defee4e725",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/AggregationCost.lean",
+    "module": "Paper2.AggregationCost",
+    "sha256": "4b2244ad2c601bca1bbd54781893cafc2898b22a0693f5b75a378174026d5d48",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/AggregationDensity.lean",
+    "module": "Paper2.AggregationDensity",
+    "sha256": "019cd74836c14a7809bd85b63b448f8418dcee3ce3b4153a6a4ea30ff589c8a6",
+    "public_theorems": 19
+  },
+  {
+    "file": "Paper2/AggregationSortCost.lean",
+    "module": "Paper2.AggregationSortCost",
+    "sha256": "4a52e3a18ed516e943f0d3c275bf6ebaa5309d67e64a65b02f514bfbd14f5403",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/AtomicCombinations.lean",
+    "module": "Paper2.AtomicCombinations",
+    "sha256": "5533f8cdd618e8029928317c65be8fec67ef10247f995d47e1dc37939c2ca21f",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/AtomicCutReduction.lean",
+    "module": "Paper2.AtomicCutReduction",
+    "sha256": "37ed936f851de9df4b105d37143148e92352972967f7910e93c6231be35c37e8",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/AtomicDomains.lean",
+    "module": "Paper2.AtomicDomains",
+    "sha256": "aef94618260332c77eaa725305250e3002fe7b05cdfa1f4544afd251a115b4dc",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/AtomicEnumeration.lean",
+    "module": "Paper2.AtomicEnumeration",
+    "sha256": "525b05407b15d65e71865990e66d0976650f4cec9ff2f882e1f63e58169390c7",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/AtomicFamilies.lean",
+    "module": "Paper2.AtomicFamilies",
+    "sha256": "532907fcef15ccfbbd3d7bd006df886710dc1eab25d09cc0371a6269dc8a20f5",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/AtomicFeasibility.lean",
+    "module": "Paper2.AtomicFeasibility",
+    "sha256": "ded99f9b72ae100ba64229d842494326ebdd41ed7c448afec7d92fa866b46883",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/AtomicReplayCertificate.lean",
+    "module": "Paper2.AtomicReplayCertificate",
+    "sha256": "5c4ebafa7488327a98407570aa9de225f51ebd91ac05096b37f88fe00d860b1a",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/AtomicResidualSolver.lean",
+    "module": "Paper2.AtomicResidualSolver",
+    "sha256": "e281421fd9c104327a725bcb1dff2c4ed1963c175594f67b7d5f5cadb02c110c",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/BinaryIncidence.lean",
+    "module": "Paper2.BinaryIncidence",
+    "sha256": "9979bd899933af67d3a43dbb04dec89fa5af269be80787939a7f0cf4a71fb22a",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/BoundaryCounts.lean",
+    "module": "Paper2.BoundaryCounts",
+    "sha256": "5eec46dcdef12a225dd124807cfe836b08da48135b74ff439f57acc6428d4eae",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/BoundedGeometricWeights.lean",
+    "module": "Paper2.BoundedGeometricWeights",
+    "sha256": "910213b9abf7832ba46587b50847c196dd0723d976a32ec9a1c5005345ec1cf1",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/BranchFuelCost.lean",
+    "module": "Paper2.BranchFuelCost",
+    "sha256": "b0491e57f1df1555f8c498ab9201cd39ee7ed2b27e5b8f656b3a3e764afe738c",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/BranchOptima.lean",
+    "module": "Paper2.BranchOptima",
+    "sha256": "3060236311f349994e28ccd378f3b3224624c975c79ffc9f28ec9162be378b97",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/BranchResidualAggregation.lean",
+    "module": "Paper2.BranchResidualAggregation",
+    "sha256": "f253f348ca078141fd266a8479f89341068041fa1a987135e8e2aaa73f8f191b",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/BranchSizeBounds.lean",
+    "module": "Paper2.BranchSizeBounds",
+    "sha256": "02d99ea392f43b98c855f0c1d646fbe58270a30b4dfafd1c352603b4474179f7",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/BranchSpecificOperationBound.lean",
+    "module": "Paper2.BranchSpecificOperationBound",
+    "sha256": "a1066fe87a2bef41d68bce196dde183f9048032808e8d4b088dd710014e3f12b",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/BranchTransformations.lean",
+    "module": "Paper2.BranchTransformations",
+    "sha256": "c49988508165b6832b4230ed121d4e1f9ae0a940ee6e658d7f82c93772b8883e",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/CachedInitialShore.lean",
+    "module": "Paper2.CachedInitialShore",
+    "sha256": "ac318bd56318ccd217ccae5b63d47dda1a7e325ea1bb084c50e7b32653f306df",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/CachedTrimmedInstance.lean",
+    "module": "Paper2.CachedTrimmedInstance",
+    "sha256": "0277f0701f94c64c38bba619488baa36c7d45e0b6a968453d50ad0ae3b845954",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/CachedUnitWitness.lean",
+    "module": "Paper2.CachedUnitWitness",
+    "sha256": "671696d56f003111f0b4526f1468772d4bbce16b7bf159ee52ccea819cd0f98d",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/CapacityClipping.lean",
+    "module": "Paper2.CapacityClipping",
+    "sha256": "ea14ba0b2a9b95b3bd86d400e833a18c249aed1170a7706665ab117b6311d7a4",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/ClearedResidualBounds.lean",
+    "module": "Paper2.ClearedResidualBounds",
+    "sha256": "79806a1a0af754a9b6c1151f788509bf9b154e7c384241da1d4dd4cb77fc60dd",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/ClearedResidualNetwork.lean",
+    "module": "Paper2.ClearedResidualNetwork",
+    "sha256": "0cd3d313e95dda0189518828482f1df18c7696a7165ab3e13bb321e7b9503e02",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/ClippedIndexEquivalence.lean",
+    "module": "Paper2.ClippedIndexEquivalence",
+    "sha256": "8654e1f031f7aa7ddd23f1d58e50c1503bcec7c52712db68036123bedac0b741",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/ClippingExamples.lean",
+    "module": "Paper2.ClippingExamples",
+    "sha256": "ba2cca1aa14a734a336c31eee0852e19aae0d9a2a7a6a91261d04a924f14ac8b",
+    "public_theorems": 19
+  },
+  {
+    "file": "Paper2/ColoringRelabeling.lean",
+    "module": "Paper2.ColoringRelabeling",
+    "sha256": "960b8b73a217802b914ad35c25516cd1870844757a94cf481857036ca2d25763",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/CompactGraph.lean",
+    "module": "Paper2.CompactGraph",
+    "sha256": "976a4a446e96e680e20010802b55c641edd63cf65a95e610d4acd11329025186",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/CompactInputBitBound.lean",
+    "module": "Paper2.CompactInputBitBound",
+    "sha256": "4684887486e8f8e6c88678f4c4e28fcd4153e722db27fc183566262f7ea66f9d",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/CompleteBranchBitBounds.lean",
+    "module": "Paper2.CompleteBranchBitBounds",
+    "sha256": "c80b030980c2e7877e8b5a9df0c6cba04bd0a0975a2e361fff24c0063c2d4107",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/ConstructionArithmeticBounds.lean",
+    "module": "Paper2.ConstructionArithmeticBounds",
+    "sha256": "afcc6c43b628c5192eab9d8a4e9fa825720928c1a73bb1a619c208f62c6926ec",
+    "public_theorems": 24
+  },
+  {
+    "file": "Paper2/DKNVGeometricBound.lean",
+    "module": "Paper2.DKNVGeometricBound",
+    "sha256": "55e8350c9f02f5b787445207b8179ca59892dda81d0a287ce9924a47055d01e1",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/DKNVPotential.lean",
+    "module": "Paper2.DKNVPotential",
+    "sha256": "390d134f6634d978ca55c69541ed3ff8659d4cabd66b82c282691632a0683d03",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/DKNVRunBridge.lean",
+    "module": "Paper2.DKNVRunBridge",
+    "sha256": "dcd4f2787dd8a84c05bf61896b50d7f335ee38b89d58abd0d859df9ee8cfe130",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/DKNVTernaryPotential.lean",
+    "module": "Paper2.DKNVTernaryPotential",
+    "sha256": "c6583dec0e62b052bf8667e2d9263c65ca5d2a65657f80ca061f2ec397732731",
+    "public_theorems": 17
+  },
+  {
+    "file": "Paper2/DegreeCache.lean",
+    "module": "Paper2.DegreeCache",
+    "sha256": "9f9b5e0f8f483887ea503155bd60b523a2fd96c3de83819bb1fab8bb9301da68",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/DegreeSums.lean",
+    "module": "Paper2.DegreeSums",
+    "sha256": "a53f27c7588611d39b834f680af1fd1ecd6fd41a1db5ebc9b002488565d71ed9",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/EmptyDescriptorCharge.lean",
+    "module": "Paper2.EmptyDescriptorCharge",
+    "sha256": "1433f16e223f0dbaefe54f82c20e6edc890de4997d757efb4cb58f96ab4259c9",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/EndpointAlgebra.lean",
+    "module": "Paper2.EndpointAlgebra",
+    "sha256": "8d92ef4e269f9f78dbf95b5872258429da68b4c9b3be53723b01bc5490f5fc71",
+    "public_theorems": 2
+  },
+  {
+    "file": "Paper2/EndpointCandidates.lean",
+    "module": "Paper2.EndpointCandidates",
+    "sha256": "37e5e7c93cd1e04eb10bd502f176447b66e3684736c720e8a25911f31d6b66b2",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/EndpointOrder.lean",
+    "module": "Paper2.EndpointOrder",
+    "sha256": "ff1d95cadf234ef04cb2902d8a55ac4a3006d7045d7ccf03b82289cba72c712f",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/ExecutableDensityCost.lean",
+    "module": "Paper2.ExecutableDensityCost",
+    "sha256": "d5695c09f776654e11c30d721ab4c3daa84d51e365a92a80247764d5ef6dd9e5",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/ExecutableDensitySolver.lean",
+    "module": "Paper2.ExecutableDensitySolver",
+    "sha256": "8d13f9bd517e97fa7ec48c75f27635fd94cf89659ff6fd54bc0a4b15baf26132",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/ExecutableOutputBits.lean",
+    "module": "Paper2.ExecutableOutputBits",
+    "sha256": "28968698c089fe55da741bad173dd293331dbe42bb0f349ede6e2f6c8756edf7",
+    "public_theorems": 19
+  },
+  {
+    "file": "Paper2/ExecutableResidualOracle.lean",
+    "module": "Paper2.ExecutableResidualOracle",
+    "sha256": "f2dcd6dd19d09659adad37e6cd5c1f9e88c32cbfc97669ac747060e0426c6847",
+    "public_theorems": 2
+  },
+  {
+    "file": "Paper2/ExpandedCopies.lean",
+    "module": "Paper2.ExpandedCopies",
+    "sha256": "8bc23a173235a425397b4dd9e44e83b50a4de7d67e626c86f2d6e4864f4cf2e1",
+    "public_theorems": 33
+  },
+  {
+    "file": "Paper2/ExpandedDensity.lean",
+    "module": "Paper2.ExpandedDensity",
+    "sha256": "a10070d73ca26209c7702541e8582807e880129979ed721b5190d36d4fc4a894",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/ExpandedIndexNormalization.lean",
+    "module": "Paper2.ExpandedIndexNormalization",
+    "sha256": "d32ad2c9fbd5c0c7f2bbb92645409cb885a9499bf18de0353ed79d89f43d03e0",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/FiniteIntegerBoxes.lean",
+    "module": "Paper2.FiniteIntegerBoxes",
+    "sha256": "a5b2c322bc2c123efb85d622c3928fa32cadaee6b04bbf84145327664e990784",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/FiniteSelections.lean",
+    "module": "Paper2.FiniteSelections",
+    "sha256": "ba4344f22a5528d57a2ef53f75b29b18136354544662b49cf7f7ecc153825bfd",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/FiniteVertexEncoding.lean",
+    "module": "Paper2.FiniteVertexEncoding",
+    "sha256": "04eeffcdd72d1318eafa9a26a63f811c9a9054cfcbaee4a6bfbb6d0794d55c92",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/FirstEndpointCost.lean",
+    "module": "Paper2.FirstEndpointCost",
+    "sha256": "ae219a2b5977dc33a880497e2eea460f2ff78c7c778ab1594fff5d712567bbe2",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/FirstEndpointCounts.lean",
+    "module": "Paper2.FirstEndpointCounts",
+    "sha256": "3f779cb165e3d76c054a094871160f80ccecaaed1c36a656f47aeadbbf96ebef",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/FirstEndpointGlobal.lean",
+    "module": "Paper2.FirstEndpointGlobal",
+    "sha256": "3fb9b0b89555b83acd04b6d973e5b22309958587ab7c197a2914bd4905bffa24",
+    "public_theorems": 37
+  },
+  {
+    "file": "Paper2/FirstEndpointMainCertificate.lean",
+    "module": "Paper2.FirstEndpointMainCertificate",
+    "sha256": "a3458c305488f91de18178b464c43a7e6e2e0ad5e48763d0ae6c82c7fc6e471a",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/FirstEndpointSolverCost.lean",
+    "module": "Paper2.FirstEndpointSolverCost",
+    "sha256": "14b86c7adbcb23e584a050e7969e03cd6fd07561e7d244542a5a03a07301eb40",
+    "public_theorems": 25
+  },
+  {
+    "file": "Paper2/FirstIndexDegree.lean",
+    "module": "Paper2.FirstIndexDegree",
+    "sha256": "ade09b8324a3eaa1388b70000caf2e38f579f46b2e9bd5ed5eeb3f16e875236c",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/FirstIndexGeneral.lean",
+    "module": "Paper2.FirstIndexGeneral",
+    "sha256": "cb868f390478b08607305d52f362f4bf916e4b3b4ba6375bd458d2a945ce1d27",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/FirstIndexSolver.lean",
+    "module": "Paper2.FirstIndexSolver",
+    "sha256": "9056f28ca0f95f5d4f3ff21876ac1602b772ebe161afe19667cc4f7f2816abd9",
+    "public_theorems": 20
+  },
+  {
+    "file": "Paper2/FirstPreparedVertex.lean",
+    "module": "Paper2.FirstPreparedVertex",
+    "sha256": "60ad7045c2eb211aeae0f99ca691d9fa3464a2655a597cf836d9366ef131d00e",
+    "public_theorems": 1
+  },
+  {
+    "file": "Paper2/FirstRatioMaximum.lean",
+    "module": "Paper2.FirstRatioMaximum",
+    "sha256": "917c98e27652e761a2ed5eaa3979d7fa361ee357dab60f03f13159e2be3656ec",
+    "public_theorems": 2
+  },
+  {
+    "file": "Paper2/FixedShoreTheorem.lean",
+    "module": "Paper2.FixedShoreTheorem",
+    "sha256": "80ec8bf652711f7e68f4b64859c4c027b995ca85e7f4e61c1db85ebee40b66ff",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/FlowArrayAugmentation.lean",
+    "module": "Paper2.FlowArrayAugmentation",
+    "sha256": "aa01cec5e839f2544745eb68f2ff9d69b0fe27a47283bda914d8ba682c7b1a15",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/FlowArrayPredecessor.lean",
+    "module": "Paper2.FlowArrayPredecessor",
+    "sha256": "232eb8df8968d85edad696ff91a217a6dc7866bc676f9e6abb96fae07d4fd94d",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/FlowAugmentation.lean",
+    "module": "Paper2.FlowAugmentation",
+    "sha256": "3df5d5176252b5409ecaa5a62c0dabbebfb44c055d6322c6ff59808c793aaa70",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/FlowAugmentationCount.lean",
+    "module": "Paper2.FlowAugmentationCount",
+    "sha256": "d0a2c5f5dc80993c5ea1d13f5be8eeb788f4bc9f745af81ed79042aece1a5b9b",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/FlowCriticalArcs.lean",
+    "module": "Paper2.FlowCriticalArcs",
+    "sha256": "717ade52b15a4de4e3d671de8206e10bafc5effdb1aeb6aae470d6bcb9d75f2f",
+    "public_theorems": 20
+  },
+  {
+    "file": "Paper2/FlowCuts.lean",
+    "module": "Paper2.FlowCuts",
+    "sha256": "3d3e1662ddfa7fb54d7de7b696d0ad097fd16d8dfd2a8cf6d05090146a261bf4",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/FlowDistances.lean",
+    "module": "Paper2.FlowDistances",
+    "sha256": "0e1b303349ed830cb7eaf2bc4876a7cce305f220e683c02e7196bb1cd1e1f659",
+    "public_theorems": 23
+  },
+  {
+    "file": "Paper2/FlowEdmondsKarp.lean",
+    "module": "Paper2.FlowEdmondsKarp",
+    "sha256": "22cda33bc5a9b625f76909d1a6c97f3a77a5cf610930e3e270859a4dedb3bde7",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/FlowEdmondsKarpCost.lean",
+    "module": "Paper2.FlowEdmondsKarpCost",
+    "sha256": "566304103f5084894af7be90a9ce9805077aca3e21b5596dc2bc80a7a363ffd0",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/FlowLoopCost.lean",
+    "module": "Paper2.FlowLoopCost",
+    "sha256": "d4bb3ddf8b199969abdfd9a452e75161f7af87ea916dd169f1041b57381c876e",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/FlowMaximumCapacityBits.lean",
+    "module": "Paper2.FlowMaximumCapacityBits",
+    "sha256": "b9bfd5b5fccf285a25f1d52bbef1f2bf93ba0901087f64148655a82c3bf8ddee",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/FlowMoves.lean",
+    "module": "Paper2.FlowMoves",
+    "sha256": "30dfd41bfcc6408020a72587c052bee11a28b5790ed13cc4e06cc47b694ed5da",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/FlowNetwork.lean",
+    "module": "Paper2.FlowNetwork",
+    "sha256": "0e4a3808e5c42b35a37f190b75d5cab668216fe3fe09c82f439e70bb053a4e15",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/FlowPathAugmentation.lean",
+    "module": "Paper2.FlowPathAugmentation",
+    "sha256": "972e69f453a1b2923cf7c5a2da27c55f0214feaba3e6f5388d5189e1a491324a",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/FlowPredecessor.lean",
+    "module": "Paper2.FlowPredecessor",
+    "sha256": "5c9c3fae922cdc7aa20fdbb95e5cb1d6e8a1ae91dfc0adf26d225b630d20c989",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/FlowQueueBFS.lean",
+    "module": "Paper2.FlowQueueBFS",
+    "sha256": "8d2cd549f15f33f9a920131cbe9c70fcb0593c9decc5413c3573e8ae592b0d73",
+    "public_theorems": 24
+  },
+  {
+    "file": "Paper2/FlowQueueCounts.lean",
+    "module": "Paper2.FlowQueueCounts",
+    "sha256": "840b1258f8dd1a99c3da26241ce3b95a01437e10324ded2f1b2e4e8804a0e6c2",
+    "public_theorems": 21
+  },
+  {
+    "file": "Paper2/FlowQueueMachine.lean",
+    "module": "Paper2.FlowQueueMachine",
+    "sha256": "4a093a97c4cbf32e95e7cec77d8933390d9c1ef3b84c9981a29edc13a03b3feb",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/FlowQueueMemory.lean",
+    "module": "Paper2.FlowQueueMemory",
+    "sha256": "e3a24cd5d17dfd659ed5cc763ef1b09f4ed7282ef3859efc540c3f1d54ec1076",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/FlowQueueStorage.lean",
+    "module": "Paper2.FlowQueueStorage",
+    "sha256": "2501c2440b970b533ce80b3a82eadd7a87213461f81033ca9a95b3043b4685f4",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/FlowReachability.lean",
+    "module": "Paper2.FlowReachability",
+    "sha256": "27e10903131a08c66b2bc80c85b40045b25bae1fd2781ac4da70f150ac59f6c8",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/FlowRuntimeBounds.lean",
+    "module": "Paper2.FlowRuntimeBounds",
+    "sha256": "7dee7f3bc0fca3604e69ef05a2d44e62cd684527813271d505dc722779c5fd2d",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/FlowSearchMachine.lean",
+    "module": "Paper2.FlowSearchMachine",
+    "sha256": "350d4dd7bb2d5799c4426f1be926b3ec7a95404239e0f7544b735b32d22fedcb",
+    "public_theorems": 0
+  },
+  {
+    "file": "Paper2/FlowSearchResult.lean",
+    "module": "Paper2.FlowSearchResult",
+    "sha256": "db6d20777838f71db4ea02b68e35b57a1399848a25128b54f12351ca4f394211",
+    "public_theorems": 0
+  },
+  {
+    "file": "Paper2/FlowShortestAugmentation.lean",
+    "module": "Paper2.FlowShortestAugmentation",
+    "sha256": "6d170d8ded53d0dc63b6c095e99ff26d3f1080919515b8955c8df756bc1cce22",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/FlowSolver.lean",
+    "module": "Paper2.FlowSolver",
+    "sha256": "5bc6e0d6b36cf040d9d32066ca5bf9f5ac38ca3ee6400e9827f69ca464e925b1",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/FlowStateBitBounds.lean",
+    "module": "Paper2.FlowStateBitBounds",
+    "sha256": "7883f68fcd112fc47317bc2d5204a81267bf57bdbe2679a785e2f36c6d2e14f3",
+    "public_theorems": 28
+  },
+  {
+    "file": "Paper2/FlowTermination.lean",
+    "module": "Paper2.FlowTermination",
+    "sha256": "70b8874b2174a340a5ea4176b9140f75148a4515a3536b4d035f6179bb0c36c9",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/ForcedContraction.lean",
+    "module": "Paper2.ForcedContraction",
+    "sha256": "85003c6c25a7dfab7eb5d0301b53f00fe42da65e237efc1702c98be616364f17",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/ForcedCutMinimization.lean",
+    "module": "Paper2.ForcedCutMinimization",
+    "sha256": "2eeb28245e5aeb24146dff296761950719b533cde955c3cd2ce0a3ec67354908",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/FractionalColoring.lean",
+    "module": "Paper2.FractionalColoring",
+    "sha256": "a5a08c3fdec5981c4780b99103c71a6b15103bbb4329e9e03797c17537625a17",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/FractionalCoverBounds.lean",
+    "module": "Paper2.FractionalCoverBounds",
+    "sha256": "5f9e7a03f011baf76f19a33c8f2120d04ffef22c0198696aa3ba8d7b66ea7cff",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/FractionalDegree.lean",
+    "module": "Paper2.FractionalDegree",
+    "sha256": "30f5429434f47300ad4ee7d6a85a84bc8847dc575dee387eb714cf8682b8a8dc",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/FractionalIndexCharacterization.lean",
+    "module": "Paper2.FractionalIndexCharacterization",
+    "sha256": "a1838b6689f87dea52a6b99351ddeec857798e3b7cd899f735343963703af625",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/FractionalIteration.lean",
+    "module": "Paper2.FractionalIteration",
+    "sha256": "ac2abf8d70908fd49bcf94878c0a9befe28e2d48abad53d9f98cb47cda090adf",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/FractionalTermination.lean",
+    "module": "Paper2.FractionalTermination",
+    "sha256": "e1f7781f69cb8b87bb3cfc5ec3ef6e64b14a0c344b6c2fe11057af68fef6f61b",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/FractionalWitnesses.lean",
+    "module": "Paper2.FractionalWitnesses",
+    "sha256": "f2b62732d8ef741bd24dba4f0afa955305bebd2cc457637c46ada68dafab6da9",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/FullRankTightSubsystem.lean",
+    "module": "Paper2.FullRankTightSubsystem",
+    "sha256": "ee15e7f9bd792ba2083b57b692156db1c2f8f8c82cf43d8f128532b4c70472ba",
+    "public_theorems": 2
+  },
+  {
+    "file": "Paper2/GRParityReduction.lean",
+    "module": "Paper2.GRParityReduction",
+    "sha256": "7069305863104f25c8ae9cc684f95b2575c69f0bb45e594db76936197e819937",
+    "public_theorems": 59
+  },
+  {
+    "file": "Paper2/GeneralEndpointDifference.lean",
+    "module": "Paper2.GeneralEndpointDifference",
+    "sha256": "3db291dc09a7355d55d3d73566c62d102ea7304dfa34e65f2120554a08970096",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/GeneralIndexBits.lean",
+    "module": "Paper2.GeneralIndexBits",
+    "sha256": "fb4ede1e1e36bd67cfad83bd6a21df63b0e3658533ffb57253a7324ee4d6c145",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/GeneralIndexCost.lean",
+    "module": "Paper2.GeneralIndexCost",
+    "sha256": "87bf2d51ffc8c99c0cc6e34e64c95b6f059d47fb2ba1f4edec0a50f7bab5bfe8",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/GeneralIndexSolver.lean",
+    "module": "Paper2.GeneralIndexSolver",
+    "sha256": "4a7414329dc3e54e8e69b92699bfc50d023bbcd90f940dc591f5369ab9dd609d",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/GeometricPolyhedron.lean",
+    "module": "Paper2.GeometricPolyhedron",
+    "sha256": "38e0c4480d338a0e966409d6b530232d1096a1bd87163c15ca5804490f67efd7",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/GeometricSequence.lean",
+    "module": "Paper2.GeometricSequence",
+    "sha256": "0ccb30492586803ee17a0ff54834b1855776e1bacfdb20dcdb5b319a97bab1a1",
+    "public_theorems": 18
+  },
+  {
+    "file": "Paper2/GlobalBranchReduction.lean",
+    "module": "Paper2.GlobalBranchReduction",
+    "sha256": "e9232a6a455ac3bafd5f1060902d476dd5c00be7eef5bc69412f80254cbf101a",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/GlobalDensity.lean",
+    "module": "Paper2.GlobalDensity",
+    "sha256": "d950945f6deb99d029348b9c352362f8a958de8eb22c72eb081328abb9b76ae0",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/GlobalOutputSpecification.lean",
+    "module": "Paper2.GlobalOutputSpecification",
+    "sha256": "c963bbea4a87449196c8941061c5ea70224604e191f5945246ebf1c4285044ba",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/GlobalSolver.lean",
+    "module": "Paper2.GlobalSolver",
+    "sha256": "4aed0bf01c811aad96d506ff5e6f319e696d01072cb1723d9b30d24260fdd68d",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/GlobalSolverCost.lean",
+    "module": "Paper2.GlobalSolverCost",
+    "sha256": "704671a4180856defb03736533f9b4a9a0cca487e76ed1368ad5c0dc4b8db936",
+    "public_theorems": 38
+  },
+  {
+    "file": "Paper2/GraphEndpointReduction.lean",
+    "module": "Paper2.GraphEndpointReduction",
+    "sha256": "d6675cb3409d9c3ef3f23b0934715160ee9a364a7cb9c652fdfa6571382c41e5",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/GraphIntegerBridge.lean",
+    "module": "Paper2.GraphIntegerBridge",
+    "sha256": "5691aa58c01560475f0c5c2ae2dc553c8539a118a37d6f025358f7a2d77ef998",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/H2Witness.lean",
+    "module": "Paper2.H2Witness",
+    "sha256": "841928343ccf689549c2202f52d9eb788e95fe7747d2b6348820d11bd2c4a500",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/H2WitnessCost.lean",
+    "module": "Paper2.H2WitnessCost",
+    "sha256": "9488d4c64ff586f6946caeb8f780ddeea4c68ae1ef44d0d8127374203e67990f",
+    "public_theorems": 20
+  },
+  {
+    "file": "Paper2/IndexDegreeSolver.lean",
+    "module": "Paper2.IndexDegreeSolver",
+    "sha256": "7ac54a5ddd03eddc7907bd17d8bf2cc61f0ab45edf6225bdd5974d2f98f9a1b1",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/IndexFormulaSolver.lean",
+    "module": "Paper2.IndexFormulaSolver",
+    "sha256": "2e62a36bf9c93fff2d2a571400468dbd95c5acb4c2b72ece18ae42791c0a539b",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/IndexNormalization.lean",
+    "module": "Paper2.IndexNormalization",
+    "sha256": "948044d9de87a3c2d5413d551410d40f5a21a381fdd94a1a16218e78b3225ba0",
+    "public_theorems": 25
+  },
+  {
+    "file": "Paper2/IndexOperationBound.lean",
+    "module": "Paper2.IndexOperationBound",
+    "sha256": "22a16555cdc9103585ee34001aae32f51e3c46d2a921157b31aa9b4b74bd90b2",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/IndexOutputBits.lean",
+    "module": "Paper2.IndexOutputBits",
+    "sha256": "29806d275d97a056798b99a7346fd0f698a437f2b030b2d4d3f3be94b1688dc3",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/InitialUnitWitness.lean",
+    "module": "Paper2.InitialUnitWitness",
+    "sha256": "d80ab8a11a606890e25bae7175db6974631e239d18e190b6c2d202813fce42d6",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/IntegerBoundaryCounts.lean",
+    "module": "Paper2.IntegerBoundaryCounts",
+    "sha256": "b64d052442c826706405eaed01add8c5524ded6ce94c755d7d85365d8cebb3e7",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/IntegerDependenceBound.lean",
+    "module": "Paper2.IntegerDependenceBound",
+    "sha256": "760df1668f1fc6fbd980414fa0b7d7c893ded27d7efdaf6f814538e23566c185",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/IntegerImageCollision.lean",
+    "module": "Paper2.IntegerImageCollision",
+    "sha256": "8b8eba28a03ee601d6731a00ca65b17fb9b63069e658abac0df5075dcbafb390",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/IntegerMinimization.lean",
+    "module": "Paper2.IntegerMinimization",
+    "sha256": "a7f692144c3f3310e0afe123b3e2ca6dd537c3e79c1c5ced5970ea6d7d33c889",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/IntermediateArithmeticBounds.lean",
+    "module": "Paper2.IntermediateArithmeticBounds",
+    "sha256": "bf0ccb70b362836d627bdfb7c63c92355e8d38d1b159315b0a3a82985c2797a9",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/IsolateRemoval.lean",
+    "module": "Paper2.IsolateRemoval",
+    "sha256": "59d38351ce3c62d4bc64223d0ba0b5b85c07b8e1878adf2c869f7f7dde432bec",
+    "public_theorems": 19
+  },
+  {
+    "file": "Paper2/MainCertificate.lean",
+    "module": "Paper2.MainCertificate",
+    "sha256": "0940d63503e22dff9f482b90049c009c9f2bb873a7fc2ba4e0471bf86f6a6903",
+    "public_theorems": 1
+  },
+  {
+    "file": "Paper2/MainOperationBound.lean",
+    "module": "Paper2.MainOperationBound",
+    "sha256": "85a19542f952e5168a62d320fcee3b1b44b3ca5fa92c45bbc1e60c4642ee407c",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/ManuscriptBitMeasure.lean",
+    "module": "Paper2.ManuscriptBitMeasure",
+    "sha256": "51e0381fa19ddc2e45b3ebd27c14ab3a27f619a1c095b78e221b603d394d03ef",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/MatchingDensitySolver.lean",
+    "module": "Paper2.MatchingDensitySolver",
+    "sha256": "45bfa45eed3147d8b1029bf31a49946d450e6f686229edf5e9692f21d8fcc8ef",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/MatchingIndexSolver.lean",
+    "module": "Paper2.MatchingIndexSolver",
+    "sha256": "6f4e94fa328ab547f21c8771d9d75e0bd75ba86dfe50ab93fed439b61a5f2a00",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/MatchingInitializer.lean",
+    "module": "Paper2.MatchingInitializer",
+    "sha256": "d82dff744f13f7c8343c4fd66209e36deb9fd895b1b5e80241060c2cc8ac6506",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/MatchingPolytopeBoundary.lean",
+    "module": "Paper2.MatchingPolytopeBoundary",
+    "sha256": "4a91e116a08eb16eb5c587650e89179336b14fa666d5ffb791e509e3e27d6724",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/MatchingSeed.lean",
+    "module": "Paper2.MatchingSeed",
+    "sha256": "58ed5bf7c88530f6a0609edd12a416c9b6c457126a20441ea69cb89531acd7a5",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/MatchingShoreBounds.lean",
+    "module": "Paper2.MatchingShoreBounds",
+    "sha256": "62278b93302801b7eb28579299e225a54c47f3771877aa1c80a1ad0c8e9a54a2",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/MatchingWitnessTransport.lean",
+    "module": "Paper2.MatchingWitnessTransport",
+    "sha256": "d43a82e15a84aa75c2ce909e7ffe759edd51f55d373a0f1012fffae0ed207808",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/OracleAtomEnumerationCost.lean",
+    "module": "Paper2.OracleAtomEnumerationCost",
+    "sha256": "a973018fa005f02cd45f7cdc1dd7f2c5eda0347058b036420eae84670875fefd",
+    "public_theorems": 22
+  },
+  {
+    "file": "Paper2/OracleAtomicConstructionCost.lean",
+    "module": "Paper2.OracleAtomicConstructionCost",
+    "sha256": "a034a17d9b67ae2a00fcc7af2178369f2780e52a57ed1782966dc7967c6b8813",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/OracleAtomicCost.lean",
+    "module": "Paper2.OracleAtomicCost",
+    "sha256": "b715a7e9c332593ff13be5e1f055a09f0efe1e0897c59294c33ad80226654287",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/OracleBitBounds.lean",
+    "module": "Paper2.OracleBitBounds",
+    "sha256": "b6a8774f256c51a0971801edea31eeace37e78efe43bee418506753b290348d4",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/OracleBranchCost.lean",
+    "module": "Paper2.OracleBranchCost",
+    "sha256": "359808f2339e44c2b1dabae50b306e815b488957bdd6245255566cf348e61303",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/OracleBranchSelectionCost.lean",
+    "module": "Paper2.OracleBranchSelectionCost",
+    "sha256": "1d1dd998f784e1c4afb16c40d9a2b5475f281444207babd237856bbb4afbb348",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/OracleForcedCost.lean",
+    "module": "Paper2.OracleForcedCost",
+    "sha256": "a30d4ec33f58d4e86e1c209ce75d041764170df0f4ab8c1629d3778cf1f087de",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/OracleIntegerBounds.lean",
+    "module": "Paper2.OracleIntegerBounds",
+    "sha256": "0f37db0f30a2320f2aedca007e2656bc6a5e9b4b83604d2950c850d2b0b902cb",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/OracleOperationCost.lean",
+    "module": "Paper2.OracleOperationCost",
+    "sha256": "2f8252d3122366c2c30cc58c257cac2f051a4ea50e8098a365eff9236b61e81a",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/OracleParityCost.lean",
+    "module": "Paper2.OracleParityCost",
+    "sha256": "19d20586cad6c4d6ae21a673f886aa9db973bc06f567d30ea60ee87faccfd77b",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/OraclePolynomialBound.lean",
+    "module": "Paper2.OraclePolynomialBound",
+    "sha256": "cf66bc0163c49f559131346386ec487ceb733fb0c1d50eb9a3fade877db71954",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/OracleScalarCost.lean",
+    "module": "Paper2.OracleScalarCost",
+    "sha256": "5fd466eedb96d6cb5a0ae5c7267e2be5a63622e1d9bd5469d38923b7a7b1882d",
+    "public_theorems": 18
+  },
+  {
+    "file": "Paper2/OracleSelectionCost.lean",
+    "module": "Paper2.OracleSelectionCost",
+    "sha256": "db0e57fbdcc60fc538a95f5012a03e46e049772d2699032a4123aeac05bf36b6",
+    "public_theorems": 17
+  },
+  {
+    "file": "Paper2/OracleTerminalCost.lean",
+    "module": "Paper2.OracleTerminalCost",
+    "sha256": "59d776258fe10e160d87f5d22447adaf08563b20baf0db8cea2620e1839cecde",
+    "public_theorems": 21
+  },
+  {
+    "file": "Paper2/OutputBitBounds.lean",
+    "module": "Paper2.OutputBitBounds",
+    "sha256": "5b9fe9b5959626c9584b3e5589d920a945521e3ccb773441ca66aef2f0a3576a",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/OutputContract.lean",
+    "module": "Paper2.OutputContract",
+    "sha256": "599cce1f893a994c9a1f8fa5e2da96073574846cf843f84511c8b908db64b04b",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/ParameterBitBounds.lean",
+    "module": "Paper2.ParameterBitBounds",
+    "sha256": "29e46a3bf6126a46dfcd1dc7e5bb1b3176f71b27000d559f13a7a6357d2e4096",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/ParityContraction.lean",
+    "module": "Paper2.ParityContraction",
+    "sha256": "8ca3e6a14da2508b13ca0f549dd969eca9e34d2214ab26691f51121c11b0bd6d",
+    "public_theorems": 17
+  },
+  {
+    "file": "Paper2/ParityCutSolver.lean",
+    "module": "Paper2.ParityCutSolver",
+    "sha256": "37b810f9dceb4b8a60bfa0f60f7b2455c240053f52bc9e55c64ae6e21b617f1d",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/ParityEndpoints.lean",
+    "module": "Paper2.ParityEndpoints",
+    "sha256": "f3af177985659e661a291053f02a38a5a1c9452dfd7a114dc9d8158df18997ba",
+    "public_theorems": 17
+  },
+  {
+    "file": "Paper2/PreparedInputBits.lean",
+    "module": "Paper2.PreparedInputBits",
+    "sha256": "0a80ce9fd9dc5fd61da8629393dadb734e02b72f64e2f35c55bdcbafa5df97bc",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/RationalPolyhedralFace.lean",
+    "module": "Paper2.RationalPolyhedralFace",
+    "sha256": "561a6c66410f6e66e73b3765112d0530756dac6fe539e5075815684010473217",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/RationalRowBasis.lean",
+    "module": "Paper2.RationalRowBasis",
+    "sha256": "45ead84a3e5bd788315b9afb7a4925ab87b069fbc77a0749e49dccf52831e858",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/ReplayAtomicCost.lean",
+    "module": "Paper2.ReplayAtomicCost",
+    "sha256": "080c11ff1cf1e1aff02239f85639a4a31c1642389f41308dcb2a9645b0a6614c",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/ReplayBranchCost.lean",
+    "module": "Paper2.ReplayBranchCost",
+    "sha256": "3f122e8eb542f290ccf92fe62eec27afabdfdb84e568422b4588c3a3db9db50c",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/ReplayCutRecoveryCost.lean",
+    "module": "Paper2.ReplayCutRecoveryCost",
+    "sha256": "e7c140e49955de382c42a36ebde45032d18097f5e3d2a29d7f8d2b2ff9f6342d",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/ReplayEligibilityCost.lean",
+    "module": "Paper2.ReplayEligibilityCost",
+    "sha256": "831dc14f6a8173c06e26246df955f8f8199bcb73132733b11fb40f0780995489",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/ResidualNetwork.lean",
+    "module": "Paper2.ResidualNetwork",
+    "sha256": "579c23f04be612a21f1f81326f34d052dfc6733496c4a86d413783b8fee38309",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/ResidualSearch.lean",
+    "module": "Paper2.ResidualSearch",
+    "sha256": "af3edcfabaf9dd4cc5c08a2448fefa339de4004d89376279fab41306a4738672",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/ShoreCapacity.lean",
+    "module": "Paper2.ShoreCapacity",
+    "sha256": "6d328d9d9f0f23efdb3d20de50fc744ccb835d51d135d33a174d077a61e03f03",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/SignRouting.lean",
+    "module": "Paper2.SignRouting",
+    "sha256": "8c78e6c04bae019be18a0a6dd59eafb3a9b4dd0be9d61b591372f6fbf0ca9973",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/SingletonSeedOrder.lean",
+    "module": "Paper2.SingletonSeedOrder",
+    "sha256": "4bc01434814c8585e6a37553da188878278ea47b3dad8b96f9ac75a69c7cda9f",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/SpecializedFractional.lean",
+    "module": "Paper2.SpecializedFractional",
+    "sha256": "d69ce23a9465be4a483825aa38b42d978decef2115a3c146076141dc6abb6814",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/StandardBitBounds.lean",
+    "module": "Paper2.StandardBitBounds",
+    "sha256": "d6b1a73ab6ccb235b7fcf163769b1d274e6d9bb7bcf3cef5cabea3eae6ab1c8d",
+    "public_theorems": 15
+  },
+  {
+    "file": "Paper2/StandardBranchCertificate.lean",
+    "module": "Paper2.StandardBranchCertificate",
+    "sha256": "77d6312ed2abd40af4637070bf0e762638ec5b594a38e4252d00b14dc590d090",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/StandardBranchFuel.lean",
+    "module": "Paper2.StandardBranchFuel",
+    "sha256": "61ef74ef8a6f4c53f268e1ef21d07ab741accb33aaed62a21cc1bda716df756e",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/StandardBranchRAM.lean",
+    "module": "Paper2.StandardBranchRAM",
+    "sha256": "9831a81edad4dbf4e7d0ee14b45ccf90fb5895c64967bbec1715bbc10d1e7350",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/StandardControlBits.lean",
+    "module": "Paper2.StandardControlBits",
+    "sha256": "b19f3470b94794a570a486056e88cf9a273ceedf261a5750a50ea60867d91972",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/StandardFlowBitBounds.lean",
+    "module": "Paper2.StandardFlowBitBounds",
+    "sha256": "28b38b8aad74c7db1fde1bbf20ce6cbd343638630c8aefc05805d9f0b37ea60b",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/StandardIteration.lean",
+    "module": "Paper2.StandardIteration",
+    "sha256": "57bff493d7acc097433b272609be6051876dcde7c8ecb05595c5f9e7a81d14ee",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/StandardOracleBits.lean",
+    "module": "Paper2.StandardOracleBits",
+    "sha256": "d9010d9313b6bd08d8389a23afd513d9d9db419baf6102e0a7b85256ba5e0136",
+    "public_theorems": 10
+  },
+  {
+    "file": "Paper2/StandardReversal.lean",
+    "module": "Paper2.StandardReversal",
+    "sha256": "205053590528e4e4a7cfed7c1d610efe1aca3f98b2fbc7d76e753a8b7df9095b",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/StandardRunTrace.lean",
+    "module": "Paper2.StandardRunTrace",
+    "sha256": "61799ee2442bcc18a7ab7c877938e09dd496cd6cdd64c86a6ad35ea85de7fac6",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/StandardStoredLoop.lean",
+    "module": "Paper2.StandardStoredLoop",
+    "sha256": "7ac5343da72ca266764e3b66b031959a959333ab2fd3eb944b88983705d2bbca",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/StandardStrongSolver.lean",
+    "module": "Paper2.StandardStrongSolver",
+    "sha256": "b59085b3e45e3f0d4697d81f601d35308544ff85d21bb2e6666a5f6f7b18e509",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/StoredBranchIteration.lean",
+    "module": "Paper2.StoredBranchIteration",
+    "sha256": "d2511eeb1a572d15023c9c8180d36a0fcee0f88c3a46ad8554e31a727fd42330",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/StoredBranchLoop.lean",
+    "module": "Paper2.StoredBranchLoop",
+    "sha256": "dd136abbed195a1c67645a748dc97697b4d8b8bd7fabd1c2ff0e217cd72c020d",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/StoredDKNVBridge.lean",
+    "module": "Paper2.StoredDKNVBridge",
+    "sha256": "921dff433f6d3a7e1843fb21bad6d02fbf903feb1dac09615f9813a0caa0cedb",
+    "public_theorems": 3
+  },
+  {
+    "file": "Paper2/StoredDensityMainBound.lean",
+    "module": "Paper2.StoredDensityMainBound",
+    "sha256": "787dc510d62540d1741baf0f2541c542b34d6c247ea0bd465d5e50f3096c79b7",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/StoredDensitySolverCost.lean",
+    "module": "Paper2.StoredDensitySolverCost",
+    "sha256": "51eddcd7b84fc023c4b438a677cc7a58bfa5cbc411b3d8cc6b4db71c0439768d",
+    "public_theorems": 21
+  },
+  {
+    "file": "Paper2/StoredExecutionBounds.lean",
+    "module": "Paper2.StoredExecutionBounds",
+    "sha256": "c9514f23ae9801ec77df74761f8d943d54037dc3b178cb57b3fa47fb5068393a",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/StoredRunTrace.lean",
+    "module": "Paper2.StoredRunTrace",
+    "sha256": "10ee0ec30e770fdc627b262a5ad48a97c515eba752d5b212f090acf6784f0c63",
+    "public_theorems": 6
+  },
+  {
+    "file": "Paper2/StoredShoreBitBounds.lean",
+    "module": "Paper2.StoredShoreBitBounds",
+    "sha256": "52b7f0fae1fe6e005b5f91cb27f864ae01abd688b311ebca908c48d377b56369",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/StoredShoreCost.lean",
+    "module": "Paper2.StoredShoreCost",
+    "sha256": "6878e1c1346ac522062d85d7efc96018445ea6abb074ef5353061384bb6f29a9",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/StoredWitnessReconstruction.lean",
+    "module": "Paper2.StoredWitnessReconstruction",
+    "sha256": "b4bd8748c2f606c14ccc8fc759be17b191fcacf6f1c37714d6e4ab02db814a27",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/StrongBranchComplexity.lean",
+    "module": "Paper2.StrongBranchComplexity",
+    "sha256": "34ac5f8ac025f2496cae7cf87622b10815b7e3ca8aa60172acbdfddca54bf5df",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/StrongBranchRAM.lean",
+    "module": "Paper2.StrongBranchRAM",
+    "sha256": "0494813beae84ce81b2f91c534870d24e0ae27746abd6f480294d8eef924d2ab",
+    "public_theorems": 9
+  },
+  {
+    "file": "Paper2/StrongBranchSolver.lean",
+    "module": "Paper2.StrongBranchSolver",
+    "sha256": "f2e50648b0928b07e336e75aa6b1cfb2abc5141974dd9dd067c579f393142a67",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/TrimCache.lean",
+    "module": "Paper2.TrimCache",
+    "sha256": "7b25e3775935d5b259e8752fb79a788f40c4f088b6406d6d500b918147fbe96d",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/TrimIntermediateBits.lean",
+    "module": "Paper2.TrimIntermediateBits",
+    "sha256": "e339a0727c6efb30af0e1960ca294ba457d3966277542dfd31942585cdadfb67",
+    "public_theorems": 14
+  },
+  {
+    "file": "Paper2/TrimPreprocessingCost.lean",
+    "module": "Paper2.TrimPreprocessingCost",
+    "sha256": "e8fb3aee1899a62d0da4d97a7ab84f013b99c9090e28bb85c6659661f80eeef3",
+    "public_theorems": 16
+  },
+  {
+    "file": "Paper2/TutteSubdivision.lean",
+    "module": "Paper2.TutteSubdivision",
+    "sha256": "ec7110b6b6775ab08250ce197058ed82405433ab04c5d9ff45573a80a03f4a25",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/UnitWitness.lean",
+    "module": "Paper2.UnitWitness",
+    "sha256": "334f5e140f7a00d6715b05d8cca0f0c52b0a49a11d02794725016a07ca7ff739",
+    "public_theorems": 12
+  },
+  {
+    "file": "Paper2/UnitWitnessCost.lean",
+    "module": "Paper2.UnitWitnessCost",
+    "sha256": "747bcffa1c816e63b569c00e21f2e28407c193a1bd5589b3b2fc3c73fec1f3b4",
+    "public_theorems": 25
+  },
+  {
+    "file": "Paper2/UnreducedParameters.lean",
+    "module": "Paper2.UnreducedParameters",
+    "sha256": "ab48bb1197b8cf5f1fa066de44a6a867291e453cd115ef22f7dd645e56303b41",
+    "public_theorems": 7
+  },
+  {
+    "file": "Paper2/WYZBilinear.lean",
+    "module": "Paper2.WYZBilinear",
+    "sha256": "6f79ca4d110b4e20bdbd3bf71d285ce9c7ff83905ce1622fce0118254a5e8eac",
+    "public_theorems": 13
+  },
+  {
+    "file": "Paper2/WYZProgress.lean",
+    "module": "Paper2.WYZProgress",
+    "sha256": "429926da87f0e416d5801eb40c6584441c21bd2d0c5dd1239a9dee49c26fb38f",
+    "public_theorems": 5
+  },
+  {
+    "file": "Paper2/WYZRunBound.lean",
+    "module": "Paper2.WYZRunBound",
+    "sha256": "d6ee9661a06ba1c13ca603ec2e168c56dac7db2317b966bc6b6dde7b7198a9db",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/WholeClassDomain.lean",
+    "module": "Paper2.WholeClassDomain",
+    "sha256": "c4eea9cb6e3b90506ef63db8817dc823db819ec1c27b1571243d6aa75ae3be3b",
+    "public_theorems": 21
+  },
+  {
+    "file": "Paper2/WholeClassEncoding.lean",
+    "module": "Paper2.WholeClassEncoding",
+    "sha256": "63215de63ba533a9afacb34dae950c7a760a151df8d231b1a99ac3d5c0d20b82",
+    "public_theorems": 8
+  },
+  {
+    "file": "Paper2/WholeClassIndex.lean",
+    "module": "Paper2.WholeClassIndex",
+    "sha256": "b928e5e5938df2db4d462d2dc9b9db8a9b022dcbdbb7c44d9f45cf89e9aac394",
+    "public_theorems": 11
+  },
+  {
+    "file": "Paper2/WholeClassRadialConstraints.lean",
+    "module": "Paper2.WholeClassRadialConstraints",
+    "sha256": "d0bdedba07d4fec18c5719ed691f5720b1e9692180f2fd28390b8a14aceaba30",
+    "public_theorems": 4
+  },
+  {
+    "file": "Paper2/WholeClassResidual.lean",
+    "module": "Paper2.WholeClassResidual",
+    "sha256": "425a0818b96b9c0e1d017830e22dbc1691cd1d7edb36f547dfc013c0fc41b6c4",
+    "public_theorems": 14
+  }
+]
