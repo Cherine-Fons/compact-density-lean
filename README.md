@@ -25,4 +25,3 @@ bash scripts/verify.sh
 
 The script inventories the public theorem declarations, rebuilds the library, checks each proof module with warnings treated as errors, audits theorem signatures and axioms, and runs the regression checks. It accepts only `propext`, `Classical.choice`, and `Quot.sound` in the reported axiom dependencies. After a successful run, `evidence/release14/receipt.json` contains the command exit codes, source digests and log digests. For version 0.14.0, the expected counts are 218 proof modules and 2,277 public theorems.
 
-### Acknowledgments
