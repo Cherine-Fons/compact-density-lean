@@ -1,5 +1,7 @@
 # Modified set-pair density under compact multiplicities
 
+[![Lean verification](https://github.com/Cherine-Fons/compact-density-lean/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Cherine-Fons/compact-density-lean/actions/workflows/verify.yml)
+
 This Lean 4 project formalizes the compact-input algorithm for modified set-pair density. For an active instance, `Paper2.MatchingSeed.counted_density_solver_certificate` proves that the solver's returned fraction equals the global optimum. The same theorem certifies the output, bounds the bit lengths of the returned fraction and witness, and bounds the number of charged operations in terms of the number of vertices and support edges.
 
 ## Proof entry points
