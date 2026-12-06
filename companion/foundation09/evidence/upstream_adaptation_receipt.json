@@ -1,0 +1,62 @@
+{
+  "modules": [
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+      "upstream_sha256": "f37751206cb2f7167b1854db7811fc7bd907f8f83aa75218312e1dddc5c32941",
+      "compiled_sha256": "f37751206cb2f7167b1854db7811fc7bd907f8f83aa75218312e1dddc5c32941",
+      "only_import_block_changed": false,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+      "upstream_sha256": "3a28764c1966ccc751e4eb099e6a6a68eaaa005bc5c6a5c0ad13ae88bf053fa4",
+      "compiled_sha256": "3a28764c1966ccc751e4eb099e6a6a68eaaa005bc5c6a5c0ad13ae88bf053fa4",
+      "only_import_block_changed": false,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+      "upstream_sha256": "28b7fd71a7acd298b43c43cb807753154df34dbd76f6643164a5559ecf9527fd",
+      "compiled_sha256": "b9220be57bfac7f424748659c6e88773849240c3b4a3c61fc2e875422c540f1b",
+      "only_import_block_changed": true,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+      "upstream_sha256": "15b5180aad0855b93f08f96d8cead08118e4a98297babbc4314ba8f179a3c460",
+      "compiled_sha256": "15b5180aad0855b93f08f96d8cead08118e4a98297babbc4314ba8f179a3c460",
+      "only_import_block_changed": false,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+      "upstream_sha256": "8cde428e73b9b190904b6cf67de19388b9d740018ea62d2b3e62a22054a3e3b3",
+      "compiled_sha256": "8cde428e73b9b190904b6cf67de19388b9d740018ea62d2b3e62a22054a3e3b3",
+      "only_import_block_changed": false,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Basic",
+      "upstream_sha256": "528b673bfb850559ceb0a7a50dd686f6a44af7749d3c8c65277aaeb544873949",
+      "compiled_sha256": "528b673bfb850559ceb0a7a50dd686f6a44af7749d3c8c65277aaeb544873949",
+      "only_import_block_changed": false,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+      "upstream_sha256": "a206802c6ec05ac4aa3a1ae56501fdaff066ce1785939c4f5a2f683ad3d59b81",
+      "compiled_sha256": "cf2991243686e86a58b838b3cfd8ad53343c7bf2e35c739e73faf0396661178a",
+      "only_import_block_changed": true,
+      "nonimport_body_byte_identical": true
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Model",
+      "upstream_sha256": "c9095f6b8163648a63eeadb4b10ce2ac8606d319c2677215aede639d1bab4caa",
+      "compiled_sha256": "ac4155aa8a62457f0cd97b1f979ad8ccb9791b4ede57d6851af431864c6a89fc",
+      "only_import_block_changed": true,
+      "nonimport_body_byte_identical": true
+    }
+  ],
+  "changed_import_blocks": 3,
+  "all_nonimport_bodies_byte_identical": true
+}

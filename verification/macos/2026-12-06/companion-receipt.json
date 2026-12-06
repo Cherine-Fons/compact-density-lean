@@ -1,0 +1,1968 @@
+{
+  "release": "0.14.0",
+  "compiler": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "lean_executable_sha256": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+  "dependency_source_archives_sha256": {
+    "mathlib": "a8c019444a1edd6091d8416e492e218a311db340dafbea96c61c6dc358c28f05",
+    "plausible": "e5ed8b63ae57811987cc68e89b87fdd9932ed8ec4bda187abd4db5d9321a8f48",
+    "LeanSearchClient": "55f9b52a8134dd4e14176999cda127af2c1190241048864b546ae7c802ae6e37",
+    "importGraph": "5daec3b3889d425440a93f4a47de29a41836266359e29472abbc767ed2188eed",
+    "proofwidgets": "c6cf369f63a997035e36c5f6f76afdba77c2e047988cb6abdec362a1098552de",
+    "aesop": "80792fbdc4f7a12a9783c32ee5eba7387d450bc26ababf5ff6f16c4dc59b633a",
+    "Qq": "c61940f3fe63e39db9b25b8ac4ce1bc9a9466801055b9218804556d85e9a6e29",
+    "batteries": "1987093d3e0af3c75084f48095a8eb0fac0751b11712c51fb05b31e71d64220b",
+    "Cli": "1ccb3440fc468e393b064a446368c4b317b7c57ffe78cee3b2b932333834e007"
+  },
+  "order_regression_theorems": [
+    "Paper2Math.LRTOrderRegression.tied_triangle_first_endpoint",
+    "Paper2Math.LRTOrderRegression.tied_triangle_equal_fees",
+    "Paper2Math.LRTOrderRegression.tied_tree_shores",
+    "Paper2Math.LRTOrderRegression.tied_tree_first_shore"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "status": "passed",
+  "started_utc": "2026-12-06T23:17:55.373204+00:00",
+  "completed_utc": "2026-12-06T23:19:41.086933+00:00",
+  "source_modules": 89,
+  "upstream_modules": 8,
+  "project_modules": 81,
+  "public_theorems": 898,
+  "public_project_theorems": 803,
+  "all_commands_exit_zero": true,
+  "sources_unchanged_during_gate": true,
+  "standard_axioms_allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_sha256": {
+    "../compatibility0934/Paper2/AcceleratedBranchOutput.lean": "d3c04bc444aceb7637055f798d684f8d747ef29aa09ed67d659874e0a520e12f",
+    "../compatibility0934/Paper2/AcceleratedReplaySolver.lean": "407b9d1c411fe85d791e873886b65b9aa8d5f208fd2ad4dcccfb3379e7b8bcdb",
+    "../compatibility0934/Paper2/ActiveEmpty.lean": "efedb7f69d778adef320e402044c41d6d6b236486cb2aab6b6e51139f06e9c43",
+    "../compatibility0934/Paper2/ActiveIndexCertificate.lean": "95dfafd9e04328c39cdf93c6d39730c53a752ad0a74a0cea1d205ff1b761e610",
+    "../compatibility0934/Paper2/AggregationCore.lean": "2eae7493a586cacfa1a37ff0919e3f1aa653f974f2d5cca67858d4defee4e725",
+    "../compatibility0934/Paper2/AggregationCost.lean": "4b2244ad2c601bca1bbd54781893cafc2898b22a0693f5b75a378174026d5d48",
+    "../compatibility0934/Paper2/AggregationDensity.lean": "019cd74836c14a7809bd85b63b448f8418dcee3ce3b4153a6a4ea30ff589c8a6",
+    "../compatibility0934/Paper2/AggregationSortCost.lean": "0f1fcb58b5ef3966f9954db6afcd6bb7ddc31434b31d7cbe62a78d31475dd0dc",
+    "../compatibility0934/Paper2/AtomicCombinations.lean": "5533f8cdd618e8029928317c65be8fec67ef10247f995d47e1dc37939c2ca21f",
+    "../compatibility0934/Paper2/AtomicCutReduction.lean": "37ed936f851de9df4b105d37143148e92352972967f7910e93c6231be35c37e8",
+    "../compatibility0934/Paper2/AtomicDomains.lean": "aef94618260332c77eaa725305250e3002fe7b05cdfa1f4544afd251a115b4dc",
+    "../compatibility0934/Paper2/AtomicEnumeration.lean": "525b05407b15d65e71865990e66d0976650f4cec9ff2f882e1f63e58169390c7",
+    "../compatibility0934/Paper2/AtomicFamilies.lean": "532907fcef15ccfbbd3d7bd006df886710dc1eab25d09cc0371a6269dc8a20f5",
+    "../compatibility0934/Paper2/AtomicFeasibility.lean": "ded99f9b72ae100ba64229d842494326ebdd41ed7c448afec7d92fa866b46883",
+    "../compatibility0934/Paper2/AtomicReplayCertificate.lean": "5c4ebafa7488327a98407570aa9de225f51ebd91ac05096b37f88fe00d860b1a",
+    "../compatibility0934/Paper2/AtomicResidualSolver.lean": "e281421fd9c104327a725bcb1dff2c4ed1963c175594f67b7d5f5cadb02c110c",
+    "../compatibility0934/Paper2/BinaryIncidence.lean": "9979bd899933af67d3a43dbb04dec89fa5af269be80787939a7f0cf4a71fb22a",
+    "../compatibility0934/Paper2/BoundaryCounts.lean": "5eec46dcdef12a225dd124807cfe836b08da48135b74ff439f57acc6428d4eae",
+    "../compatibility0934/Paper2/BoundedGeometricWeights.lean": "910213b9abf7832ba46587b50847c196dd0723d976a32ec9a1c5005345ec1cf1",
+    "../compatibility0934/Paper2/BranchFuelCost.lean": "b0491e57f1df1555f8c498ab9201cd39ee7ed2b27e5b8f656b3a3e764afe738c",
+    "../compatibility0934/Paper2/BranchOptima.lean": "3060236311f349994e28ccd378f3b3224624c975c79ffc9f28ec9162be378b97",
+    "../compatibility0934/Paper2/BranchResidualAggregation.lean": "f253f348ca078141fd266a8479f89341068041fa1a987135e8e2aaa73f8f191b",
+    "../compatibility0934/Paper2/BranchSizeBounds.lean": "02d99ea392f43b98c855f0c1d646fbe58270a30b4dfafd1c352603b4474179f7",
+    "../compatibility0934/Paper2/BranchSpecificOperationBound.lean": "a1066fe87a2bef41d68bce196dde183f9048032808e8d4b088dd710014e3f12b",
+    "../compatibility0934/Paper2/BranchTransformations.lean": "c49988508165b6832b4230ed121d4e1f9ae0a940ee6e658d7f82c93772b8883e",
+    "../compatibility0934/Paper2/CachedInitialShore.lean": "ac318bd56318ccd217ccae5b63d47dda1a7e325ea1bb084c50e7b32653f306df",
+    "../compatibility0934/Paper2/CachedTrimmedInstance.lean": "0277f0701f94c64c38bba619488baa36c7d45e0b6a968453d50ad0ae3b845954",
+    "../compatibility0934/Paper2/CachedUnitWitness.lean": "671696d56f003111f0b4526f1468772d4bbce16b7bf159ee52ccea819cd0f98d",
+    "../compatibility0934/Paper2/CapacityClipping.lean": "ea14ba0b2a9b95b3bd86d400e833a18c249aed1170a7706665ab117b6311d7a4",
+    "../compatibility0934/Paper2/ClearedResidualBounds.lean": "79806a1a0af754a9b6c1151f788509bf9b154e7c384241da1d4dd4cb77fc60dd",
+    "../compatibility0934/Paper2/ClearedResidualNetwork.lean": "0cd3d313e95dda0189518828482f1df18c7696a7165ab3e13bb321e7b9503e02",
+    "../compatibility0934/Paper2/ClippedIndexEquivalence.lean": "8654e1f031f7aa7ddd23f1d58e50c1503bcec7c52712db68036123bedac0b741",
+    "../compatibility0934/Paper2/ClippingExamples.lean": "ba2cca1aa14a734a336c31eee0852e19aae0d9a2a7a6a91261d04a924f14ac8b",
+    "../compatibility0934/Paper2/ColoringRelabeling.lean": "960b8b73a217802b914ad35c25516cd1870844757a94cf481857036ca2d25763",
+    "../compatibility0934/Paper2/CompactGraph.lean": "976a4a446e96e680e20010802b55c641edd63cf65a95e610d4acd11329025186",
+    "../compatibility0934/Paper2/CompactInputBitBound.lean": "4684887486e8f8e6c88678f4c4e28fcd4153e722db27fc183566262f7ea66f9d",
+    "../compatibility0934/Paper2/CompleteBranchBitBounds.lean": "c80b030980c2e7877e8b5a9df0c6cba04bd0a0975a2e361fff24c0063c2d4107",
+    "../compatibility0934/Paper2/ConstructionArithmeticBounds.lean": "afcc6c43b628c5192eab9d8a4e9fa825720928c1a73bb1a619c208f62c6926ec",
+    "../compatibility0934/Paper2/DKNVGeometricBound.lean": "55e8350c9f02f5b787445207b8179ca59892dda81d0a287ce9924a47055d01e1",
+    "../compatibility0934/Paper2/DKNVPotential.lean": "390d134f6634d978ca55c69541ed3ff8659d4cabd66b82c282691632a0683d03",
+    "../compatibility0934/Paper2/DKNVRunBridge.lean": "dcd4f2787dd8a84c05bf61896b50d7f335ee38b89d58abd0d859df9ee8cfe130",
+    "../compatibility0934/Paper2/DKNVTernaryPotential.lean": "c6583dec0e62b052bf8667e2d9263c65ca5d2a65657f80ca061f2ec397732731",
+    "../compatibility0934/Paper2/DegreeCache.lean": "9f9b5e0f8f483887ea503155bd60b523a2fd96c3de83819bb1fab8bb9301da68",
+    "../compatibility0934/Paper2/DegreeSums.lean": "a53f27c7588611d39b834f680af1fd1ecd6fd41a1db5ebc9b002488565d71ed9",
+    "../compatibility0934/Paper2/EmptyDescriptorCharge.lean": "1433f16e223f0dbaefe54f82c20e6edc890de4997d757efb4cb58f96ab4259c9",
+    "../compatibility0934/Paper2/EndpointAlgebra.lean": "8d92ef4e269f9f78dbf95b5872258429da68b4c9b3be53723b01bc5490f5fc71",
+    "../compatibility0934/Paper2/EndpointCandidates.lean": "37e5e7c93cd1e04eb10bd502f176447b66e3684736c720e8a25911f31d6b66b2",
+    "../compatibility0934/Paper2/EndpointOrder.lean": "ff1d95cadf234ef04cb2902d8a55ac4a3006d7045d7ccf03b82289cba72c712f",
+    "../compatibility0934/Paper2/ExecutableDensityCost.lean": "d5695c09f776654e11c30d721ab4c3daa84d51e365a92a80247764d5ef6dd9e5",
+    "../compatibility0934/Paper2/ExecutableDensitySolver.lean": "8d13f9bd517e97fa7ec48c75f27635fd94cf89659ff6fd54bc0a4b15baf26132",
+    "../compatibility0934/Paper2/ExecutableOutputBits.lean": "28968698c089fe55da741bad173dd293331dbe42bb0f349ede6e2f6c8756edf7",
+    "../compatibility0934/Paper2/ExecutableResidualOracle.lean": "f2dcd6dd19d09659adad37e6cd5c1f9e88c32cbfc97669ac747060e0426c6847",
+    "../compatibility0934/Paper2/ExpandedCopies.lean": "8bc23a173235a425397b4dd9e44e83b50a4de7d67e626c86f2d6e4864f4cf2e1",
+    "../compatibility0934/Paper2/ExpandedDensity.lean": "a10070d73ca26209c7702541e8582807e880129979ed721b5190d36d4fc4a894",
+    "../compatibility0934/Paper2/ExpandedIndexNormalization.lean": "d32ad2c9fbd5c0c7f2bbb92645409cb885a9499bf18de0353ed79d89f43d03e0",
+    "../compatibility0934/Paper2/FiniteIntegerBoxes.lean": "a5b2c322bc2c123efb85d622c3928fa32cadaee6b04bbf84145327664e990784",
+    "../compatibility0934/Paper2/FiniteSelections.lean": "ba4344f22a5528d57a2ef53f75b29b18136354544662b49cf7f7ecc153825bfd",
+    "../compatibility0934/Paper2/FiniteVertexEncoding.lean": "04eeffcdd72d1318eafa9a26a63f811c9a9054cfcbaee4a6bfbb6d0794d55c92",
+    "../compatibility0934/Paper2/FirstEndpointCost.lean": "ae219a2b5977dc33a880497e2eea460f2ff78c7c778ab1594fff5d712567bbe2",
+    "../compatibility0934/Paper2/FirstEndpointCounts.lean": "3f779cb165e3d76c054a094871160f80ccecaaed1c36a656f47aeadbbf96ebef",
+    "../compatibility0934/Paper2/FirstEndpointGlobal.lean": "3fb9b0b89555b83acd04b6d973e5b22309958587ab7c197a2914bd4905bffa24",
+    "../compatibility0934/Paper2/FirstEndpointMainCertificate.lean": "a3458c305488f91de18178b464c43a7e6e2e0ad5e48763d0ae6c82c7fc6e471a",
+    "../compatibility0934/Paper2/FirstEndpointSolverCost.lean": "14b86c7adbcb23e584a050e7969e03cd6fd07561e7d244542a5a03a07301eb40",
+    "../compatibility0934/Paper2/FirstIndexDegree.lean": "ade09b8324a3eaa1388b70000caf2e38f579f46b2e9bd5ed5eeb3f16e875236c",
+    "../compatibility0934/Paper2/FirstIndexGeneral.lean": "cb868f390478b08607305d52f362f4bf916e4b3b4ba6375bd458d2a945ce1d27",
+    "../compatibility0934/Paper2/FirstIndexSolver.lean": "9056f28ca0f95f5d4f3ff21876ac1602b772ebe161afe19667cc4f7f2816abd9",
+    "../compatibility0934/Paper2/FirstPreparedVertex.lean": "60ad7045c2eb211aeae0f99ca691d9fa3464a2655a597cf836d9366ef131d00e",
+    "../compatibility0934/Paper2/FirstRatioMaximum.lean": "917c98e27652e761a2ed5eaa3979d7fa361ee357dab60f03f13159e2be3656ec",
+    "../compatibility0934/Paper2/FixedShoreTheorem.lean": "80ec8bf652711f7e68f4b64859c4c027b995ca85e7f4e61c1db85ebee40b66ff",
+    "../compatibility0934/Paper2/FlowArrayAugmentation.lean": "aa01cec5e839f2544745eb68f2ff9d69b0fe27a47283bda914d8ba682c7b1a15",
+    "../compatibility0934/Paper2/FlowArrayPredecessor.lean": "232eb8df8968d85edad696ff91a217a6dc7866bc676f9e6abb96fae07d4fd94d",
+    "../compatibility0934/Paper2/FlowAugmentation.lean": "3df5d5176252b5409ecaa5a62c0dabbebfb44c055d6322c6ff59808c793aaa70",
+    "../compatibility0934/Paper2/FlowAugmentationCount.lean": "d0a2c5f5dc80993c5ea1d13f5be8eeb788f4bc9f745af81ed79042aece1a5b9b",
+    "../compatibility0934/Paper2/FlowCriticalArcs.lean": "717ade52b15a4de4e3d671de8206e10bafc5effdb1aeb6aae470d6bcb9d75f2f",
+    "../compatibility0934/Paper2/FlowCuts.lean": "3d3e1662ddfa7fb54d7de7b696d0ad097fd16d8dfd2a8cf6d05090146a261bf4",
+    "../compatibility0934/Paper2/FlowDistances.lean": "0e1b303349ed830cb7eaf2bc4876a7cce305f220e683c02e7196bb1cd1e1f659",
+    "../compatibility0934/Paper2/FlowEdmondsKarp.lean": "22cda33bc5a9b625f76909d1a6c97f3a77a5cf610930e3e270859a4dedb3bde7",
+    "../compatibility0934/Paper2/FlowEdmondsKarpCost.lean": "566304103f5084894af7be90a9ce9805077aca3e21b5596dc2bc80a7a363ffd0",
+    "../compatibility0934/Paper2/FlowLoopCost.lean": "d4bb3ddf8b199969abdfd9a452e75161f7af87ea916dd169f1041b57381c876e",
+    "../compatibility0934/Paper2/FlowMaximumCapacityBits.lean": "b9bfd5b5fccf285a25f1d52bbef1f2bf93ba0901087f64148655a82c3bf8ddee",
+    "../compatibility0934/Paper2/FlowMoves.lean": "30dfd41bfcc6408020a72587c052bee11a28b5790ed13cc4e06cc47b694ed5da",
+    "../compatibility0934/Paper2/FlowNetwork.lean": "0e4a3808e5c42b35a37f190b75d5cab668216fe3fe09c82f439e70bb053a4e15",
+    "../compatibility0934/Paper2/FlowPathAugmentation.lean": "972e69f453a1b2923cf7c5a2da27c55f0214feaba3e6f5388d5189e1a491324a",
+    "../compatibility0934/Paper2/FlowPredecessor.lean": "5c9c3fae922cdc7aa20fdbb95e5cb1d6e8a1ae91dfc0adf26d225b630d20c989",
+    "../compatibility0934/Paper2/FlowQueueBFS.lean": "8d2cd549f15f33f9a920131cbe9c70fcb0593c9decc5413c3573e8ae592b0d73",
+    "../compatibility0934/Paper2/FlowQueueCounts.lean": "840b1258f8dd1a99c3da26241ce3b95a01437e10324ded2f1b2e4e8804a0e6c2",
+    "../compatibility0934/Paper2/FlowQueueMachine.lean": "4a093a97c4cbf32e95e7cec77d8933390d9c1ef3b84c9981a29edc13a03b3feb",
+    "../compatibility0934/Paper2/FlowQueueMemory.lean": "e3a24cd5d17dfd659ed5cc763ef1b09f4ed7282ef3859efc540c3f1d54ec1076",
+    "../compatibility0934/Paper2/FlowQueueStorage.lean": "2501c2440b970b533ce80b3a82eadd7a87213461f81033ca9a95b3043b4685f4",
+    "../compatibility0934/Paper2/FlowReachability.lean": "27e10903131a08c66b2bc80c85b40045b25bae1fd2781ac4da70f150ac59f6c8",
+    "../compatibility0934/Paper2/FlowRuntimeBounds.lean": "7dee7f3bc0fca3604e69ef05a2d44e62cd684527813271d505dc722779c5fd2d",
+    "../compatibility0934/Paper2/FlowSearchMachine.lean": "350d4dd7bb2d5799c4426f1be926b3ec7a95404239e0f7544b735b32d22fedcb",
+    "../compatibility0934/Paper2/FlowSearchResult.lean": "db6d20777838f71db4ea02b68e35b57a1399848a25128b54f12351ca4f394211",
+    "../compatibility0934/Paper2/FlowShortestAugmentation.lean": "6d170d8ded53d0dc63b6c095e99ff26d3f1080919515b8955c8df756bc1cce22",
+    "../compatibility0934/Paper2/FlowSolver.lean": "5bc6e0d6b36cf040d9d32066ca5bf9f5ac38ca3ee6400e9827f69ca464e925b1",
+    "../compatibility0934/Paper2/FlowStateBitBounds.lean": "7883f68fcd112fc47317bc2d5204a81267bf57bdbe2679a785e2f36c6d2e14f3",
+    "../compatibility0934/Paper2/FlowTermination.lean": "70b8874b2174a340a5ea4176b9140f75148a4515a3536b4d035f6179bb0c36c9",
+    "../compatibility0934/Paper2/ForcedContraction.lean": "85003c6c25a7dfab7eb5d0301b53f00fe42da65e237efc1702c98be616364f17",
+    "../compatibility0934/Paper2/ForcedCutMinimization.lean": "2eeb28245e5aeb24146dff296761950719b533cde955c3cd2ce0a3ec67354908",
+    "../compatibility0934/Paper2/FractionalColoring.lean": "a5a08c3fdec5981c4780b99103c71a6b15103bbb4329e9e03797c17537625a17",
+    "../compatibility0934/Paper2/FractionalCoverBounds.lean": "5f9e7a03f011baf76f19a33c8f2120d04ffef22c0198696aa3ba8d7b66ea7cff",
+    "../compatibility0934/Paper2/FractionalDegree.lean": "30f5429434f47300ad4ee7d6a85a84bc8847dc575dee387eb714cf8682b8a8dc",
+    "../compatibility0934/Paper2/FractionalIndexCharacterization.lean": "a1838b6689f87dea52a6b99351ddeec857798e3b7cd899f735343963703af625",
+    "../compatibility0934/Paper2/FractionalIteration.lean": "ac2abf8d70908fd49bcf94878c0a9befe28e2d48abad53d9f98cb47cda090adf",
+    "../compatibility0934/Paper2/FractionalTermination.lean": "e1f7781f69cb8b87bb3cfc5ec3ef6e64b14a0c344b6c2fe11057af68fef6f61b",
+    "../compatibility0934/Paper2/FractionalWitnesses.lean": "f2b62732d8ef741bd24dba4f0afa955305bebd2cc457637c46ada68dafab6da9",
+    "../compatibility0934/Paper2/FullRankTightSubsystem.lean": "ee15e7f9bd792ba2083b57b692156db1c2f8f8c82cf43d8f128532b4c70472ba",
+    "../compatibility0934/Paper2/GRParityReduction.lean": "7069305863104f25c8ae9cc684f95b2575c69f0bb45e594db76936197e819937",
+    "../compatibility0934/Paper2/GeneralEndpointDifference.lean": "3db291dc09a7355d55d3d73566c62d102ea7304dfa34e65f2120554a08970096",
+    "../compatibility0934/Paper2/GeneralIndexBits.lean": "fb4ede1e1e36bd67cfad83bd6a21df63b0e3658533ffb57253a7324ee4d6c145",
+    "../compatibility0934/Paper2/GeneralIndexCost.lean": "87bf2d51ffc8c99c0cc6e34e64c95b6f059d47fb2ba1f4edec0a50f7bab5bfe8",
+    "../compatibility0934/Paper2/GeneralIndexSolver.lean": "4a7414329dc3e54e8e69b92699bfc50d023bbcd90f940dc591f5369ab9dd609d",
+    "../compatibility0934/Paper2/GeometricPolyhedron.lean": "38e0c4480d338a0e966409d6b530232d1096a1bd87163c15ca5804490f67efd7",
+    "../compatibility0934/Paper2/GeometricSequence.lean": "0ccb30492586803ee17a0ff54834b1855776e1bacfdb20dcdb5b319a97bab1a1",
+    "../compatibility0934/Paper2/GlobalBranchReduction.lean": "e9232a6a455ac3bafd5f1060902d476dd5c00be7eef5bc69412f80254cbf101a",
+    "../compatibility0934/Paper2/GlobalDensity.lean": "d950945f6deb99d029348b9c352362f8a958de8eb22c72eb081328abb9b76ae0",
+    "../compatibility0934/Paper2/GlobalOutputSpecification.lean": "c963bbea4a87449196c8941061c5ea70224604e191f5945246ebf1c4285044ba",
+    "../compatibility0934/Paper2/GlobalSolver.lean": "4aed0bf01c811aad96d506ff5e6f319e696d01072cb1723d9b30d24260fdd68d",
+    "../compatibility0934/Paper2/GlobalSolverCost.lean": "704671a4180856defb03736533f9b4a9a0cca487e76ed1368ad5c0dc4b8db936",
+    "../compatibility0934/Paper2/GraphEndpointReduction.lean": "d6675cb3409d9c3ef3f23b0934715160ee9a364a7cb9c652fdfa6571382c41e5",
+    "../compatibility0934/Paper2/GraphIntegerBridge.lean": "5691aa58c01560475f0c5c2ae2dc553c8539a118a37d6f025358f7a2d77ef998",
+    "../compatibility0934/Paper2/H2Witness.lean": "841928343ccf689549c2202f52d9eb788e95fe7747d2b6348820d11bd2c4a500",
+    "../compatibility0934/Paper2/H2WitnessCost.lean": "9488d4c64ff586f6946caeb8f780ddeea4c68ae1ef44d0d8127374203e67990f",
+    "../compatibility0934/Paper2/IndexDegreeSolver.lean": "7ac54a5ddd03eddc7907bd17d8bf2cc61f0ab45edf6225bdd5974d2f98f9a1b1",
+    "../compatibility0934/Paper2/IndexFormulaSolver.lean": "2e62a36bf9c93fff2d2a571400468dbd95c5acb4c2b72ece18ae42791c0a539b",
+    "../compatibility0934/Paper2/IndexNormalization.lean": "948044d9de87a3c2d5413d551410d40f5a21a381fdd94a1a16218e78b3225ba0",
+    "../compatibility0934/Paper2/IndexOperationBound.lean": "22a16555cdc9103585ee34001aae32f51e3c46d2a921157b31aa9b4b74bd90b2",
+    "../compatibility0934/Paper2/IndexOutputBits.lean": "29806d275d97a056798b99a7346fd0f698a437f2b030b2d4d3f3be94b1688dc3",
+    "../compatibility0934/Paper2/InitialUnitWitness.lean": "d80ab8a11a606890e25bae7175db6974631e239d18e190b6c2d202813fce42d6",
+    "../compatibility0934/Paper2/IntegerBoundaryCounts.lean": "b64d052442c826706405eaed01add8c5524ded6ce94c755d7d85365d8cebb3e7",
+    "../compatibility0934/Paper2/IntegerDependenceBound.lean": "760df1668f1fc6fbd980414fa0b7d7c893ded27d7efdaf6f814538e23566c185",
+    "../compatibility0934/Paper2/IntegerImageCollision.lean": "8b8eba28a03ee601d6731a00ca65b17fb9b63069e658abac0df5075dcbafb390",
+    "../compatibility0934/Paper2/IntegerMinimization.lean": "a7f692144c3f3310e0afe123b3e2ca6dd537c3e79c1c5ced5970ea6d7d33c889",
+    "../compatibility0934/Paper2/IntermediateArithmeticBounds.lean": "bf0ccb70b362836d627bdfb7c63c92355e8d38d1b159315b0a3a82985c2797a9",
+    "../compatibility0934/Paper2/IsolateRemoval.lean": "59d38351ce3c62d4bc64223d0ba0b5b85c07b8e1878adf2c869f7f7dde432bec",
+    "../compatibility0934/Paper2/MainCertificate.lean": "0940d63503e22dff9f482b90049c009c9f2bb873a7fc2ba4e0471bf86f6a6903",
+    "../compatibility0934/Paper2/MainOperationBound.lean": "85a19542f952e5168a62d320fcee3b1b44b3ca5fa92c45bbc1e60c4642ee407c",
+    "../compatibility0934/Paper2/ManuscriptBitMeasure.lean": "51e0381fa19ddc2e45b3ebd27c14ab3a27f619a1c095b78e221b603d394d03ef",
+    "../compatibility0934/Paper2/MatchingDensitySolver.lean": "45bfa45eed3147d8b1029bf31a49946d450e6f686229edf5e9692f21d8fcc8ef",
+    "../compatibility0934/Paper2/MatchingIndexSolver.lean": "6f4e94fa328ab547f21c8771d9d75e0bd75ba86dfe50ab93fed439b61a5f2a00",
+    "../compatibility0934/Paper2/MatchingInitializer.lean": "d82dff744f13f7c8343c4fd66209e36deb9fd895b1b5e80241060c2cc8ac6506",
+    "../compatibility0934/Paper2/MatchingPolytopeBoundary.lean": "4a91e116a08eb16eb5c587650e89179336b14fa666d5ffb791e509e3e27d6724",
+    "../compatibility0934/Paper2/MatchingSeed.lean": "58ed5bf7c88530f6a0609edd12a416c9b6c457126a20441ea69cb89531acd7a5",
+    "../compatibility0934/Paper2/MatchingShoreBounds.lean": "62278b93302801b7eb28579299e225a54c47f3771877aa1c80a1ad0c8e9a54a2",
+    "../compatibility0934/Paper2/MatchingWitnessTransport.lean": "d43a82e15a84aa75c2ce909e7ffe759edd51f55d373a0f1012fffae0ed207808",
+    "../compatibility0934/Paper2/OracleAtomEnumerationCost.lean": "a973018fa005f02cd45f7cdc1dd7f2c5eda0347058b036420eae84670875fefd",
+    "../compatibility0934/Paper2/OracleAtomicConstructionCost.lean": "a034a17d9b67ae2a00fcc7af2178369f2780e52a57ed1782966dc7967c6b8813",
+    "../compatibility0934/Paper2/OracleAtomicCost.lean": "b715a7e9c332593ff13be5e1f055a09f0efe1e0897c59294c33ad80226654287",
+    "../compatibility0934/Paper2/OracleBitBounds.lean": "b6a8774f256c51a0971801edea31eeace37e78efe43bee418506753b290348d4",
+    "../compatibility0934/Paper2/OracleBranchCost.lean": "359808f2339e44c2b1dabae50b306e815b488957bdd6245255566cf348e61303",
+    "../compatibility0934/Paper2/OracleBranchSelectionCost.lean": "1d1dd998f784e1c4afb16c40d9a2b5475f281444207babd237856bbb4afbb348",
+    "../compatibility0934/Paper2/OracleForcedCost.lean": "a30d4ec33f58d4e86e1c209ce75d041764170df0f4ab8c1629d3778cf1f087de",
+    "../compatibility0934/Paper2/OracleIntegerBounds.lean": "0f37db0f30a2320f2aedca007e2656bc6a5e9b4b83604d2950c850d2b0b902cb",
+    "../compatibility0934/Paper2/OracleOperationCost.lean": "2f8252d3122366c2c30cc58c257cac2f051a4ea50e8098a365eff9236b61e81a",
+    "../compatibility0934/Paper2/OracleParityCost.lean": "19d20586cad6c4d6ae21a673f886aa9db973bc06f567d30ea60ee87faccfd77b",
+    "../compatibility0934/Paper2/OraclePolynomialBound.lean": "cf66bc0163c49f559131346386ec487ceb733fb0c1d50eb9a3fade877db71954",
+    "../compatibility0934/Paper2/OracleScalarCost.lean": "5fd466eedb96d6cb5a0ae5c7267e2be5a63622e1d9bd5469d38923b7a7b1882d",
+    "../compatibility0934/Paper2/OracleSelectionCost.lean": "db0e57fbdcc60fc538a95f5012a03e46e049772d2699032a4123aeac05bf36b6",
+    "../compatibility0934/Paper2/OracleTerminalCost.lean": "59d776258fe10e160d87f5d22447adaf08563b20baf0db8cea2620e1839cecde",
+    "../compatibility0934/Paper2/OutputBitBounds.lean": "5b9fe9b5959626c9584b3e5589d920a945521e3ccb773441ca66aef2f0a3576a",
+    "../compatibility0934/Paper2/OutputContract.lean": "599cce1f893a994c9a1f8fa5e2da96073574846cf843f84511c8b908db64b04b",
+    "../compatibility0934/Paper2/ParameterBitBounds.lean": "29e46a3bf6126a46dfcd1dc7e5bb1b3176f71b27000d559f13a7a6357d2e4096",
+    "../compatibility0934/Paper2/ParityContraction.lean": "8ca3e6a14da2508b13ca0f549dd969eca9e34d2214ab26691f51121c11b0bd6d",
+    "../compatibility0934/Paper2/ParityCutSolver.lean": "37b810f9dceb4b8a60bfa0f60f7b2455c240053f52bc9e55c64ae6e21b617f1d",
+    "../compatibility0934/Paper2/ParityEndpoints.lean": "f3af177985659e661a291053f02a38a5a1c9452dfd7a114dc9d8158df18997ba",
+    "../compatibility0934/Paper2/PreparedInputBits.lean": "0a80ce9fd9dc5fd61da8629393dadb734e02b72f64e2f35c55bdcbafa5df97bc",
+    "../compatibility0934/Paper2/RationalPolyhedralFace.lean": "561a6c66410f6e66e73b3765112d0530756dac6fe539e5075815684010473217",
+    "../compatibility0934/Paper2/RationalRowBasis.lean": "45ead84a3e5bd788315b9afb7a4925ab87b069fbc77a0749e49dccf52831e858",
+    "../compatibility0934/Paper2/ReplayAtomicCost.lean": "080c11ff1cf1e1aff02239f85639a4a31c1642389f41308dcb2a9645b0a6614c",
+    "../compatibility0934/Paper2/ReplayBranchCost.lean": "3f122e8eb542f290ccf92fe62eec27afabdfdb84e568422b4588c3a3db9db50c",
+    "../compatibility0934/Paper2/ReplayCutRecoveryCost.lean": "e7c140e49955de382c42a36ebde45032d18097f5e3d2a29d7f8d2b2ff9f6342d",
+    "../compatibility0934/Paper2/ReplayEligibilityCost.lean": "831dc14f6a8173c06e26246df955f8f8199bcb73132733b11fb40f0780995489",
+    "../compatibility0934/Paper2/ResidualNetwork.lean": "579c23f04be612a21f1f81326f34d052dfc6733496c4a86d413783b8fee38309",
+    "../compatibility0934/Paper2/ResidualSearch.lean": "af3edcfabaf9dd4cc5c08a2448fefa339de4004d89376279fab41306a4738672",
+    "../compatibility0934/Paper2/ShoreCapacity.lean": "6d328d9d9f0f23efdb3d20de50fc744ccb835d51d135d33a174d077a61e03f03",
+    "../compatibility0934/Paper2/SignRouting.lean": "8c78e6c04bae019be18a0a6dd59eafb3a9b4dd0be9d61b591372f6fbf0ca9973",
+    "../compatibility0934/Paper2/SingletonSeedOrder.lean": "4bc01434814c8585e6a37553da188878278ea47b3dad8b96f9ac75a69c7cda9f",
+    "../compatibility0934/Paper2/SpecializedFractional.lean": "d69ce23a9465be4a483825aa38b42d978decef2115a3c146076141dc6abb6814",
+    "../compatibility0934/Paper2/StandardBitBounds.lean": "d6b1a73ab6ccb235b7fcf163769b1d274e6d9bb7bcf3cef5cabea3eae6ab1c8d",
+    "../compatibility0934/Paper2/StandardBranchCertificate.lean": "77d6312ed2abd40af4637070bf0e762638ec5b594a38e4252d00b14dc590d090",
+    "../compatibility0934/Paper2/StandardBranchFuel.lean": "61ef74ef8a6f4c53f268e1ef21d07ab741accb33aaed62a21cc1bda716df756e",
+    "../compatibility0934/Paper2/StandardBranchRAM.lean": "9831a81edad4dbf4e7d0ee14b45ccf90fb5895c64967bbec1715bbc10d1e7350",
+    "../compatibility0934/Paper2/StandardControlBits.lean": "b19f3470b94794a570a486056e88cf9a273ceedf261a5750a50ea60867d91972",
+    "../compatibility0934/Paper2/StandardFlowBitBounds.lean": "28b38b8aad74c7db1fde1bbf20ce6cbd343638630c8aefc05805d9f0b37ea60b",
+    "../compatibility0934/Paper2/StandardIteration.lean": "57bff493d7acc097433b272609be6051876dcde7c8ecb05595c5f9e7a81d14ee",
+    "../compatibility0934/Paper2/StandardOracleBits.lean": "d9010d9313b6bd08d8389a23afd513d9d9db419baf6102e0a7b85256ba5e0136",
+    "../compatibility0934/Paper2/StandardReversal.lean": "205053590528e4e4a7cfed7c1d610efe1aca3f98b2fbc7d76e753a8b7df9095b",
+    "../compatibility0934/Paper2/StandardRunTrace.lean": "61799ee2442bcc18a7ab7c877938e09dd496cd6cdd64c86a6ad35ea85de7fac6",
+    "../compatibility0934/Paper2/StandardStoredLoop.lean": "7ac5343da72ca266764e3b66b031959a959333ab2fd3eb944b88983705d2bbca",
+    "../compatibility0934/Paper2/StandardStrongSolver.lean": "b59085b3e45e3f0d4697d81f601d35308544ff85d21bb2e6666a5f6f7b18e509",
+    "../compatibility0934/Paper2/StoredBranchIteration.lean": "d2511eeb1a572d15023c9c8180d36a0fcee0f88c3a46ad8554e31a727fd42330",
+    "../compatibility0934/Paper2/StoredBranchLoop.lean": "dd136abbed195a1c67645a748dc97697b4d8b8bd7fabd1c2ff0e217cd72c020d",
+    "../compatibility0934/Paper2/StoredDKNVBridge.lean": "921dff433f6d3a7e1843fb21bad6d02fbf903feb1dac09615f9813a0caa0cedb",
+    "../compatibility0934/Paper2/StoredDensityMainBound.lean": "787dc510d62540d1741baf0f2541c542b34d6c247ea0bd465d5e50f3096c79b7",
+    "../compatibility0934/Paper2/StoredDensitySolverCost.lean": "51eddcd7b84fc023c4b438a677cc7a58bfa5cbc411b3d8cc6b4db71c0439768d",
+    "../compatibility0934/Paper2/StoredExecutionBounds.lean": "c9514f23ae9801ec77df74761f8d943d54037dc3b178cb57b3fa47fb5068393a",
+    "../compatibility0934/Paper2/StoredRunTrace.lean": "10ee0ec30e770fdc627b262a5ad48a97c515eba752d5b212f090acf6784f0c63",
+    "../compatibility0934/Paper2/StoredShoreBitBounds.lean": "52b7f0fae1fe6e005b5f91cb27f864ae01abd688b311ebca908c48d377b56369",
+    "../compatibility0934/Paper2/StoredShoreCost.lean": "6878e1c1346ac522062d85d7efc96018445ea6abb074ef5353061384bb6f29a9",
+    "../compatibility0934/Paper2/StoredWitnessReconstruction.lean": "b4bd8748c2f606c14ccc8fc759be17b191fcacf6f1c37714d6e4ab02db814a27",
+    "../compatibility0934/Paper2/StrongBranchComplexity.lean": "34ac5f8ac025f2496cae7cf87622b10815b7e3ca8aa60172acbdfddca54bf5df",
+    "../compatibility0934/Paper2/StrongBranchRAM.lean": "0494813beae84ce81b2f91c534870d24e0ae27746abd6f480294d8eef924d2ab",
+    "../compatibility0934/Paper2/StrongBranchSolver.lean": "f2e50648b0928b07e336e75aa6b1cfb2abc5141974dd9dd067c579f393142a67",
+    "../compatibility0934/Paper2/TrimCache.lean": "7b25e3775935d5b259e8752fb79a788f40c4f088b6406d6d500b918147fbe96d",
+    "../compatibility0934/Paper2/TrimIntermediateBits.lean": "e339a0727c6efb30af0e1960ca294ba457d3966277542dfd31942585cdadfb67",
+    "../compatibility0934/Paper2/TrimPreprocessingCost.lean": "e8fb3aee1899a62d0da4d97a7ab84f013b99c9090e28bb85c6659661f80eeef3",
+    "../compatibility0934/Paper2/TutteSubdivision.lean": "ec7110b6b6775ab08250ce197058ed82405433ab04c5d9ff45573a80a03f4a25",
+    "../compatibility0934/Paper2/UnitWitness.lean": "334f5e140f7a00d6715b05d8cca0f0c52b0a49a11d02794725016a07ca7ff739",
+    "../compatibility0934/Paper2/UnitWitnessCost.lean": "747bcffa1c816e63b569c00e21f2e28407c193a1bd5589b3b2fc3c73fec1f3b4",
+    "../compatibility0934/Paper2/UnreducedParameters.lean": "ab48bb1197b8cf5f1fa066de44a6a867291e453cd115ef22f7dd645e56303b41",
+    "../compatibility0934/Paper2/WYZBilinear.lean": "6f79ca4d110b4e20bdbd3bf71d285ce9c7ff83905ce1622fce0118254a5e8eac",
+    "../compatibility0934/Paper2/WYZProgress.lean": "120a33b513244127afaeba90afe0883c29af1f8d997754d962cc4bbf5c42240b",
+    "../compatibility0934/Paper2/WYZRunBound.lean": "d6ee9661a06ba1c13ca603ec2e168c56dac7db2317b966bc6b6dde7b7198a9db",
+    "../compatibility0934/Paper2/WholeClassDomain.lean": "c4eea9cb6e3b90506ef63db8817dc823db819ec1c27b1571243d6aa75ae3be3b",
+    "../compatibility0934/Paper2/WholeClassEncoding.lean": "63215de63ba533a9afacb34dae950c7a760a151df8d231b1a99ac3d5c0d20b82",
+    "../compatibility0934/Paper2/WholeClassIndex.lean": "b928e5e5938df2db4d462d2dc9b9db8a9b022dcbdbb7c44d9f45cf89e9aac394",
+    "../compatibility0934/Paper2/WholeClassRadialConstraints.lean": "d0bdedba07d4fec18c5719ed691f5720b1e9692180f2fd28390b8a14aceaba30",
+    "../compatibility0934/Paper2/WholeClassResidual.lean": "425a0818b96b9c0e1d017830e22dbc1691cd1d7edb36f547dfc013c0fc41b6c4",
+    "../compatibility0934/Paper2.lean": "5e7c67e67b5b9fd16c5e58054082d938206a3206c402b17f2a7df6d4134f2bc8",
+    "../compatibility0934/lake-manifest.json": "49c6599805338e83464c62dedc6ceeedc92ba9a3a631e57b2110e8abb15db03d",
+    "../compatibility0934/lakefile.toml": "3f91dbb31a54a68164549c2c1dc2e8c03864a4bd9b7667cf40b1451e3192778d",
+    "../compatibility0934/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "OAI/Combinatorics/PerfectMatching/Basic.lean": "528b673bfb850559ceb0a7a50dd686f6a44af7749d3c8c65277aaeb544873949",
+    "OAI/Combinatorics/PerfectMatching/Contraction.lean": "3a28764c1966ccc751e4eb099e6a6a68eaaa005bc5c6a5c0ad13ae88bf053fa4",
+    "OAI/Combinatorics/PerfectMatching/Coupling.lean": "8cde428e73b9b190904b6cf67de19388b9d740018ea62d2b3e62a22054a3e3b3",
+    "OAI/Combinatorics/PerfectMatching/Model.lean": "ed48c112506d5466760a11a92361124d416c3cb056edaf6bc4c80d9b706400ea",
+    "OAI/Combinatorics/PerfectMatching/OddCuts.lean": "15b5180aad0855b93f08f96d8cead08118e4a98297babbc4314ba8f179a3c460",
+    "OAI/Combinatorics/PerfectMatching/Polyhedron.lean": "25d14da25cbeff848a781dcaf76f19bb7cebcfa576ad83397e8376fff31bcc00",
+    "OAI/Combinatorics/PerfectMatching/Polytope.lean": "f37751206cb2f7167b1854db7811fc7bd907f8f83aa75218312e1dddc5c32941",
+    "OAI/Combinatorics/PerfectMatching/Simplex.lean": "9b27a46a0a171e07822a43a8b3949efd153cf9bac011867ac9bd5dd2f2d811dd",
+    "Paper2Math/BlossomNewtonAdapter.lean": "6891aeaed6d87b0afb4655e1331939be4c1dc678e09be6168b1fc3faa8d80606",
+    "Paper2Math/BlossomNewtonBits.lean": "38a120d77337c65862af66e78b7d5ea1e77697cf073c6f111e54d11c04496675",
+    "Paper2Math/BlossomNewtonCertificate.lean": "2f2c8d13cba70cdfcd17ba4c943caf20c980521af8a65c235d41a0348e930f2c",
+    "Paper2Math/BlossomNewtonCertificateNumerics.lean": "a5238b6f5139fc5dc7cea012ad044afdce7d10e1b2045d8f5d756e523bc019d1",
+    "Paper2Math/BlossomNewtonCertificateOutput.lean": "8f2d5a924741b06f7cc9d47ec6f83d776450d662f02066a6d17f97e83f323fd2",
+    "Paper2Math/BlossomNewtonConcreteCost.lean": "445c2161388d4e8ca2e3ff4b9f21515125da7679e57689ef6274e48cdb5d670c",
+    "Paper2Math/BlossomNewtonExecution.lean": "c34745442d05244005de5bbe5c88d0216a03e5416db566b233c530714c376255",
+    "Paper2Math/BlossomNewtonGraphBounds.lean": "24d06e418b052b48f010c63b74a189077768977cf20575756ae2ae8e19246f9b",
+    "Paper2Math/BlossomNewtonGraphCost.lean": "b2a3b43b39d5000ef6811d9f0c74f5c30a85afce2ca629998711ad2a4442d6f7",
+    "Paper2Math/BlossomNewtonGraphCounted.lean": "e3c5377a31ab3aa5faa3ad751f61d4b8645fd97aa01781aca13ad87f482c27e2",
+    "Paper2Math/BlossomNewtonGraphCountedBounds.lean": "69b3f1f3f400b0aa770d8a8b6eb349a13d09d249180304fa38786f0be1c1e203",
+    "Paper2Math/BlossomNewtonGraphInitial.lean": "accd1bd8ae85e7128140f0fe5d8f97b5d2a70539e793bdb23f649ea0d2ea0590",
+    "Paper2Math/BlossomNewtonGraphLoops.lean": "2c81d2f58fd2a97f3201e9d1e702d01c3928c80e9d3613ab6fbec79c70c094eb",
+    "Paper2Math/BlossomNewtonGraphModel.lean": "01acdf9129e7f7a08771178cc710e258fc3cb9019fbc46c12af62a408716bc73",
+    "Paper2Math/BlossomNewtonGraphNumerics.lean": "ffa64cc0e955cd4c907d0047e47721dd18b5cde2ae7d2c9d4a6970f34cc4d852",
+    "Paper2Math/BlossomNewtonGraphRAM.lean": "482192f0efba7ecc11118c4a62b27ad2cd1e0c1c86ce6be226f96ef33d4b659c",
+    "Paper2Math/BlossomNewtonGraphSetup.lean": "484aadd92e81168fc380fae84f5111c63b81c47a7d651cfcd22bc3fb624ed1e1",
+    "Paper2Math/BlossomNewtonGraphSolver.lean": "033698714a7def1b9ad282335c0bec9f10948a6f9c0d358f9364863fbfc3d254",
+    "Paper2Math/BlossomNewtonModel.lean": "03a5fa2591cf3b4979d8ea0918fa5f67538edcf5038362e94e981089c726d612",
+    "Paper2Math/BlossomNewtonOutput.lean": "c89d6b55965aa5efc143b2426de624864264b3cf6473bf111473f75c9e9824f2",
+    "Paper2Math/BlossomNewtonQueries.lean": "50e4f8d5e353106394cf76052153b25113528f78bb93acd8afd8975d6ffe5949",
+    "Paper2Math/BlossomNewtonResidual.lean": "dd0c9c0695f532268c3d9810672969a69ae6005c7fb73fb2a599a7584a52c17b",
+    "Paper2Math/BlossomNewtonRuns.lean": "411c531a778fe818ce995cdfcbbdad226a7e1056cd59786d8e69839738a6ee2e",
+    "Paper2Math/CanonicalFractionalColoring.lean": "7b2ed98ea0a8b6836e93e692537e1977fd9a7852974313cd44e4698ea85b1426",
+    "Paper2Math/CapacitatedConstraints.lean": "3b3224b53de9f86fa3c11c9847bedcdea07ffa00013fad204852d00c67e3daef",
+    "Paper2Math/CapacitatedGraph.lean": "c0334b09abff5b028adcf392b621b87c544036541d5e508e44e5317313077da2",
+    "Paper2Math/CapacitatedProjection.lean": "df9452eb1edf9d42e9647bf5dcea4cd2d94f9cdb7e458c7500526c34b31d77bb",
+    "Paper2Math/CompactPolytopeDescription.lean": "db99f2df21da6c08a83e6decd62519008f823238f6a3870cae737d8b486f7653",
+    "Paper2Math/CompactPolytopeProjection.lean": "a9c2bf1f004b39ac9a15ef83187a1a730014cabf5ba52f04634bf27ea096bd38",
+    "Paper2Math/CompactPolytopeRows.lean": "b2594de520f830edb1aed36a177895f450c1fe5f218581b1b6585eff5ea90a5a",
+    "Paper2Math/CopyEnumeration.lean": "b7abe17b4cd284446e89eba635dd67fc84b2d57cc89e034998f1035850fb8358",
+    "Paper2Math/CopyGraphBridge.lean": "c8ffbefd7623d283f0876c91b59d1e1759d8a224953b46cc0730c1522854e738",
+    "Paper2Math/DKNVRealLoop.lean": "1a450feead301ab11930e636c5a438fd31ac942374f14a1ca45e6ee444688673",
+    "Paper2Math/DKNVRealPotential.lean": "e6476d906fa2bfe29dfd65493f0171ecec117d0773b10d9b395ac32ebe7dac58",
+    "Paper2Math/DKNVRealTheorem.lean": "d499a67b2e85eeb2efbf8d9fd755dfa906d189d4af171f61e35dc954b213a575",
+    "Paper2Math/ExactFractionalColoring.lean": "b81751a0c71bb99d69cb3cba6b5e07bcc50ff2852ba71756a21c4d933bd90cdc",
+    "Paper2Math/FirstIndexCertificate.lean": "ea1b1cbef9c0993810aaadc487636e9cdcc32d6e24532c02189aecb9adf1dd30",
+    "Paper2Math/FullIndexCertificate.lean": "2079380b0b343de46b76a6fab91bc6b3199c31b7301f588c737212c645d8239a",
+    "Paper2Math/GRRealCut.lean": "9b56ccb818e228c03652f181a13e1cdf74f14713a1815dda06d45af085c976d3",
+    "Paper2Math/GRRealOracle.lean": "782128c883281a739f10684b1b5d36bdc00dd3bda1a0a052a2cffcc5328cf1d4",
+    "Paper2Math/GRRealSubmodular.lean": "332112c23efa30141c4910704b1d9684952a1b0cf880ee6c4c9549a99517b0fa",
+    "Paper2Math/GRRealTheorem.lean": "4547708d7be4dd0c7b633392e00ae583d8f9059a09a7e5d6dd3f0d72af24fc05",
+    "Paper2Math/GomoryHuBasics.lean": "079085213651dda130d968b2df93fb160e7b0c7207f89c02d97800ce118c0f47",
+    "Paper2Math/GomoryHuBasis.lean": "6d38605d4b8f733969785079443de4b5ba854d3bfac056d9e098462d73e3b000",
+    "Paper2Math/GomoryHuConstruction.lean": "fbde248b855d49ce741da9e5d39167f112133e60b9a40d612143e242c77d062f",
+    "Paper2Math/GomoryHuCost.lean": "be176cc5deae3db1e9a70b41c1f0d56ae5206c3e7406f47a37f4c4631bc51066",
+    "Paper2Math/GomoryHuLRTBridge.lean": "68f383d3cfe94d317de6fdf24b7ec4c2b0d05b300c9591d162d8b6d8261d9713",
+    "Paper2Math/LRTBlossomScan.lean": "4f7774a8aaebb49031b6a6ae8d7bb4526bbc68985321d30c4675bc809369a905",
+    "Paper2Math/LRTCapacityBounds.lean": "e802c5dd7bb2eb128d9dcc1964e2841b3ac71a64fc42a0bc8960c4d86d48f9d8",
+    "Paper2Math/LRTCost.lean": "e826882104dcb1f3aac5d93983f57cd17f6013ec1a4acf092215a3b478feaa1d",
+    "Paper2Math/LRTCutBasis.lean": "822ee7f85ce8593073641b64f6e47648cce5208516a095215a6a1af8a94a26dd",
+    "Paper2Math/LRTMaterialization.lean": "79fa20eaed2bccf646ec061cdac220f73f88adff905b2029ff8b82fd5cd238ce",
+    "Paper2Math/LRTNormalization.lean": "3443a2c99a6f9e0f85eafb1cd78bafaf8f8e0ab53e22424716cad22724573d10",
+    "Paper2Math/LRTPresentationOrder.lean": "4c6b132efacacac65a266c2900df4b31e194eef458b64119fdde3c90fc18ce54",
+    "Paper2Math/LRTPresentationOrderRegression.lean": "86d04a25ac76b13e75777e8623c00a6bb2eeb4d80206a29c462c01a18646dd76",
+    "Paper2Math/LRTRegression.lean": "e66591679c6bba74b09d8e0130f639414c3980abd3b585bbd196151d4fd81e62",
+    "Paper2Math/LRTRegressionSolver.lean": "29149af644f2bf741a4443572f2c093d78553707c92a5dc3b495d3a9fe57bd1b",
+    "Paper2Math/LRTSolver.lean": "03efe055e9d82a51ae6b174da04026c408a2e4bec4c6eb97eb110b0042bc4c10",
+    "Paper2Math/LRTTransport.lean": "c8e7135608e848c82ae694b0b05130bf8f0422d5c9769aab43cffbb6eed1d8a6",
+    "Paper2Math/LRTWholeClassBridge.lean": "f37a249978f56e787c2e8e32e56e90e9dcd750d6ebbd68b2adbc5bc06df96711",
+    "Paper2Math/LRTWholeClassMaterialization.lean": "0c2ca7a7796164958ccdc684e33ec0b495830ea34fdf14d4cf02b052cbb7195c",
+    "Paper2Math/LRTWholeClassModel.lean": "e4480fecc3af19f8dc6e9fc82ae7be202093e443fc6d683897a16fa44f360d18",
+    "Paper2Math/MatchingPolytopeClosure.lean": "1b0e862f4768070a36fbce947935528faf080be4dcaee5050ad64ba5bbadfae9",
+    "Paper2Math/MatchingSeedIndexCertificate.lean": "278e48393888a8eb050c7f79a47071d0e5283a0c0bfbb25ecba2dfb8bead95f8",
+    "Paper2Math/MixtureSaturation.lean": "724a018a38ea27bb4c48278dd2a19b4055cac38ac0baf0c02800e664c49a19c0",
+    "Paper2Math/OrdinaryMatching.lean": "1ddc8e6a41f59fd0481277de124910a63393de48cc4547c87febfbc7497d561b",
+    "Paper2Math/OrdinaryMixture.lean": "b9962128ae1ad04dbcabf7d65218b7aee093b7fbe719047d1293ef8f34c15820",
+    "Paper2Math/OrdinarySaturation.lean": "c6076b1ed3df828700113c39a8a10f950143ce3458224cc61d4c57d8bacb6ac0",
+    "Paper2Math/RadialCopyBridge.lean": "6871c9b6182cdb04828c6dc8c43be5654ad4aeb196a699132512636e7dc086ce",
+    "Paper2Math/RadialIntegralLift.lean": "45160dc0ddee8ad1fea84e9ff59116ccddb7db437de57856b10c49579186964c",
+    "Paper2Math/RadialMembership.lean": "b1c9d487e71b01cb7b3f5a9aade7e740b42a467087ce1693e51d22454f89eac9",
+    "Paper2Math/RadialSymmetry.lean": "6517827770caf318c921e513ccd6300549010ef28df42b5901be8175a6279a01",
+    "Paper2Math/RationalConvexHull.lean": "513ebf0ab4ebae7724d20db2da4849e768ff781bd6833288886f3bda5c9231c4",
+    "Paper2Math/RationalMatchingPolytope.lean": "cf0459763cd587eb67d27447021c610772c3643963c32e3f86f42a0184ba9db7",
+    "Paper2Math/RealColoringTransport.lean": "ee005c0818fe6e0b30416c05221bf643d0038cca5b6ba7617fd0f745b576cb4e",
+    "Paper2Math/RealCoverBridge.lean": "53731009c7a67ca974173508ab25dd091b3ee5dccb88600b92d15a2fdd90e967",
+    "Paper2Math/RealFractionalColoring.lean": "1ef5ca0dc758fc01e93a668b5e6ebd8cd0ed57abb645fa5d832cb0c20d61aa62",
+    "Paper2Math/RealMatchingPolytope.lean": "6f32a34c5f248d4eadb71d370ef114591241310757b0085eab8cc350f8d1febb",
+    "Paper2Math/WYZRealBilinear.lean": "b50a8d18a4e1e0138c47b5a456af65de732eb32844c580dd414e0a9cd983ab53",
+    "Paper2Math/WYZRealIteration.lean": "326290daed26ecebb8b6054d04569657aef7e832499987f74124f810f1aa5f14",
+    "Paper2Math/WYZRealTernary.lean": "f01acf9547cf824975b0a33e5fa4f4e4c2a5afe0f98e10195010b2cd686f53f1",
+    "Paper2Math.lean": "e08a1ef45e72a5140936108c15902bf46adcbd7df4f7b53c4272eeccc90ec0fd",
+    "evidence/dependency_source_manifest.json": "f43df4664d5fcff67d4c1686d02e108d841c61f04d4ffe020607ab69774570bd",
+    "evidence/toolchain_receipt.json": "a67e77677e33975de953c9d788967b4a378c9adc71b36ab33bd207b531ca0c1f",
+    "lake-manifest.json": "f213b31655458ba7500c781651e00e0421d86868868ebbc109502c54aad9713e",
+    "lakefile.toml": "1fd5139440ab74ac639f74291883560a014bcfbfdee23f5323293b095fb2785a",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "scripts/bootstrap_pinned.py": "96748f8b9b14267c560ba5e6afcf8bb72b37e4c41a876f3044fa5d62ca413dc6",
+    "scripts/fetch_cache.py": "3e8e39cd6eaf595bb317a378cad13d191c3ae97983c3dfc499ec9ca841451e48",
+    "scripts/lean_direct.py": "5b613c08a6b78c609706dbae9e3c007e0b67dd36ceb977456175f149c97425eb",
+    "scripts/pinned_toolchain.py": "5f24ad75dcdcc308392d34ce9c8274df43edf1176cbebac54cfe097a19feaf08",
+    "scripts/verify_foundation.py": "f27f81296fb282236fdbc6186d9f8b71b87f3885a5cec6b4eddb34091d0110d6"
+  },
+  "commands": [
+    {
+      "label": "lean_version",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "--version"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.107,
+      "log": "evidence/release14/lean_version.log",
+      "log_sha256": "20f42f897511ec814f7616bd9a193ae7504aa2f52fb05299eb752936eb77ca6e"
+    },
+    {
+      "label": "compatibility_build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "../compatibility0934",
+      "exit_code": 0,
+      "seconds": 0.15,
+      "log": "evidence/release14/compatibility_build.log",
+      "log_sha256": "53cf11181083f322a9c672fce3da626966969cfa60682282321cc950bf4693ba"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Model",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Model.olean",
+        "OAI/Combinatorics/PerfectMatching/Model.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 4.555,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Model.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Simplex",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Simplex.olean",
+        "OAI/Combinatorics/PerfectMatching/Simplex.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 5.363,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Simplex.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Polyhedron",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Polyhedron.olean",
+        "OAI/Combinatorics/PerfectMatching/Polyhedron.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 5.399,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Polyhedron.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CopyEnumeration",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CopyEnumeration.olean",
+        "Paper2Math/CopyEnumeration.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.643,
+      "log": "evidence/release14/Paper2Math_CopyEnumeration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GRRealSubmodular",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GRRealSubmodular.olean",
+        "Paper2Math/GRRealSubmodular.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.681,
+      "log": "evidence/release14/Paper2Math_GRRealSubmodular.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RealCoverBridge",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RealCoverBridge.olean",
+        "Paper2Math/RealCoverBridge.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.724,
+      "log": "evidence/release14/Paper2Math_RealCoverBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Basic",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Basic.olean",
+        "OAI/Combinatorics/PerfectMatching/Basic.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.021,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Basic.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_WYZRealTernary",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/WYZRealTernary.olean",
+        "Paper2Math/WYZRealTernary.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.975,
+      "log": "evidence/release14/Paper2Math_WYZRealTernary.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTCutBasis",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTCutBasis.olean",
+        "Paper2Math/LRTCutBasis.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 4.705,
+      "log": "evidence/release14/Paper2Math_LRTCutBasis.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GRRealOracle",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GRRealOracle.olean",
+        "Paper2Math/GRRealOracle.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.976,
+      "log": "evidence/release14/Paper2Math_GRRealOracle.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_MixtureSaturation",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/MixtureSaturation.olean",
+        "Paper2Math/MixtureSaturation.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.15,
+      "log": "evidence/release14/Paper2Math_MixtureSaturation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Coupling",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Coupling.olean",
+        "OAI/Combinatorics/PerfectMatching/Coupling.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.577,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Coupling.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RealFractionalColoring",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RealFractionalColoring.olean",
+        "Paper2Math/RealFractionalColoring.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.856,
+      "log": "evidence/release14/Paper2Math_RealFractionalColoring.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_OddCuts",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/OddCuts.olean",
+        "OAI/Combinatorics/PerfectMatching/OddCuts.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.48,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_OddCuts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_WYZRealBilinear",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/WYZRealBilinear.olean",
+        "Paper2Math/WYZRealBilinear.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.47,
+      "log": "evidence/release14/Paper2Math_WYZRealBilinear.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GRRealCut",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GRRealCut.olean",
+        "Paper2Math/GRRealCut.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.422,
+      "log": "evidence/release14/Paper2Math_GRRealCut.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTBlossomScan",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTBlossomScan.olean",
+        "Paper2Math/LRTBlossomScan.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.345,
+      "log": "evidence/release14/Paper2Math_LRTBlossomScan.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RealColoringTransport",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RealColoringTransport.olean",
+        "Paper2Math/RealColoringTransport.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.995,
+      "log": "evidence/release14/Paper2Math_RealColoringTransport.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Contraction",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Contraction.olean",
+        "OAI/Combinatorics/PerfectMatching/Contraction.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.778,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Contraction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GRRealTheorem",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GRRealTheorem.olean",
+        "Paper2Math/GRRealTheorem.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.308,
+      "log": "evidence/release14/Paper2Math_GRRealTheorem.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_WYZRealIteration",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/WYZRealIteration.olean",
+        "Paper2Math/WYZRealIteration.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.235,
+      "log": "evidence/release14/Paper2Math_WYZRealIteration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RealMatchingPolytope",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RealMatchingPolytope.olean",
+        "Paper2Math/RealMatchingPolytope.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.198,
+      "log": "evidence/release14/Paper2Math_RealMatchingPolytope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTNormalization",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTNormalization.olean",
+        "Paper2Math/LRTNormalization.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.04,
+      "log": "evidence/release14/Paper2Math_LRTNormalization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "OAI_Combinatorics_PerfectMatching_Polytope",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/OAI/Combinatorics/PerfectMatching/Polytope.olean",
+        "OAI/Combinatorics/PerfectMatching/Polytope.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.096,
+      "log": "evidence/release14/OAI_Combinatorics_PerfectMatching_Polytope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GomoryHuBasics",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GomoryHuBasics.olean",
+        "Paper2Math/GomoryHuBasics.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.378,
+      "log": "evidence/release14/Paper2Math_GomoryHuBasics.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_DKNVRealPotential",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/DKNVRealPotential.olean",
+        "Paper2Math/DKNVRealPotential.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.627,
+      "log": "evidence/release14/Paper2Math_DKNVRealPotential.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CopyGraphBridge",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CopyGraphBridge.olean",
+        "Paper2Math/CopyGraphBridge.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.521,
+      "log": "evidence/release14/Paper2Math_CopyGraphBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTWholeClassModel",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTWholeClassModel.olean",
+        "Paper2Math/LRTWholeClassModel.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.782,
+      "log": "evidence/release14/Paper2Math_LRTWholeClassModel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GomoryHuBasis",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GomoryHuBasis.olean",
+        "Paper2Math/GomoryHuBasis.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.625,
+      "log": "evidence/release14/Paper2Math_GomoryHuBasis.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_OrdinaryMatching",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/OrdinaryMatching.olean",
+        "Paper2Math/OrdinaryMatching.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.82,
+      "log": "evidence/release14/Paper2Math_OrdinaryMatching.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GomoryHuConstruction",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GomoryHuConstruction.olean",
+        "Paper2Math/GomoryHuConstruction.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.726,
+      "log": "evidence/release14/Paper2Math_GomoryHuConstruction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_DKNVRealLoop",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/DKNVRealLoop.olean",
+        "Paper2Math/DKNVRealLoop.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.886,
+      "log": "evidence/release14/Paper2Math_DKNVRealLoop.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CapacitatedGraph",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CapacitatedGraph.olean",
+        "Paper2Math/CapacitatedGraph.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.743,
+      "log": "evidence/release14/Paper2Math_CapacitatedGraph.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_OrdinaryMixture",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/OrdinaryMixture.olean",
+        "Paper2Math/OrdinaryMixture.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.34,
+      "log": "evidence/release14/Paper2Math_OrdinaryMixture.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_OrdinarySaturation",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/OrdinarySaturation.olean",
+        "Paper2Math/OrdinarySaturation.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.289,
+      "log": "evidence/release14/Paper2Math_OrdinarySaturation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GomoryHuCost",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GomoryHuCost.olean",
+        "Paper2Math/GomoryHuCost.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.766,
+      "log": "evidence/release14/Paper2Math_GomoryHuCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_GomoryHuLRTBridge",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/GomoryHuLRTBridge.olean",
+        "Paper2Math/GomoryHuLRTBridge.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.9,
+      "log": "evidence/release14/Paper2Math_GomoryHuLRTBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_DKNVRealTheorem",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/DKNVRealTheorem.olean",
+        "Paper2Math/DKNVRealTheorem.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.03,
+      "log": "evidence/release14/Paper2Math_DKNVRealTheorem.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CapacitatedConstraints",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CapacitatedConstraints.olean",
+        "Paper2Math/CapacitatedConstraints.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.276,
+      "log": "evidence/release14/Paper2Math_CapacitatedConstraints.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RadialSymmetry",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RadialSymmetry.olean",
+        "Paper2Math/RadialSymmetry.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.477,
+      "log": "evidence/release14/Paper2Math_RadialSymmetry.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CapacitatedProjection",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CapacitatedProjection.olean",
+        "Paper2Math/CapacitatedProjection.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.611,
+      "log": "evidence/release14/Paper2Math_CapacitatedProjection.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RationalConvexHull",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RationalConvexHull.olean",
+        "Paper2Math/RationalConvexHull.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.093,
+      "log": "evidence/release14/Paper2Math_RationalConvexHull.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTSolver",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTSolver.olean",
+        "Paper2Math/LRTSolver.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.401,
+      "log": "evidence/release14/Paper2Math_LRTSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RadialIntegralLift",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RadialIntegralLift.olean",
+        "Paper2Math/RadialIntegralLift.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.601,
+      "log": "evidence/release14/Paper2Math_RadialIntegralLift.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonModel",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonModel.olean",
+        "Paper2Math/BlossomNewtonModel.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.198,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonModel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_MatchingPolytopeClosure",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/MatchingPolytopeClosure.olean",
+        "Paper2Math/MatchingPolytopeClosure.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.168,
+      "log": "evidence/release14/Paper2Math_MatchingPolytopeClosure.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTTransport",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTTransport.olean",
+        "Paper2Math/LRTTransport.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.231,
+      "log": "evidence/release14/Paper2Math_LRTTransport.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonAdapter",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonAdapter.olean",
+        "Paper2Math/BlossomNewtonAdapter.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.132,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonAdapter.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTCost",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTCost.olean",
+        "Paper2Math/LRTCost.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 4.829,
+      "log": "evidence/release14/Paper2Math_LRTCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonResidual",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonResidual.olean",
+        "Paper2Math/BlossomNewtonResidual.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.549,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonResidual.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CanonicalFractionalColoring",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CanonicalFractionalColoring.olean",
+        "Paper2Math/CanonicalFractionalColoring.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.455,
+      "log": "evidence/release14/Paper2Math_CanonicalFractionalColoring.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_FullIndexCertificate",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/FullIndexCertificate.olean",
+        "Paper2Math/FullIndexCertificate.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.142,
+      "log": "evidence/release14/Paper2Math_FullIndexCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RationalMatchingPolytope",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RationalMatchingPolytope.olean",
+        "Paper2Math/RationalMatchingPolytope.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.148,
+      "log": "evidence/release14/Paper2Math_RationalMatchingPolytope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTCapacityBounds",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTCapacityBounds.olean",
+        "Paper2Math/LRTCapacityBounds.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.562,
+      "log": "evidence/release14/Paper2Math_LRTCapacityBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTWholeClassBridge",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTWholeClassBridge.olean",
+        "Paper2Math/LRTWholeClassBridge.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.407,
+      "log": "evidence/release14/Paper2Math_LRTWholeClassBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonRuns",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonRuns.olean",
+        "Paper2Math/BlossomNewtonRuns.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.369,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonRuns.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_ExactFractionalColoring",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/ExactFractionalColoring.olean",
+        "Paper2Math/ExactFractionalColoring.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.854,
+      "log": "evidence/release14/Paper2Math_ExactFractionalColoring.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTMaterialization",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTMaterialization.olean",
+        "Paper2Math/LRTMaterialization.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 5.308,
+      "log": "evidence/release14/Paper2Math_LRTMaterialization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonQueries",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonQueries.olean",
+        "Paper2Math/BlossomNewtonQueries.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.449,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonQueries.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_FirstIndexCertificate",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/FirstIndexCertificate.olean",
+        "Paper2Math/FirstIndexCertificate.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.325,
+      "log": "evidence/release14/Paper2Math_FirstIndexCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_MatchingSeedIndexCertificate",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/MatchingSeedIndexCertificate.olean",
+        "Paper2Math/MatchingSeedIndexCertificate.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.349,
+      "log": "evidence/release14/Paper2Math_MatchingSeedIndexCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RadialCopyBridge",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RadialCopyBridge.olean",
+        "Paper2Math/RadialCopyBridge.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.392,
+      "log": "evidence/release14/Paper2Math_RadialCopyBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonBits",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonBits.olean",
+        "Paper2Math/BlossomNewtonBits.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.878,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_RadialMembership",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/RadialMembership.olean",
+        "Paper2Math/RadialMembership.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.165,
+      "log": "evidence/release14/Paper2Math_RadialMembership.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphModel",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphModel.olean",
+        "Paper2Math/BlossomNewtonGraphModel.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.394,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphModel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonOutput",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonOutput.olean",
+        "Paper2Math/BlossomNewtonOutput.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.286,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonOutput.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CompactPolytopeProjection",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CompactPolytopeProjection.olean",
+        "Paper2Math/CompactPolytopeProjection.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.047,
+      "log": "evidence/release14/Paper2Math_CompactPolytopeProjection.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonExecution",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonExecution.olean",
+        "Paper2Math/BlossomNewtonExecution.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.491,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonExecution.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphBounds",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphBounds.olean",
+        "Paper2Math/BlossomNewtonGraphBounds.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.5,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CompactPolytopeRows",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CompactPolytopeRows.olean",
+        "Paper2Math/CompactPolytopeRows.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.167,
+      "log": "evidence/release14/Paper2Math_CompactPolytopeRows.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphSolver",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphSolver.olean",
+        "Paper2Math/BlossomNewtonGraphSolver.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.364,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_CompactPolytopeDescription",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/CompactPolytopeDescription.olean",
+        "Paper2Math/CompactPolytopeDescription.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.431,
+      "log": "evidence/release14/Paper2Math_CompactPolytopeDescription.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphCost",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphCost.olean",
+        "Paper2Math/BlossomNewtonGraphCost.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.573,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphNumerics",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphNumerics.olean",
+        "Paper2Math/BlossomNewtonGraphNumerics.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.363,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphNumerics.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphRAM",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphRAM.olean",
+        "Paper2Math/BlossomNewtonGraphRAM.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.616,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphRAM.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphSetup",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphSetup.olean",
+        "Paper2Math/BlossomNewtonGraphSetup.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.8,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphSetup.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphLoops",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphLoops.olean",
+        "Paper2Math/BlossomNewtonGraphLoops.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.655,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphLoops.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphInitial",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphInitial.olean",
+        "Paper2Math/BlossomNewtonGraphInitial.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.403,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphInitial.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTWholeClassMaterialization",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTWholeClassMaterialization.olean",
+        "Paper2Math/LRTWholeClassMaterialization.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 8.682,
+      "log": "evidence/release14/Paper2Math_LRTWholeClassMaterialization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphCounted",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphCounted.olean",
+        "Paper2Math/BlossomNewtonGraphCounted.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.49,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphCounted.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonConcreteCost",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonConcreteCost.olean",
+        "Paper2Math/BlossomNewtonConcreteCost.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.739,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonConcreteCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTPresentationOrder",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTPresentationOrder.olean",
+        "Paper2Math/LRTPresentationOrder.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.75,
+      "log": "evidence/release14/Paper2Math_LRTPresentationOrder.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTPresentationOrderRegression",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTPresentationOrderRegression.olean",
+        "Paper2Math/LRTPresentationOrderRegression.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.76,
+      "log": "evidence/release14/Paper2Math_LRTPresentationOrderRegression.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonGraphCountedBounds",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonGraphCountedBounds.olean",
+        "Paper2Math/BlossomNewtonGraphCountedBounds.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.41,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonGraphCountedBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTRegression",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTRegression.olean",
+        "Paper2Math/LRTRegression.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 40.235,
+      "log": "evidence/release14/Paper2Math_LRTRegression.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonCertificate",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonCertificate.olean",
+        "Paper2Math/BlossomNewtonCertificate.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.591,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_LRTRegressionSolver",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/LRTRegressionSolver.olean",
+        "Paper2Math/LRTRegressionSolver.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.203,
+      "log": "evidence/release14/Paper2Math_LRTRegressionSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonCertificateOutput",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonCertificateOutput.olean",
+        "Paper2Math/BlossomNewtonCertificateOutput.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.723,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonCertificateOutput.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "Paper2Math_BlossomNewtonCertificateNumerics",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math/BlossomNewtonCertificateNumerics.olean",
+        "Paper2Math/BlossomNewtonCertificateNumerics.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.824,
+      "log": "evidence/release14/Paper2Math_BlossomNewtonCertificateNumerics.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "public_entry_point",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Paper2Math.olean",
+        "Paper2Math.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.06,
+      "log": "evidence/release14/public_entry_point.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "signatures",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "evidence/release14/FoundationSignaturesAudit.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 3.405,
+      "log": "evidence/release14/signatures.log",
+      "log_sha256": "4a2b6ccaeb2d61f9cef02bca9ce45725231a19a1180efdd0170583f3429f349f"
+    },
+    {
+      "label": "axioms",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "evidence/release14/FoundationAxiomsAudit.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.669,
+      "log": "evidence/release14/axioms.log",
+      "log_sha256": "1801d98191fd43c77a85dce6ca951becd482dd5f07859a9a8bc426d55764f24a"
+    },
+    {
+      "label": "order_regressions",
+      "command": [
+        "python3",
+        "scripts/lean_direct.py",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "evidence/release14/OrderRegressionAudit.lean"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.022,
+      "log": "evidence/release14/order_regressions.log",
+      "log_sha256": "d0f63cb698a93b8874dd753e431960f4cef7edb5543b52785fdab76a12e2c9df"
+    }
+  ]
+}

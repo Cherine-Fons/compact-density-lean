@@ -1,0 +1,41 @@
+--- upstream/OAI/Combinatorics/PerfectMatching/Polyhedron.lean
++++ capsule/OAI/Combinatorics/PerfectMatching/Polyhedron.lean
+@@ -1,4 +1,11 @@
+-import Mathlib
++import Mathlib.Analysis.Convex.KreinMilman
++import Mathlib.Analysis.Normed.Module.FiniteDimension
++import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
++import Mathlib.Combinatorics.SimpleGraph.Tutte
++import Mathlib.Tactic.FunProp
++import Mathlib.Tactic.Linarith
++import Mathlib.Tactic.NormNum
++import Mathlib.Tactic.Ring
+ 
+ namespace OAI
+ 
+--- upstream/OAI/Combinatorics/PerfectMatching/Simplex.lean
++++ capsule/OAI/Combinatorics/PerfectMatching/Simplex.lean
+@@ -1,4 +1,12 @@
+-import Mathlib
++import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
++import Mathlib.Analysis.Convex.Combination
++import Mathlib.Analysis.Normed.Module.FiniteDimension
++import Mathlib.Tactic.FunProp
++import Mathlib.Tactic.Linarith
++import Mathlib.Tactic.NormNum
++import Mathlib.Tactic.Ring
++import Mathlib.Tactic.Tauto
++import Mathlib.Tactic.Push
+ 
+ namespace OAI
+ 
+--- upstream/OAI/Combinatorics/PerfectMatching/Model.lean
++++ capsule/OAI/Combinatorics/PerfectMatching/Model.lean
+@@ -1,4 +1,6 @@
+-import Mathlib
++import Mathlib.Data.Fintype.Powerset
++import Mathlib.Data.Fintype.BigOperators
++import Mathlib.Data.Nat.Bits
+ 
+ namespace OAI
+ 

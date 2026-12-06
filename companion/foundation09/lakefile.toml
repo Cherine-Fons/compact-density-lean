@@ -1,0 +1,17 @@
+name = "paper2_polytope_foundation"
+version = "0.2.0"
+defaultTargets = ["Paper2Math"]
+
+[[require]]
+name = "paper2LeanVerification"
+path = "../compatibility0934"
+
+[[require]]
+name = "mathlib"
+path = ".lake/packages/mathlib"
+
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "Paper2Math"

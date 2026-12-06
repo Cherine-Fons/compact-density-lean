@@ -1,0 +1,32 @@
+--- primary/AggregationSortCost.lean
++++ compatibility/AggregationSortCost.lean
+@@ -140,10 +140,10 @@
+         change (mergeCounted le (sortFuel le k (all.take p)).value
+           (sortFuel le k (all.drop p)).value).value = all.mergeSort le
+         rw [merge_counted_refines, ih _ hl, ih _ hr]
+-        have he := List.mergeSort_append (le := le) (all.take p) (all.drop p)
+-          (by simp only [List.length_take, List.length_drop]; dsimp [p]; omega)
+-          (by simp only [List.length_take, List.length_drop]; dsimp [p]; omega)
+-        simpa only [List.take_append_drop] using he.symm
++        change List.merge ((all.take p).mergeSort le) ((all.drop p).mergeSort le) le =
++          (x :: y :: xs).mergeSort le
++        rw [List.mergeSort, List.MergeSort.Internal.splitInTwo_fst,
++          List.MergeSort.Internal.splitInTwo_snd]
+ 
+ def countedSort {α : Type} (le : α → α → Bool) (xs : List α) : SortedResult α :=
+   sortFuel le (xs.length.log2 + 1) xs
+--- primary/WYZProgress.lean
++++ compatibility/WYZProgress.lean
+@@ -20,8 +20,10 @@
+     unfold Fractional.residual at he
+     grind
+   have hb := Rat.mul_pos hn hh
+-  unfold progress
+-  grind
++  have he : (Fractional.ratio c h x*h y-c y)*h x = c x*h y-c y*h x := by
++    grind
++  rw [he] at hb
++  exact hb
+ 
+ theorem progress_step_inequality (D : List α) (c h : α → Rat)
+     (hp : Fractional.PositiveDenominators D h) (x y z : α) (hx : x∈D)

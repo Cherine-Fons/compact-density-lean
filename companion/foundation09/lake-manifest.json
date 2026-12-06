@@ -1,0 +1,99 @@
+{
+  "version": "1.2.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "name": "paper2LeanVerification",
+      "scope": "",
+      "inherited": false,
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "type": "path",
+      "dir": "../compatibility0934"
+    },
+    {
+      "name": "mathlib",
+      "scope": "",
+      "inherited": false,
+      "configFile": "lakefile.lean",
+      "manifestFile": "lake-manifest.json",
+      "type": "path",
+      "dir": ".lake/packages/mathlib"
+    },
+    {
+      "name": "plausible",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/importGraph"
+    },
+    {
+      "name": "proofwidgets",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.lean",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/proofwidgets"
+    },
+    {
+      "name": "aesop",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/aesop"
+    },
+    {
+      "name": "Qq",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/Qq"
+    },
+    {
+      "name": "batteries",
+      "scope": "leanprover-community",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/batteries"
+    },
+    {
+      "name": "Cli",
+      "scope": "leanprover",
+      "configFile": "lakefile.toml",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "type": "path",
+      "dir": ".lake/packages/Cli"
+    }
+  ],
+  "name": "paper2_polytope_foundation",
+  "lakeDir": ".lake",
+  "fixedToolchain": true
+}

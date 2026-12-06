@@ -1,0 +1,5 @@
+/toolchains/
+**/.lake/
+**/__pycache__/
+**/.DS_Store
+/foundation09/evidence/release14/

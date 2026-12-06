@@ -1,0 +1,6 @@
+name = "paper2LeanVerification"
+version = "0.8.0"
+defaultTargets = ["Paper2"]
+
+[[lean_lib]]
+name = "Paper2"

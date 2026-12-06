@@ -1,0 +1,5390 @@
+[
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.indicator_nonneg",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 39
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.indicator_le_one",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 45
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.continuous_mean",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 51
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mean_mem_polytope",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 65
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mean_single",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 76
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_polytope_iff",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 84
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.compact_feasibleLaws",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 100
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.compact_polytope",
+    "module": "OAI.Combinatorics.PerfectMatching.Basic",
+    "file": "OAI/Combinatorics/PerfectMatching/Basic.lean",
+    "line": 106
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_incident_some",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 40
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_incident_none",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 61
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundaryEdge_mem",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 73
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundaryEdge_crosses",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 78
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.eq_boundaryEdge",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 83
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_liftedEdges",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 92
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.liftedEdges_keep",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 104
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.lifted_cross_eq_boundary",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 111
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundary_mem_lifted",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 118
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.crosses_of_kept_both",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 123
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.lifted_other_subset",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 132
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_glued_left",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 144
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_glued_right",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 158
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.glued_perfect",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 176
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.indicator_glue_left",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 213
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.indicator_glue_right",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 221
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundary_eq_iff_mem",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 229
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundary_fiber",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 240
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.boundary_fiber_zero",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 251
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.couple_laws",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 262
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_liftVertices",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 307
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.sideMap_some",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 312
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.liftVertices_card",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 316
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_cut_crosses",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 340
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.crosses_lift_kept",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 347
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_cutMass",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 356
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_degree_some",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 366
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.onSide_degree_none",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 380
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.odd_compl_of_even",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 392
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.restriction_mem_constraints",
+    "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+    "file": "OAI/Combinatorics/PerfectMatching/Contraction.lean",
+    "line": 403
+  },
+  {
+    "name": "OAI.MatchingEntropy.fiberMass_nonneg",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 20
+  },
+  {
+    "name": "OAI.MatchingEntropy.le_fiberMass_self",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 27
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_nonneg",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 40
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_first",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 48
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_second",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 68
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_mem_simplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 88
+  },
+  {
+    "name": "OAI.MatchingEntropy.sum_subtype_supported",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 97
+  },
+  {
+    "name": "OAI.MatchingEntropy.compatible_jointLaw_mem_simplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 107
+  },
+  {
+    "name": "OAI.MatchingEntropy.fiberMass_sum",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 117
+  },
+  {
+    "name": "OAI.MatchingEntropy.fiberMass_expect",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 123
+  },
+  {
+    "name": "OAI.MatchingEntropy.fiberMass_mem_simplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 134
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_expect_first",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 139
+  },
+  {
+    "name": "OAI.MatchingEntropy.jointLaw_expect_second",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 146
+  },
+  {
+    "name": "OAI.MatchingEntropy.compatible_jointLaw_expect_first",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 153
+  },
+  {
+    "name": "OAI.MatchingEntropy.compatible_jointLaw_expect_second",
+    "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+    "file": "OAI/Combinatorics/PerfectMatching/Coupling.lean",
+    "line": 163
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.mem_cut",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 43
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.crosses_compl",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 47
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.cut_compl",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 53
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.degree_indicator",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 57
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.degree_mean",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 72
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.incidence_sum",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 89
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.matching_incidence_count",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 104
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.matching_crosses_odd",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 124
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.degree_linear",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 143
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.cutMass_linear",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 152
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.convex_constraintPolytope",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 157
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.indicator_mem_constraintPolytope",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 171
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.polytope_subset_constraintPolytope",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 183
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.constraint_coordinate_le_one",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 191
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.continuous_degree",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 201
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.continuous_cutMass",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 209
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.isClosed_constraintPolytope",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 215
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.isCompact_constraintPolytope",
+    "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "file": "OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+    "line": 224
+  },
+  {
+    "name": "OAI.MatchingEntropy.finitePolyhedron_eventually_line",
+    "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+    "file": "OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+    "line": 30
+  },
+  {
+    "name": "OAI.MatchingEntropy.finitePolyhedron_eventually_expand",
+    "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+    "file": "OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+    "line": 49
+  },
+  {
+    "name": "OAI.MatchingEntropy.extreme_point_direction_zero",
+    "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+    "file": "OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+    "line": 68
+  },
+  {
+    "name": "OAI.MatchingEntropy.quotient_finrank_le_of_ker_le",
+    "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+    "file": "OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+    "line": 97
+  },
+  {
+    "name": "OAI.MatchingEntropy.quotient_finrank_le_pair",
+    "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+    "file": "OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+    "line": 105
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.supportSimple_edge",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 30
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.sum_pred_le_one",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 33
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.odd_family_bound",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 49
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.supportSimple_has_perfectMatching",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 138
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.exists_supported_matching",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 194
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.crosses_singleton",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 240
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.cutMass_singleton",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 248
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.constraint_eventually_line",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 254
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.degree_sub",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 293
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.cutMass_sub",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 299
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.trivial_tight_cut_preserved",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 306
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.extreme_no_tight_integral",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 325
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.constraint_subset_polytope_aux",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 345
+  },
+  {
+    "name": "OAI.MatchingEntropy.LooplessGraph.polytope_eq_constraints",
+    "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+    "file": "OAI/Combinatorics/PerfectMatching/Polytope.lean",
+    "line": 384
+  },
+  {
+    "name": "OAI.MatchingEntropy.probabilitySimplex_eq_range",
+    "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+    "file": "OAI/Combinatorics/PerfectMatching/Simplex.lean",
+    "line": 28
+  },
+  {
+    "name": "OAI.MatchingEntropy.convex_probabilitySimplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+    "file": "OAI/Combinatorics/PerfectMatching/Simplex.lean",
+    "line": 35
+  },
+  {
+    "name": "OAI.MatchingEntropy.single_mem_probabilitySimplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+    "file": "OAI/Combinatorics/PerfectMatching/Simplex.lean",
+    "line": 46
+  },
+  {
+    "name": "OAI.MatchingEntropy.probabilitySimplex_le_one",
+    "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+    "file": "OAI/Combinatorics/PerfectMatching/Simplex.lean",
+    "line": 54
+  },
+  {
+    "name": "OAI.MatchingEntropy.isCompact_probabilitySimplex",
+    "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+    "file": "OAI/Combinatorics/PerfectMatching/Simplex.lean",
+    "line": 59
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_full_nonempty",
+    "module": "Paper2Math.BlossomNewtonAdapter",
+    "file": "Paper2Math/BlossomNewtonAdapter.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_feasible",
+    "module": "Paper2Math.BlossomNewtonAdapter",
+    "file": "Paper2Math/BlossomNewtonAdapter.lean",
+    "line": 22
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.reflection_feasible",
+    "module": "Paper2Math.BlossomNewtonAdapter",
+    "file": "Paper2Math/BlossomNewtonAdapter.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_minimum_nonpositive",
+    "module": "Paper2Math.BlossomNewtonAdapter",
+    "file": "Paper2Math/BlossomNewtonAdapter.lean",
+    "line": 37
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_parameter_height",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 16
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.reflected_height",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 25
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.parameter_run_height",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.parameter_run_bits",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_standard_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_reflection_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.advanced_parameter_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 89
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_query_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 99
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_query_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 107
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.initial_state_parameter",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 124
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_query_run",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 135
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_query_bits",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 152
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_query_shape",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 162
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_query_bits",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 179
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_query_bits_rate",
+    "module": "Paper2Math.BlossomNewtonBits",
+    "file": "Paper2Math/BlossomNewtonBits.lean",
+    "line": 196
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.concrete_envelope_bound",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_operations",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_operations",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_trace",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_trace",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_certificate",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_certificate",
+    "module": "Paper2Math.BlossomNewtonCertificate",
+    "file": "Paper2Math/BlossomNewtonCertificate.lean",
+    "line": 97
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_height",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 13
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_finite_costs",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_flow_prefix_bits",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_height",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_finite_costs",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 48
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_flow_prefix_bits",
+    "module": "Paper2Math.BlossomNewtonCertificateNumerics",
+    "file": "Paper2Math/BlossomNewtonCertificateNumerics.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_density_witness",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 11
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_gamma_witness",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_solver_degree_exit",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_density_witness",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 40
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_gamma_witness",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_solver_degree_exit",
+    "module": "Paper2Math.BlossomNewtonCertificateOutput",
+    "file": "Paper2Math/BlossomNewtonCertificateOutput.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.concrete_model_refines",
+    "module": "Paper2Math.BlossomNewtonConcreteCost",
+    "file": "Paper2Math/BlossomNewtonConcreteCost.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.concrete_model_operations",
+    "module": "Paper2Math.BlossomNewtonConcreteCost",
+    "file": "Paper2Math/BlossomNewtonConcreteCost.lean",
+    "line": 35
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_step_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 40
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_step_run_queries",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 52
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_run_queries",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 90
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 104
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 134
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_run_refines",
+    "module": "Paper2Math.BlossomNewtonExecution",
+    "file": "Paper2Math/BlossomNewtonExecution.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_terminates",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_terminates",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_answer_selected",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_answer_selected",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_trace_count",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_trace_count",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_query_degree_feasible",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_query_degree_feasible",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_query_parameter_bits",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 93
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_query_parameter_bits",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 99
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_output_parameter_bits",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 108
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_output_parameter_bits",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 116
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.above_degree_returned_pair",
+    "module": "Paper2Math.BlossomNewtonGraphBounds",
+    "file": "Paper2Math/BlossomNewtonGraphBounds.lean",
+    "line": 130
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.erase_pack",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.internal_value",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 40
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.internal_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.support_read_bound",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.scalars_value",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 73
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.scalars_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 85
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.residual_value",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.residual_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCost",
+    "file": "Paper2Math/BlossomNewtonGraphCost.lean",
+    "line": 104
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_with_base_refines",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_with_base_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_with_base_refines",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_with_base_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 85
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 112
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 122
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 141
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 151
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_output_parameter",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 170
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_output_parameter",
+    "module": "Paper2Math.BlossomNewtonGraphCounted",
+    "file": "Paper2Math/BlossomNewtonGraphCounted.lean",
+    "line": 177
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.scalar_dimension_bound",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 16
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.local_envelope_bounds",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_counted_rate",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_counted_rate",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_counted_correct",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_counted_correct",
+    "module": "Paper2Math.BlossomNewtonGraphCountedBounds",
+    "file": "Paper2Math/BlossomNewtonGraphCountedBounds.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.initial_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphInitial",
+    "file": "Paper2Math/BlossomNewtonGraphInitial.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.initial_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphInitial",
+    "file": "Paper2Math/BlossomNewtonGraphInitial.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_loop_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_queries_outcome",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 65
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_loop_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 75
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.trace_charge_bound",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 98
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_loop_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 104
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_loop_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphLoops",
+    "file": "Paper2Math/BlossomNewtonGraphLoops.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.positive_domain",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.positive_member",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 31
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.degree_vertex_attains",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.base_value",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.base_height",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.data_bound",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.real_binary_dot_int",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.coefficients_c_length",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.coefficients_h_length",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.c_linear",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 91
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.h_linear",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 96
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.pair_ratio_cast",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.answer_value",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 105
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.answer_is_fractional_index",
+    "module": "Paper2Math.BlossomNewtonGraphModel",
+    "file": "Paper2Math/BlossomNewtonGraphModel.lean",
+    "line": 136
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_actual_query_height",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_actual_query_height",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_query_finite_costs",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_query_finite_costs",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.query_flow_graph_count",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.query_flow_graph_size",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 88
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_all_flow_prefix_bits",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 97
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_all_flow_prefix_bits",
+    "module": "Paper2Math.BlossomNewtonGraphNumerics",
+    "file": "Paper2Math/BlossomNewtonGraphNumerics.lean",
+    "line": 115
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.query_refines",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.query_operations",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_step_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 153
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_step_counted_refines",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 172
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_step_operations",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 201
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_step_operations",
+    "module": "Paper2Math.BlossomNewtonGraphRAM",
+    "file": "Paper2Math/BlossomNewtonGraphRAM.lean",
+    "line": 215
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.degree_setup_value",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.degree_setup_operations",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_fuel_counted_value",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_fuel_counted_value",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 52
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.standard_fuel_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.accelerated_fuel_counted_operations",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.BlossomGraphCost.setup_operations_bound",
+    "module": "Paper2Math.BlossomNewtonGraphSetup",
+    "file": "Paper2Math/BlossomNewtonGraphSetup.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.stored_value_cast",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 17
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.stored_degree_feasible",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_refines",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_refines",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.standard_complete_certificate",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.BlossomGraph.accelerated_complete_certificate",
+    "module": "Paper2Math.BlossomNewtonGraphSolver",
+    "file": "Paper2Math/BlossomNewtonGraphSolver.lean",
+    "line": 93
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.mem_positive_domain",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.real_denominator_positive",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.real_value_mul",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.reflected_real_value",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 54
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.residual_clearing",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.raw_negative_iff",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.raw_nonnegative_iff",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.negative_denominator_positive",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.full_minimizer_positive_minimizer",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.positive_denominators",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 112
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_real_value",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 124
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_residual_self",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 131
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_negative_real_ratio",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 137
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.ratio_le_of_residual_nonnegative",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 142
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_positive",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 157
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_positive_domain_nonempty",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 161
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_real_nonterminal",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 168
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.state_standard_increases",
+    "module": "Paper2Math.BlossomNewtonModel",
+    "file": "Paper2Math/BlossomNewtonModel.lean",
+    "line": 174
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.answer_parameter_value",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 15
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_step_stop_parameter",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 20
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_stop_parameter",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_query_in_accelerated_step",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_output_queried",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_output_queried",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_output_queried",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_output_queried",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_queries_feasible",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_queries_feasible",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 133
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_queries_feasible",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 147
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_queries_feasible",
+    "module": "Paper2Math.BlossomNewtonOutput",
+    "file": "Paper2Math/BlossomNewtonOutput.lean",
+    "line": 156
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.index_answer_characterization",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_solver_terminates",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_solver_terminates",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_query_shape",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 111
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_query_count",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 119
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_query_count",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 124
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_query_count",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 136
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_query_count",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 151
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_query_count",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 160
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_query_rate",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 169
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_query_rate",
+    "module": "Paper2Math.BlossomNewtonQueries",
+    "file": "Paper2Math/BlossomNewtonQueries.lean",
+    "line": 178
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.zero_member_residual",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 14
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.negative_full_minimum_iff",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.negative_full_is_positive_minimum",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.full_positive_same_minimum",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.full_minimum_with_zero",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.full_minimum_without_zero",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.full_minimum_empty_positive",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.trivial_member_masks_strictly_positive_residuals",
+    "module": "Paper2Math.BlossomNewtonResidual",
+    "file": "Paper2Math/BlossomNewtonResidual.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_negative_value",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.reflection_negative_value",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 16
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.nonnegative_full_positive_witness",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 22
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_step_parameter",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_parameter",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_step_continues",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 57
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_none_run",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_none_run",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 110
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.standard_loop_terminates",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 127
+  },
+  {
+    "name": "Paper2Math.BlossomNewton.accelerated_loop_terminates",
+    "module": "Paper2Math.BlossomNewtonRuns",
+    "file": "Paper2Math/BlossomNewtonRuns.lean",
+    "line": 144
+  },
+  {
+    "name": "Paper2Math.canonical_to_list_total",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.canonical_to_list_coverage",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 52
+  },
+  {
+    "name": "Paper2Math.canonical_to_list_coloring",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.actual_matching_delta_sum",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 73
+  },
+  {
+    "name": "Paper2Math.real_to_canonical_total",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.real_to_canonical_coverage",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 103
+  },
+  {
+    "name": "Paper2Math.real_to_canonical_nonnegative",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 125
+  },
+  {
+    "name": "Paper2Math.real_to_canonical_coloring",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 140
+  },
+  {
+    "name": "Paper2Math.canonical_fractional_index_iff_real",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 150
+  },
+  {
+    "name": "Paper2Math.executable_index_solver_is_canonical_fractional_index",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 169
+  },
+  {
+    "name": "Paper2Math.general_index_ram_is_canonical_fractional_index",
+    "module": "Paper2Math.CanonicalFractionalColoring",
+    "file": "Paper2Math/CanonicalFractionalColoring.lean",
+    "line": 176
+  },
+  {
+    "name": "Paper2Math.Capacitated.unsplit_slot_count",
+    "module": "Paper2Math.CapacitatedConstraints",
+    "file": "Paper2Math/CapacitatedConstraints.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.Capacitated.unsplit_shore_card",
+    "module": "Paper2Math.CapacitatedConstraints",
+    "file": "Paper2Math/CapacitatedConstraints.lean",
+    "line": 39
+  },
+  {
+    "name": "Paper2Math.Capacitated.unsplit_shore_mass",
+    "module": "Paper2Math.CapacitatedConstraints",
+    "file": "Paper2Math/CapacitatedConstraints.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2Math.Capacitated.paper_gadget_floor_constraints",
+    "module": "Paper2Math.CapacitatedConstraints",
+    "file": "Paper2Math/CapacitatedConstraints.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.Capacitated.paper_gadget_constraints",
+    "module": "Paper2Math.CapacitatedConstraints",
+    "file": "Paper2Math/CapacitatedConstraints.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.Capacitated.mem_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.Capacitated.card_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.Capacitated.slot_count_le",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.Capacitated.selected_slots_mem",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 65
+  },
+  {
+    "name": "Paper2Math.Capacitated.internal_mass_formula",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 78
+  },
+  {
+    "name": "Paper2Math.Capacitated.shore_card_formula",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 96
+  },
+  {
+    "name": "Paper2Math.Capacitated.partial_block_rounding",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 106
+  },
+  {
+    "name": "Paper2Math.Capacitated.slot_degree",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 134
+  },
+  {
+    "name": "Paper2Math.Capacitated.incidence_degree",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 150
+  },
+  {
+    "name": "Paper2Math.Capacitated.weight_nonnegative",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 163
+  },
+  {
+    "name": "Paper2Math.Capacitated.degree_le_one",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 172
+  },
+  {
+    "name": "Paper2Math.Capacitated.internal_cross_le_card",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 188
+  },
+  {
+    "name": "Paper2Math.Capacitated.one_slot_mass_nonnegative",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 218
+  },
+  {
+    "name": "Paper2Math.Capacitated.one_slot_mass_le_degree",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 228
+  },
+  {
+    "name": "Paper2Math.Capacitated.incidence_not_in_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 243
+  },
+  {
+    "name": "Paper2Math.Capacitated.slot_count_remove",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 248
+  },
+  {
+    "name": "Paper2Math.Capacitated.slot_count_inter",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 262
+  },
+  {
+    "name": "Paper2Math.Capacitated.card_remove_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 278
+  },
+  {
+    "name": "Paper2Math.Capacitated.slot_mem_slots_iff",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 285
+  },
+  {
+    "name": "Paper2Math.Capacitated.cross_remove_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 297
+  },
+  {
+    "name": "Paper2Math.Capacitated.internal_remove_slots",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 318
+  },
+  {
+    "name": "Paper2Math.Capacitated.partial_shore_floor",
+    "module": "Paper2Math.CapacitatedGraph",
+    "file": "Paper2Math/CapacitatedGraph.lean",
+    "line": 336
+  },
+  {
+    "name": "Paper2Math.Capacitated.mem_projectionSet",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 33
+  },
+  {
+    "name": "Paper2Math.Capacitated.selected_has_left_arm",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 38
+  },
+  {
+    "name": "Paper2Math.Capacitated.selected_has_right_arm",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.Capacitated.selected_uses_slot",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.Capacitated.projection_is_capacity_matching",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 88
+  },
+  {
+    "name": "Paper2Math.Capacitated.projection_indicator",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 118
+  },
+  {
+    "name": "Paper2Math.Capacitated.positive_law_ports_saturated",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 127
+  },
+  {
+    "name": "Paper2Math.Capacitated.constraints_project_law",
+    "module": "Paper2Math.CapacitatedProjection",
+    "file": "Paper2Math/CapacitatedProjection.lean",
+    "line": 139
+  },
+  {
+    "name": "Paper2Math.Radial.compact_blossoms_give_expanded_constraints",
+    "module": "Paper2Math.CompactPolytopeDescription",
+    "file": "Paper2Math/CompactPolytopeDescription.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.Radial.compact_hull_iff_blossom_constraints",
+    "module": "Paper2Math.CompactPolytopeDescription",
+    "file": "Paper2Math/CompactPolytopeDescription.lean",
+    "line": 128
+  },
+  {
+    "name": "Paper2Math.Radial.compact_hull_iff_box_degree_odd_blossoms",
+    "module": "Paper2Math.CompactPolytopeDescription",
+    "file": "Paper2Math/CompactPolytopeDescription.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.Radial.compact_hull_is_aggregate_image",
+    "module": "Paper2Math.CompactPolytopeProjection",
+    "file": "Paper2Math/CompactPolytopeProjection.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.Radial.real_expanded_polytope_sufficiency",
+    "module": "Paper2Math.CompactPolytopeProjection",
+    "file": "Paper2Math/CompactPolytopeProjection.lean",
+    "line": 33
+  },
+  {
+    "name": "Paper2Math.Radial.subset_mass_sum",
+    "module": "Paper2Math.CompactPolytopeProjection",
+    "file": "Paper2Math/CompactPolytopeProjection.lean",
+    "line": 67
+  },
+  {
+    "name": "Paper2Math.Radial.real_copy_mass_eq_subset",
+    "module": "Paper2Math.CompactPolytopeProjection",
+    "file": "Paper2Math/CompactPolytopeProjection.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.Radial.expanded_hull_iff_real_constraints",
+    "module": "Paper2Math.CompactPolytopeProjection",
+    "file": "Paper2Math/CompactPolytopeProjection.lean",
+    "line": 85
+  },
+  {
+    "name": "Paper2Math.Radial.aggregate_uniform_class_lift",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 22
+  },
+  {
+    "name": "Paper2Math.Radial.compact_hull_iff_uniform_lift",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.Radial.aggregate_subset_mass",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 54
+  },
+  {
+    "name": "Paper2Math.Radial.global_count_as_mass",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 78
+  },
+  {
+    "name": "Paper2Math.Radial.selected_multiplicity_as_mass",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 85
+  },
+  {
+    "name": "Paper2Math.Radial.lift_subset_mass",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.Radial.compact_hull_satisfies_blossoms",
+    "module": "Paper2Math.CompactPolytopeRows",
+    "file": "Paper2Math/CompactPolytopeRows.lean",
+    "line": 96
+  },
+  {
+    "name": "Paper2Math.all_unit_copies_toFinset",
+    "module": "Paper2Math.CopyEnumeration",
+    "file": "Paper2Math/CopyEnumeration.lean",
+    "line": 20
+  },
+  {
+    "name": "Paper2Math.card_unitCopy",
+    "module": "Paper2Math.CopyEnumeration",
+    "file": "Paper2Math/CopyEnumeration.lean",
+    "line": 25
+  },
+  {
+    "name": "Paper2Math.sum_all_unit_copies",
+    "module": "Paper2Math.CopyEnumeration",
+    "file": "Paper2Math/CopyEnumeration.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.copy_set_card",
+    "module": "Paper2Math.CopyEnumeration",
+    "file": "Paper2Math/CopyEnumeration.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.sum_copy_filter",
+    "module": "Paper2Math.CopyEnumeration",
+    "file": "Paper2Math/CopyEnumeration.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.copy_graph_incident",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 37
+  },
+  {
+    "name": "Paper2Math.finset_selection_degree",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.finset_selection_is_f_matching",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 52
+  },
+  {
+    "name": "Paper2Math.copy_graph_degree_real_mass",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 59
+  },
+  {
+    "name": "Paper2Math.univ_list_sum",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.capacity_matching_law_to_real_mixture",
+    "module": "Paper2Math.CopyGraphBridge",
+    "file": "Paper2Math/CopyGraphBridge.lean",
+    "line": 74
+  },
+  {
+    "name": "Paper2Math.DKNVReal.feasible_ratio_nonpositive",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.DKNVReal.look_ahead_at_correct",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 38
+  },
+  {
+    "name": "Paper2Math.DKNVReal.look_ahead_step_correct",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.DKNVReal.actual_advance_continues",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 69
+  },
+  {
+    "name": "Paper2Math.DKNVReal.accelerated_loop_some_correct",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.DKNVReal.run_potentials_positive",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 140
+  },
+  {
+    "name": "Paper2Math.DKNVReal.run_potential_chain",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 153
+  },
+  {
+    "name": "Paper2Math.DKNVReal.accelerated_loop_none_produces_run",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 169
+  },
+  {
+    "name": "Paper2Math.DKNVReal.supergradient_newton_bounds",
+    "module": "Paper2Math.DKNVRealLoop",
+    "file": "Paper2Math/DKNVRealLoop.lean",
+    "line": 194
+  },
+  {
+    "name": "Paper2Math.DKNVReal.finite_minimizer_exists",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.DKNVReal.root_exists",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.DKNVReal.residual_value_independent",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.DKNVReal.zero_minimum_optimal",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 69
+  },
+  {
+    "name": "Paper2Math.DKNVReal.root_value_zero",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.DKNVReal.argmin_supergradient",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.DKNVReal.selected_potential_monotone",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2Math.DKNVReal.reflected_denominator_halves",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 111
+  },
+  {
+    "name": "Paper2Math.DKNVReal.reflected_potential_halves",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 127
+  },
+  {
+    "name": "Paper2Math.DKNVReal.unsuccessful_potential_halves",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.DKNVReal.positive_minimum_below_root",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 160
+  },
+  {
+    "name": "Paper2Math.DKNVReal.negative_minimum_above_root",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 170
+  },
+  {
+    "name": "Paper2Math.DKNVReal.nonnegative_minimum_below_root",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 179
+  },
+  {
+    "name": "Paper2Math.DKNVReal.nonpositive_minimum_above_root",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 189
+  },
+  {
+    "name": "Paper2Math.DKNVReal.above_root_nonpositive_minimum",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 198
+  },
+  {
+    "name": "Paper2Math.DKNVReal.continuation_parameters",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 214
+  },
+  {
+    "name": "Paper2Math.DKNVReal.two_continuations_halve",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 230
+  },
+  {
+    "name": "Paper2Math.DKNVReal.continued_potential_positive",
+    "module": "Paper2Math.DKNVRealPotential",
+    "file": "Paper2Math/DKNVRealPotential.lean",
+    "line": 248
+  },
+  {
+    "name": "Paper2Math.DKNVReal.residual_coefficients_length",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 17
+  },
+  {
+    "name": "Paper2Math.DKNVReal.binary_residual_identity",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.DKNVReal.run_dimension_bound",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.DKNVReal.accelerated_loop_terminates",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 98
+  },
+  {
+    "name": "Paper2Math.DKNVReal.positive_denominator_dimension",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.DKNVReal.accelerated_newton_real_theorem",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 137
+  },
+  {
+    "name": "Paper2Math.DKNVReal.accelerated_iteration_bound_rate",
+    "module": "Paper2Math.DKNVRealTheorem",
+    "file": "Paper2Math/DKNVRealTheorem.lean",
+    "line": 172
+  },
+  {
+    "name": "Paper2Math.uniform_real_mixture_exact_coverage",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 15
+  },
+  {
+    "name": "Paper2Math.executable_index_solver_exact_real_cover",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 25
+  },
+  {
+    "name": "Paper2Math.real_unweights_coverage",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 48
+  },
+  {
+    "name": "Paper2Math.prepared_exact_cover_pullback",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2Math.general_capacity_index_exact_real_cover",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 82
+  },
+  {
+    "name": "Paper2Math.general_index_ram_exact_real_cover",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 110
+  },
+  {
+    "name": "Paper2Math.canonical_exact_coloring_is_cover",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 130
+  },
+  {
+    "name": "Paper2Math.general_index_ram_exact_canonical_cover",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 137
+  },
+  {
+    "name": "Paper2Math.general_index_ram_is_canonical_exact_index",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 151
+  },
+  {
+    "name": "Paper2Math.canonical_exact_index_unique",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 159
+  },
+  {
+    "name": "Paper2Math.covering_and_exact_fractional_index_iff",
+    "module": "Paper2Math.ExactFractionalColoring",
+    "file": "Paper2Math/ExactFractionalColoring.lean",
+    "line": 172
+  },
+  {
+    "name": "Paper2Math.first_active_index_is_real_optimum",
+    "module": "Paper2Math.FirstIndexCertificate",
+    "file": "Paper2Math/FirstIndexCertificate.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.first_general_index_is_real_optimum",
+    "module": "Paper2Math.FirstIndexCertificate",
+    "file": "Paper2Math/FirstIndexCertificate.lean",
+    "line": 18
+  },
+  {
+    "name": "Paper2Math.first_general_index_is_canonical_optimum",
+    "module": "Paper2Math.FirstIndexCertificate",
+    "file": "Paper2Math/FirstIndexCertificate.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.first_general_index_is_exact_cover_optimum",
+    "module": "Paper2Math.FirstIndexCertificate",
+    "file": "Paper2Math/FirstIndexCertificate.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.first_general_index_is_rational_optimum",
+    "module": "Paper2Math.FirstIndexCertificate",
+    "file": "Paper2Math/FirstIndexCertificate.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.active_real_fractional_index_formula",
+    "module": "Paper2Math.FullIndexCertificate",
+    "file": "Paper2Math/FullIndexCertificate.lean",
+    "line": 15
+  },
+  {
+    "name": "Paper2Math.active_real_fractional_index_floor_formula",
+    "module": "Paper2Math.FullIndexCertificate",
+    "file": "Paper2Math/FullIndexCertificate.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.general_index_value_cost_output_certificate",
+    "module": "Paper2Math.FullIndexCertificate",
+    "file": "Paper2Math/FullIndexCertificate.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.GRReal.capacity_map",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.GRReal.loop_zero",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 37
+  },
+  {
+    "name": "Paper2Math.GRReal.capacity_nonnegative",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 41
+  },
+  {
+    "name": "Paper2Math.GRReal.edge_submodular",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 52
+  },
+  {
+    "name": "Paper2Math.GRReal.capacity_submodular",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.GRReal.cut_objective_submodular",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.GRReal.least_source_cut_exists",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_cut_lift_value",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 109
+  },
+  {
+    "name": "Paper2Math.GRReal.encoded_forced_cut_lift_value",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 115
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_cut_descend_value",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 122
+  },
+  {
+    "name": "Paper2Math.GRReal.contraction_edge_count",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 129
+  },
+  {
+    "name": "Paper2Math.GRReal.contraction_vertex_count_le",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 135
+  },
+  {
+    "name": "Paper2Math.GRReal.least_cut_gives_forced_minimum",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 180
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_cut_solver_calls",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 232
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_cut_solver_none_iff",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 238
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_cut_solver_correct",
+    "module": "Paper2Math.GRRealCut",
+    "file": "Paper2Math/GRRealCut.lean",
+    "line": 245
+  },
+  {
+    "name": "Paper2Math.GRReal.ordinary_oracle_exists",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 18
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_candidates_sound",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_candidates_complete",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.GRReal.real_argmin_none_iff",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.GRReal.real_argmin_mem",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 78
+  },
+  {
+    "name": "Paper2Math.GRReal.real_argmin_le",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_candidates_empty_iff",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 128
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_oracle_none_iff",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_oracle_some_correct",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 155
+  },
+  {
+    "name": "Paper2Math.GRReal.collect_counted_pair_values",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 183
+  },
+  {
+    "name": "Paper2Math.GRReal.collect_counted_pair_calls_le",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 193
+  },
+  {
+    "name": "Paper2Math.GRReal.counted_parity_oracle_value",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 212
+  },
+  {
+    "name": "Paper2Math.GRReal.counted_parity_oracle_calls",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 220
+  },
+  {
+    "name": "Paper2Math.GRReal.real_parity_oracle_reduction",
+    "module": "Paper2Math.GRRealOracle",
+    "file": "Paper2Math/GRRealOracle.lean",
+    "line": 229
+  },
+  {
+    "name": "Paper2Math.GRReal.finite_minimum",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 41
+  },
+  {
+    "name": "Paper2Math.GRReal.low_intersection_maximal",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.GRReal.maximal_low_intersections",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.GRReal.threshold_inside_witness",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 116
+  },
+  {
+    "name": "Paper2Math.GRReal.strict_inside_witness",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 166
+  },
+  {
+    "name": "Paper2Math.GRReal.weak_inside_witness",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 176
+  },
+  {
+    "name": "Paper2Math.GRReal.submodular_complement",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 209
+  },
+  {
+    "name": "Paper2Math.GRReal.weak_outside_witness",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 220
+  },
+  {
+    "name": "Paper2Math.GRReal.least_minimizer_for_some_pair",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 252
+  },
+  {
+    "name": "Paper2Math.GRReal.minimal_optimum_exists",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 288
+  },
+  {
+    "name": "Paper2Math.GRReal.least_minimizer_unique",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 309
+  },
+  {
+    "name": "Paper2Math.GRReal.parity_optimum_is_pair_minimum",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 317
+  },
+  {
+    "name": "Paper2Math.GRReal.least_minimizer_exists",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 333
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_pair_lattice",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 347
+  },
+  {
+    "name": "Paper2Math.GRReal.forced_pair_least_minimizer_exists",
+    "module": "Paper2Math.GRRealSubmodular",
+    "file": "Paper2Math/GRRealSubmodular.lean",
+    "line": 356
+  },
+  {
+    "name": "Paper2Math.GRReal.ordinary_cut_oracle_spec",
+    "module": "Paper2Math.GRRealTheorem",
+    "file": "Paper2Math/GRRealTheorem.lean",
+    "line": 15
+  },
+  {
+    "name": "Paper2Math.GRReal.real_parity_cut_certificate",
+    "module": "Paper2Math.GRRealTheorem",
+    "file": "Paper2Math/GRRealTheorem.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.GRReal.goemans_ramakrishnan_real_capacity",
+    "module": "Paper2Math.GRRealTheorem",
+    "file": "Paper2Math/GRRealTheorem.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Math.GRReal.feasible_real_T_cut_solved",
+    "module": "Paper2Math.GRRealTheorem",
+    "file": "Paper2Math/GRRealTheorem.lean",
+    "line": 73
+  },
+  {
+    "name": "Paper2Math.GRReal.real_T_cut_reduction_has_ordinary_engine",
+    "module": "Paper2Math.GRRealTheorem",
+    "file": "Paper2Math/GRRealTheorem.lean",
+    "line": 88
+  },
+  {
+    "name": "Paper2Math.GomoryHu.cut_value_symmetric",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 18
+  },
+  {
+    "name": "Paper2Math.GomoryHu.cut_value_submodular",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.GomoryHu.minimum_cut_compare_separating",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 35
+  },
+  {
+    "name": "Paper2Math.GomoryHu.ordinary_cut_correct",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.GomoryHu.contract_cut_value",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 74
+  },
+  {
+    "name": "Paper2Math.GomoryHu.contract_graph_edge_count",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 80
+  },
+  {
+    "name": "Paper2Math.GomoryHu.collapse_inside",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.GomoryHu.collapse_outside",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 86
+  },
+  {
+    "name": "Paper2Math.GomoryHu.uncross_candidate",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 91
+  },
+  {
+    "name": "Paper2Math.GomoryHu.contraction_minimum_lifts",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 124
+  },
+  {
+    "name": "Paper2Math.GomoryHu.minimum_cut_complement",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 138
+  },
+  {
+    "name": "Paper2Math.GomoryHu.xor_fold_append",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 150
+  },
+  {
+    "name": "Paper2Math.GomoryHu.xor_fold_false",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 156
+  },
+  {
+    "name": "Paper2Math.GomoryHu.xor_fold_true_exists",
+    "module": "Paper2Math.GomoryHuBasics",
+    "file": "Paper2Math/GomoryHuBasics.lean",
+    "line": 162
+  },
+  {
+    "name": "Paper2Math.GomoryHu.xor_true_iff_ne",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.GomoryHu.basis_separating_edge",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 35
+  },
+  {
+    "name": "Paper2Math.GomoryHu.single_basis",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 48
+  },
+  {
+    "name": "Paper2Math.GomoryHu.single_minimum_edges",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.GomoryHu.expansion_append",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.GomoryHu.expansion_pull",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 80
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_expansion",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_basis",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 107
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_left_minimum",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 144
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_right_minimum",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 153
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_bridge_minimum",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 165
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_minimum_edges",
+    "module": "Paper2Math.GomoryHuBasis",
+    "file": "Paper2Math/GomoryHuBasis.lean",
+    "line": 206
+  },
+  {
+    "name": "Paper2Math.GomoryHu.filter_complement_length",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.GomoryHu.build_tree_certificate",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_certificate",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_projection",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 108
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_call_count",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 113
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_edge_count",
+    "module": "Paper2Math.GomoryHuConstruction",
+    "file": "Paper2Math/GomoryHuConstruction.lean",
+    "line": 118
+  },
+  {
+    "name": "Paper2Math.GomoryHu.single_charged_value",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.GomoryHu.pull_charged_value",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_charged_value",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Math.GomoryHu.merge_charged_queries",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 86
+  },
+  {
+    "name": "Paper2Math.GomoryHu.build_tree_charged_value",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 128
+  },
+  {
+    "name": "Paper2Math.GomoryHu.build_tree_charged_queries",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.GomoryHu.tree_node_budget_positive",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 176
+  },
+  {
+    "name": "Paper2Math.GomoryHu.build_tree_charged_bound",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 180
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_charged_value",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 257
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_charged_queries",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 261
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_charged_bound",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 265
+  },
+  {
+    "name": "Paper2Math.GomoryHu.tree_node_budget_polynomial",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 276
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_tree_charged_polynomial",
+    "module": "Paper2Math.GomoryHuCost",
+    "file": "Paper2Math/GomoryHuCost.lean",
+    "line": 290
+  },
+  {
+    "name": "Paper2Math.GomoryHu.bit_and",
+    "module": "Paper2Math.GomoryHuLRTBridge",
+    "file": "Paper2Math/GomoryHuLRTBridge.lean",
+    "line": 11
+  },
+  {
+    "name": "Paper2Math.GomoryHu.bit_expansion",
+    "module": "Paper2Math.GomoryHuLRTBridge",
+    "file": "Paper2Math/GomoryHuLRTBridge.lean",
+    "line": 14
+  },
+  {
+    "name": "Paper2Math.GomoryHu.normalized_cut_value",
+    "module": "Paper2Math.GomoryHuLRTBridge",
+    "file": "Paper2Math/GomoryHuLRTBridge.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_cut_basis_minimum",
+    "module": "Paper2Math.GomoryHuLRTBridge",
+    "file": "Paper2Math/GomoryHuLRTBridge.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.GomoryHu.full_cut_basis_certificate",
+    "module": "Paper2Math.GomoryHuLRTBridge",
+    "file": "Paper2Math/GomoryHuLRTBridge.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.LRT.mem_eligible",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 46
+  },
+  {
+    "name": "Paper2Math.LRT.local_solve_admissible",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.LRT.even_blossom_has_flip",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 75
+  },
+  {
+    "name": "Paper2Math.LRT.local_solve_exists_of_eligible",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 84
+  },
+  {
+    "name": "Paper2Math.LRT.local_solve_none_iff",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 104
+  },
+  {
+    "name": "Paper2Math.LRT.local_solve_minimum",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.LRT.cut_tree_blossom_coverage",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 142
+  },
+  {
+    "name": "Paper2Math.LRT.scan_candidate_iff",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 167
+  },
+  {
+    "name": "Paper2Math.LRT.blossom_solver_correct",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 180
+  },
+  {
+    "name": "Paper2Math.LRT.blossom_solver_none_iff",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 194
+  },
+  {
+    "name": "Paper2Math.LRT.scan_candidates_length",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 211
+  },
+  {
+    "name": "Paper2Math.LRT.eligible_length",
+    "module": "Paper2Math.LRTBlossomScan",
+    "file": "Paper2Math/LRTBlossomScan.lean",
+    "line": 218
+  },
+  {
+    "name": "Paper2Math.GomoryHu.contract_capacity_mass",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.GomoryHu.flow_graphs_mass",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 38
+  },
+  {
+    "name": "Paper2Math.GomoryHu.flow_graphs_length",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.GomoryHu.actual_flow_graph_count",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 79
+  },
+  {
+    "name": "Paper2Math.GomoryHu.actual_flow_capacity_sum",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 86
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.cost0_parameter_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 97
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.cost1_parameter_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 105
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.degree_cost_parameter_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 124
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.model_costs_parameter_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 140
+  },
+  {
+    "name": "Paper2Math.LRT.reduced_weight_le_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 163
+  },
+  {
+    "name": "Paper2Math.LRT.base_edges_capacity_mass",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 172
+  },
+  {
+    "name": "Paper2Math.LRT.base_edges_capacity_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 177
+  },
+  {
+    "name": "Paper2Math.LRT.reduced_fee_le_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 185
+  },
+  {
+    "name": "Paper2Math.LRT.original_cost_le_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 193
+  },
+  {
+    "name": "Paper2Math.LRT.reduced_blossom_cost_le_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 209
+  },
+  {
+    "name": "Paper2Math.LRT.natural_scan_prefix_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 232
+  },
+  {
+    "name": "Paper2Math.LRT.integer_budget_power",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 240
+  },
+  {
+    "name": "Paper2Math.LRT.integer_budget_bits",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 254
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.source_scalar_product_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 266
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.construction_products_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 276
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.full_pair_residual_products",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 305
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.flow_base_mass_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 334
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.actual_flow_sum_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 344
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.actual_flow_budget",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 356
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.actual_flow_prefix_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 367
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.actual_flow_augmentation_bound",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 394
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.actual_flow_prefix_bits",
+    "module": "Paper2Math.LRTCapacityBounds",
+    "file": "Paper2Math/LRTCapacityBounds.lean",
+    "line": 414
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.sum_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.sum_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.parity_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.parity_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.eligible_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.eligible_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.local_solve_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 97
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.local_solve_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 106
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.score_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 132
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.score_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 139
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.solve_blossom_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 162
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.solve_blossom_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 173
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.tree_query_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 227
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.tree_query_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 232
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_charged_tree_basis",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 244
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_tree_query_charged_bound",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 249
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_reduced_charged_value",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 270
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_reduced_charged_output_source",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 286
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.scan_budget_polynomial",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 300
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_reduced_charged_polynomial",
+    "module": "Paper2Math.LRTCost",
+    "file": "Paper2Math/LRTCost.lean",
+    "line": 322
+  },
+  {
+    "name": "Paper2Math.LRT.bit_xor",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 16
+  },
+  {
+    "name": "Paper2Math.LRT.bit_ne_zero",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.LRT.bit_eq_zero",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.LRT.InputOrder.mem_items",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.LRT.InputOrder.length_items",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.LRT.InputOrder.sum_items",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 40
+  },
+  {
+    "name": "Paper2Math.LRT.InputOrder.natural_items",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.LRT.cut_basis_separating_edge",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.LRT.cut_basis_parity_expansion",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 89
+  },
+  {
+    "name": "Paper2Math.LRT.cut_basis_odd_edge",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 110
+  },
+  {
+    "name": "Paper2Math.LRT.cut_basis_linear_parity_expansion",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 125
+  },
+  {
+    "name": "Paper2Math.LRT.cut_basis_linear_odd_edge",
+    "module": "Paper2Math.LRTCutBasis",
+    "file": "Paper2Math/LRTCutBasis.lean",
+    "line": 145
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.vector_charged_value",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 20
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.vector_charged_bound",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.reduced_terminal_charged_value",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.reduced_terminal_charged_bound",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.normalize_table_charged_value",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.normalize_table_charged_bound",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 122
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.switch_flips_charged_value",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 146
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.switch_flips_charged_bound",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 159
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_original_charged_value",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 193
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_original_charged_output_source",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 205
+  },
+  {
+    "name": "Paper2Math.LRT.RAM.full_original_charged_polynomial",
+    "module": "Paper2Math.LRTMaterialization",
+    "file": "Paper2Math/LRTMaterialization.lean",
+    "line": 226
+  },
+  {
+    "name": "Paper2Math.LRT.incidence_parity_total",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.LRT.incidence_parity_cut",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 64
+  },
+  {
+    "name": "Paper2Math.LRT.card_zmod_sum",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.LRT.symmDiff_card_parity",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 82
+  },
+  {
+    "name": "Paper2Math.LRT.reduced_terminal_even",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 90
+  },
+  {
+    "name": "Paper2Math.LRT.switched_shore_parity",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 95
+  },
+  {
+    "name": "Paper2Math.LRT.baseline_cut_allowed",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 105
+  },
+  {
+    "name": "Paper2Math.LRT.switch_flips_allowed",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 113
+  },
+  {
+    "name": "Paper2Math.LRT.switch_flips_involutive",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.LRT.switched_blossom_iff",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 125
+  },
+  {
+    "name": "Paper2Math.LRT.original_cost_switch",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 143
+  },
+  {
+    "name": "Paper2Math.LRT.original_blossom_of_reduced",
+    "module": "Paper2Math.LRTNormalization",
+    "file": "Paper2Math/LRTNormalization.lean",
+    "line": 191
+  },
+  {
+    "name": "Paper2Math.LRT.first_scan_minimum_of_argmin",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.LRT.local_charged_first_flip",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Math.LRT.full_reduced_charged_first_basis",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.augmented_support_position",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 104
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.augmented_spoke_position",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 107
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.augmented_vertex_positions",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 110
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.packed_first_basis",
+    "module": "Paper2Math.LRTPresentationOrder",
+    "file": "Paper2Math/LRTPresentationOrder.lean",
+    "line": 117
+  },
+  {
+    "name": "Paper2Math.LRTOrderRegression.tied_triangle_first_endpoint",
+    "module": "Paper2Math.LRTPresentationOrderRegression",
+    "file": "Paper2Math/LRTPresentationOrderRegression.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.LRTOrderRegression.tied_triangle_equal_fees",
+    "module": "Paper2Math.LRTPresentationOrderRegression",
+    "file": "Paper2Math/LRTPresentationOrderRegression.lean",
+    "line": 37
+  },
+  {
+    "name": "Paper2Math.LRTOrderRegression.tied_tree_shores",
+    "module": "Paper2Math.LRTPresentationOrderRegression",
+    "file": "Paper2Math/LRTPresentationOrderRegression.lean",
+    "line": 58
+  },
+  {
+    "name": "Paper2Math.LRTOrderRegression.tied_tree_first_shore",
+    "module": "Paper2Math.LRTPresentationOrderRegression",
+    "file": "Paper2Math/LRTPresentationOrderRegression.lean",
+    "line": 64
+  },
+  {
+    "name": "Paper2Math.LRTRegression.edge_four_no_pair",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 17
+  },
+  {
+    "name": "Paper2Math.LRTRegression.edge_four_solver_none",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 21
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_active",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 35
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_all_odd",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 37
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_all_residual",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 41
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_residual_lower",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_solver_residual",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 47
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_active",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 74
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_degree",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 75
+  },
+  {
+    "name": "Paper2Math.LRTRegression.seven_odd",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.LRTRegression.five_positive",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 79
+  },
+  {
+    "name": "Paper2Math.LRTRegression.trivial_pair_zero",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 82
+  },
+  {
+    "name": "Paper2Math.LRTRegression.seven_values",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 85
+  },
+  {
+    "name": "Paper2Math.LRTRegression.five_values",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 86
+  },
+  {
+    "name": "Paper2Math.LRTRegression.trivial_pair_values",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_structure",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 91
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_residual_two_lower",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 97
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_residual_optimum_nonnegative",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 103
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_gamma",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 109
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_query_raw_nonnegative",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 121
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_query_solver_zero",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 127
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_query_above_optimum",
+    "module": "Paper2Math.LRTRegression",
+    "file": "Paper2Math/LRTRegression.lean",
+    "line": 137
+  },
+  {
+    "name": "Paper2Math.LRTRegression.triangle_solver_returns_negative",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 9
+  },
+  {
+    "name": "Paper2Math.LRTRegression.seven_is_initial_minimizer",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 17
+  },
+  {
+    "name": "Paper2Math.LRTRegression.seven_standard_reflection",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_initial_residual",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 31
+  },
+  {
+    "name": "Paper2Math.LRTRegression.cycle_union_solver_returns_negative",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 41
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_positive_domain_strict",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 49
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_solver_zero_denominator",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.LRTRegression.reflected_solver_returns_trivial",
+    "module": "Paper2Math.LRTRegressionSolver",
+    "file": "Paper2Math/LRTRegressionSolver.lean",
+    "line": 67
+  },
+  {
+    "name": "Paper2Math.LRT.base_edges_capacity",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 20
+  },
+  {
+    "name": "Paper2Math.LRT.base_edges_length",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.LRT.actual_basis_minimum",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 33
+  },
+  {
+    "name": "Paper2Math.LRT.full_reduced_solver_correct",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.LRT.full_reduced_solver_none_iff",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 49
+  },
+  {
+    "name": "Paper2Math.LRT.full_reduced_root_out",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 54
+  },
+  {
+    "name": "Paper2Math.LRT.full_original_solver_correct",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.LRT.full_original_solver_none_iff",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 80
+  },
+  {
+    "name": "Paper2Math.LRT.lrt_ordinary_flow_count",
+    "module": "Paper2Math.LRTSolver",
+    "file": "Paper2Math/LRTSolver.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.LRT.transport_terminal_even",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 23
+  },
+  {
+    "name": "Paper2Math.LRT.transport_parity",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.LRT.transport_blossom",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.LRT.transport_cost",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.LRT.relabeled_solver_correct",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.LRT.relabeled_solver_none_iff",
+    "module": "Paper2Math.LRTTransport",
+    "file": "Paper2Math/LRTTransport.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.int_odd_iff_zmod",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.multiplicity_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 22
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.selected_q_sum",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 40
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.shore_capacity_sum",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.reconstruction_boundary",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.terminal_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.selected_q_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.flip_card_sum",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 79
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.reconstruction_q_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.odd_pair_of_boundary_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 108
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.reconstruction_odd",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 131
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.encoding_allowed",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 149
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.encoding_card_parity",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 159
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.encoding_blossom",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 168
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.cheaper_cost",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 181
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.reconstruction_cost",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 184
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.encoding_cost_le",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 215
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.pair_cost_residual",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 233
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.solve_correct",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 283
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.solve_none_iff",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 305
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.augmented_vertex_count",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 318
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.augmented_edge_count",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 321
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.solve_flow_count",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 326
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.solve_scan_count",
+    "module": "Paper2Math.LRTWholeClassBridge",
+    "file": "Paper2Math/LRTWholeClassBridge.lean",
+    "line": 332
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.vector_charged_get",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 13
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.degree_scan_value",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.degree_scan_operations",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_edge",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_capacity",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_degree",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 59
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_root",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_edge_get",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_capacity_get",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_input_degree_get",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cache_inputs_bound",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 82
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.original_table_value",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 147
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.original_table_bound",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 171
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.pack_output_value",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 199
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.pack_output_bound",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 212
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.cached_answer_query_source",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 237
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.solve_counted_refines",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 267
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.solve_counted_bound",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 281
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.small_budgets_polynomial",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 300
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.total_budget_polynomial",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 320
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.RAM.solve_counted_operations",
+    "module": "Paper2Math.LRTWholeClassMaterialization",
+    "file": "Paper2Math/LRTWholeClassMaterialization.lean",
+    "line": 333
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.terminal_even",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.root_out_root",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.root_out_crossing",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.root_out_parity",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 80
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.root_out_blossom",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 88
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.root_out_cost",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.support_crossing",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 99
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.spoke_crossing",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 103
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.project_lift",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 110
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.lift_project",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 112
+  },
+  {
+    "name": "Paper2Math.LRTWholeClass.allowed_support",
+    "module": "Paper2Math.LRTWholeClassModel",
+    "file": "Paper2Math/LRTWholeClassModel.lean",
+    "line": 119
+  },
+  {
+    "name": "Paper2Math.matching_polytope_rational_point_real_sufficiency",
+    "module": "Paper2Math.MatchingPolytopeClosure",
+    "file": "Paper2Math/MatchingPolytopeClosure.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.executable_index_solver_is_real_fractional_index",
+    "module": "Paper2Math.MatchingPolytopeClosure",
+    "file": "Paper2Math/MatchingPolytopeClosure.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.general_capacity_index_solver_is_real_fractional_index",
+    "module": "Paper2Math.MatchingPolytopeClosure",
+    "file": "Paper2Math/MatchingPolytopeClosure.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.general_index_ram_is_real_fractional_index",
+    "module": "Paper2Math.MatchingPolytopeClosure",
+    "file": "Paper2Math/MatchingPolytopeClosure.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.general_index_ram_equals_any_real_index",
+    "module": "Paper2Math.MatchingPolytopeClosure",
+    "file": "Paper2Math/MatchingPolytopeClosure.lean",
+    "line": 63
+  },
+  {
+    "name": "Paper2Math.matching_seed_active_index_is_real_optimum",
+    "module": "Paper2Math.MatchingSeedIndexCertificate",
+    "file": "Paper2Math/MatchingSeedIndexCertificate.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.matching_seed_general_index_is_real_optimum",
+    "module": "Paper2Math.MatchingSeedIndexCertificate",
+    "file": "Paper2Math/MatchingSeedIndexCertificate.lean",
+    "line": 18
+  },
+  {
+    "name": "Paper2Math.matching_seed_general_index_is_canonical_optimum",
+    "module": "Paper2Math.MatchingSeedIndexCertificate",
+    "file": "Paper2Math/MatchingSeedIndexCertificate.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.matching_seed_general_index_is_exact_cover_optimum",
+    "module": "Paper2Math.MatchingSeedIndexCertificate",
+    "file": "Paper2Math/MatchingSeedIndexCertificate.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.matching_seed_general_index_is_rational_optimum",
+    "module": "Paper2Math.MatchingSeedIndexCertificate",
+    "file": "Paper2Math/MatchingSeedIndexCertificate.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.probability_maximum_saturated",
+    "module": "Paper2Math.MixtureSaturation",
+    "file": "Paper2Math/MixtureSaturation.lean",
+    "line": 10
+  },
+  {
+    "name": "Paper2Math.probability_zero_component_replacement",
+    "module": "Paper2Math.MixtureSaturation",
+    "file": "Paper2Math/MixtureSaturation.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.Ordinary.mem_onlyFalse",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.Ordinary.mem_onlyTrue",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.Ordinary.mem_both",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 70
+  },
+  {
+    "name": "Paper2Math.Ordinary.mem_neither",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.Ordinary.card_decompose",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 75
+  },
+  {
+    "name": "Paper2Math.Ordinary.doubled_degree",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 87
+  },
+  {
+    "name": "Paper2Math.Ordinary.sum_degree",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2Math.Ordinary.doubled_cut_identity",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 119
+  },
+  {
+    "name": "Paper2Math.Ordinary.doubled_constraints",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 178
+  },
+  {
+    "name": "Paper2Math.Ordinary.indicator_project",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 221
+  },
+  {
+    "name": "Paper2Math.Ordinary.constraints_mem_convexHull",
+    "module": "Paper2Math.OrdinaryMatching",
+    "file": "Paper2Math/OrdinaryMatching.lean",
+    "line": 228
+  },
+  {
+    "name": "Paper2Math.finite_convex_hull_law",
+    "module": "Paper2Math.OrdinaryMixture",
+    "file": "Paper2Math/OrdinaryMixture.lean",
+    "line": 16
+  },
+  {
+    "name": "Paper2Math.Ordinary.constraints_law",
+    "module": "Paper2Math.OrdinaryMixture",
+    "file": "Paper2Math/OrdinaryMixture.lean",
+    "line": 49
+  },
+  {
+    "name": "Paper2Math.Ordinary.indicator_degree_card",
+    "module": "Paper2Math.OrdinarySaturation",
+    "file": "Paper2Math/OrdinarySaturation.lean",
+    "line": 12
+  },
+  {
+    "name": "Paper2Math.Ordinary.indicator_degree_le_one",
+    "module": "Paper2Math.OrdinarySaturation",
+    "file": "Paper2Math/OrdinarySaturation.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.Ordinary.degree_mean",
+    "module": "Paper2Math.OrdinarySaturation",
+    "file": "Paper2Math/OrdinarySaturation.lean",
+    "line": 32
+  },
+  {
+    "name": "Paper2Math.Ordinary.positive_matching_saturates",
+    "module": "Paper2Math.OrdinarySaturation",
+    "file": "Paper2Math/OrdinarySaturation.lean",
+    "line": 49
+  },
+  {
+    "name": "Paper2Math.Radial.support_nodup",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.Radial.record_copy_count",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2Math.Radial.copy_class_fiber_card",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.Radial.copy_degree_equals_class_sum",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.Radial.class_counts_capacity_iff",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 82
+  },
+  {
+    "name": "Paper2Math.Radial.selection_generators_eq_matching",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 99
+  },
+  {
+    "name": "Paper2Math.Radial.count_generators_eq_integral",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 115
+  },
+  {
+    "name": "Paper2Math.Radial.compact_expanded_radial_membership",
+    "module": "Paper2Math.RadialCopyBridge",
+    "file": "Paper2Math/RadialCopyBridge.lean",
+    "line": 151
+  },
+  {
+    "name": "Paper2Math.Radial.class_counts_le",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 20
+  },
+  {
+    "name": "Paper2Math.Radial.aggregate_incidence",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.Radial.class_counts_predicate",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 42
+  },
+  {
+    "name": "Paper2Math.Radial.select_fiber_subset",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2Math.Radial.select_fiber_card",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 67
+  },
+  {
+    "name": "Paper2Math.Radial.lift_counts_recovers",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2Math.Radial.aggregation_generator_image",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 99
+  },
+  {
+    "name": "Paper2Math.Radial.selection_generators_permutation",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 112
+  },
+  {
+    "name": "Paper2Math.Radial.radial_integral_projection_iff",
+    "module": "Paper2Math.RadialIntegralLift",
+    "file": "Paper2Math/RadialIntegralLift.lean",
+    "line": 130
+  },
+  {
+    "name": "Paper2Math.Radial.matching_vertices_range",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 17
+  },
+  {
+    "name": "Paper2Math.Radial.matching_convex_hull_iff_mixture",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 24
+  },
+  {
+    "name": "Paper2Math.Radial.empty_selection_matching",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.Radial.total_add_empty",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2Math.Radial.coverage_add_empty",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.Radial.exact_cover_padded_mixture",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 73
+  },
+  {
+    "name": "Paper2Math.Radial.real_index_has_exact_optimizer",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2Math.Radial.expanded_radial_index_iff",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 113
+  },
+  {
+    "name": "Paper2Math.Radial.radial_membership",
+    "module": "Paper2Math.RadialMembership",
+    "file": "Paper2Math/RadialMembership.lean",
+    "line": 129
+  },
+  {
+    "name": "Paper2Math.Radial.fiber_perm_preserves_aggregate",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2Math.Radial.average_preserves_aggregate",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2Math.Radial.average_constant_on_fiber",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Math.Radial.average_mem_convex",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 84
+  },
+  {
+    "name": "Paper2Math.Radial.average_uniform_of_aggregate",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 94
+  },
+  {
+    "name": "Paper2Math.Radial.hull_permutation_invariant",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 116
+  },
+  {
+    "name": "Paper2Math.Radial.radial_projection_iff",
+    "module": "Paper2Math.RadialSymmetry",
+    "file": "Paper2Math/RadialSymmetry.lean",
+    "line": 126
+  },
+  {
+    "name": "Paper2Math.RationalHull.realVector_apply",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 25
+  },
+  {
+    "name": "Paper2Math.RationalHull.realMatrix_apply",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 26
+  },
+  {
+    "name": "Paper2Math.RationalHull.realVector_injective",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 29
+  },
+  {
+    "name": "Paper2Math.RationalHull.realVector_mulVec",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 34
+  },
+  {
+    "name": "Paper2Math.RationalHull.realMatrix_mul",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 39
+  },
+  {
+    "name": "Paper2Math.RationalHull.realMatrix_transpose",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2Math.RationalHull.realMatrix_one",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 48
+  },
+  {
+    "name": "Paper2Math.RationalHull.rational_coordinates",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 55
+  },
+  {
+    "name": "Paper2Math.RationalHull.augmented_injective",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 89
+  },
+  {
+    "name": "Paper2Math.RationalHull.affineIndependent_rational_law",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 111
+  },
+  {
+    "name": "Paper2Math.RationalHull.rational_law_of_real_convex_hull",
+    "module": "Paper2Math.RationalConvexHull",
+    "file": "Paper2Math/RationalConvexHull.lean",
+    "line": 143
+  },
+  {
+    "name": "Paper2Math.sum_list_positions",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 18
+  },
+  {
+    "name": "Paper2Math.real_matching_mixture_rationalization",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 27
+  },
+  {
+    "name": "Paper2Math.matching_polytope_rational_sufficiency",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 83
+  },
+  {
+    "name": "Paper2Math.executable_index_solver_is_rational_fractional_index",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 90
+  },
+  {
+    "name": "Paper2Math.general_capacity_index_solver_is_rational_fractional_index",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 98
+  },
+  {
+    "name": "Paper2Math.general_index_ram_is_rational_fractional_index",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 105
+  },
+  {
+    "name": "Paper2Math.general_rational_real_index_iff",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 112
+  },
+  {
+    "name": "Paper2Math.general_index_ram_rational_and_real_certificate",
+    "module": "Paper2Math.RationalMatchingPolytope",
+    "file": "Paper2Math/RationalMatchingPolytope.lean",
+    "line": 127
+  },
+  {
+    "name": "Paper2.real_fractional_coloring_family_congr",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 9
+  },
+  {
+    "name": "Paper2.real_fractional_index_family_congr",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2.real_fractional_coloring_clip_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 30
+  },
+  {
+    "name": "Paper2.real_fractional_index_clip_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 35
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_weights_unweights",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 51
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_unweights_weights",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 56
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_total_weights",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 61
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_total_unweights",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_coverage_weights",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_coloring_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 77
+  },
+  {
+    "name": "Paper2.SupportRelabeling.real_index_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 101
+  },
+  {
+    "name": "Paper2.clipped_trimmed_real_coloring_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 125
+  },
+  {
+    "name": "Paper2.clipped_trimmed_real_index_iff",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 134
+  },
+  {
+    "name": "Paper2.prepared_capacity_input_real_index",
+    "module": "Paper2Math.RealColoringTransport",
+    "file": "Paper2Math/RealColoringTransport.lean",
+    "line": 142
+  },
+  {
+    "name": "Paper2Bridge.embed_rat_total",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2Bridge.embed_rat_coverage",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 60
+  },
+  {
+    "name": "Paper2Bridge.embed_rat_cover",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 71
+  },
+  {
+    "name": "Paper2Bridge.dominates_real_coverage",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 89
+  },
+  {
+    "name": "Paper2Bridge.dominates_preserves_valid_weights",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 103
+  },
+  {
+    "name": "Paper2Bridge.dominates_preserves_cover",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 120
+  },
+  {
+    "name": "Paper2Bridge.exists_dominating_rational_weights",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 133
+  },
+  {
+    "name": "Paper2Bridge.exists_rational_cover_above",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 150
+  },
+  {
+    "name": "Paper2Bridge.rational_lower_bound_real_cover",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 160
+  },
+  {
+    "name": "Paper2Bridge.rational_index_is_real_index",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 174
+  },
+  {
+    "name": "Paper2Bridge.real_lower_bound_iff_rat_lower_bound",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 185
+  },
+  {
+    "name": "Paper2Bridge.exists_rat_cover_iff_exists_real_cover",
+    "module": "Paper2Math.RealCoverBridge",
+    "file": "Paper2Math/RealCoverBridge.lean",
+    "line": 203
+  },
+  {
+    "name": "Paper2.rational_coloring_to_real_total",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 43
+  },
+  {
+    "name": "Paper2.rational_coloring_to_real_coverage",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 48
+  },
+  {
+    "name": "Paper2.rational_coloring_is_real_coloring",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2.real_coloring_rational_approximation",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 62
+  },
+  {
+    "name": "Paper2.real_coloring_lower_bound_iff_rational",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 69
+  },
+  {
+    "name": "Paper2.real_coloring_feasible_iff_rational",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 75
+  },
+  {
+    "name": "Paper2.rational_fractional_index_is_real",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 84
+  },
+  {
+    "name": "Paper2.real_fractional_index_unique",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 89
+  },
+  {
+    "name": "Paper2.real_coloring_degree_density_bound",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 100
+  },
+  {
+    "name": "Paper2.real_index_witness_lower_bound",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 108
+  },
+  {
+    "name": "Paper2.executable_index_solver_real_lower_bound",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 116
+  },
+  {
+    "name": "Paper2.executable_index_solver_real_index_of_matching_polytope",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 126
+  },
+  {
+    "name": "Paper2.general_index_real_index_of_matching_polytope",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 133
+  },
+  {
+    "name": "Paper2.general_index_ram_real_index_of_matching_polytope",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 142
+  },
+  {
+    "name": "Paper2.empty_support_real_fractional_index",
+    "module": "Paper2Math.RealFractionalColoring",
+    "file": "Paper2Math/RealFractionalColoring.lean",
+    "line": 150
+  },
+  {
+    "name": "Paper2.real_copy_mass_cast",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 45
+  },
+  {
+    "name": "Paper2.matching_polytope_constraints_cast",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 50
+  },
+  {
+    "name": "Paper2.real_polytope_gives_rational_point_sufficiency",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 67
+  },
+  {
+    "name": "Paper2.uniform_copy_vector_cast",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2.uniform_real_matching_polytope_constraints",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2.real_coloring_total_scale",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 93
+  },
+  {
+    "name": "Paper2.real_copy_coverage_scale",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 103
+  },
+  {
+    "name": "Paper2.uniform_real_matching_mixture_gives_cover",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 114
+  },
+  {
+    "name": "Paper2.candidate_real_cover_of_rational_point_polytope",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 131
+  },
+  {
+    "name": "Paper2.executable_index_solver_real_index_of_rational_point_polytope",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 152
+  },
+  {
+    "name": "Paper2.general_index_real_index_of_rational_point_polytope",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 163
+  },
+  {
+    "name": "Paper2.general_index_ram_real_index_of_rational_point_polytope",
+    "module": "Paper2Math.RealMatchingPolytope",
+    "file": "Paper2Math/RealMatchingPolytope.lean",
+    "line": 183
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_sign_adjusted_bit_product",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 19
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_sign_adjusted_dot",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 28
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_sign_adjusted_length",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 39
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_sign_adjusted_ternary",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 53
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_tensor_weights_length",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 72
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_tensor_bits_length",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_binary_dot_append",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 90
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_tensor_row_dot",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 106
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_tensor_dot",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 119
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_ternary_dot_append",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 141
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_ternary_dot_neg",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 157
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_bilinear_weights_length",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 177
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_bilinear_weights_nonnegative",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 183
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_bilinear_row_length",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 189
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_bilinear_row_ternary",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 201
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_bilinear_dot_identity",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 209
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_binary_dot_neg",
+    "module": "Paper2Math.WYZRealBilinear",
+    "file": "Paper2Math/WYZRealBilinear.lean",
+    "line": 227
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_ratio_mul",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 33
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_standard_decreases",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 36
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_denominator_monotone",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 44
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_progress_positive",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 54
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_progress_step_inequality",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 68
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_progress_monotone_algebra",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 81
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_two_step_halving_algebra",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 88
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_standard_progress_two_step_halves",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 108
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_standard_run_progress_positive",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 126
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_standard_run_progress_chain",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 142
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_standard_run_dimension_bound",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 165
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_max_loop_some_correct",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 232
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_max_loop_none_produces_run",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 251
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_newton_maximization_theorem",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 288
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_iteration_bound_rate",
+    "module": "Paper2Math.WYZRealIteration",
+    "file": "Paper2Math/WYZRealIteration.lean",
+    "line": 319
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_ternary_dot_cast",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 38
+  },
+  {
+    "name": "Paper2Math.WYZReal.continuous_real_ternary_dot",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 49
+  },
+  {
+    "name": "Paper2Math.WYZReal.continuous_nonnegative_dot",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 66
+  },
+  {
+    "name": "Paper2Math.WYZReal.isOpen_positive_strict_rows",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 76
+  },
+  {
+    "name": "Paper2Math.WYZReal.positive_strict_chain_cast",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 92
+  },
+  {
+    "name": "Paper2Math.WYZReal.rational_positive_strict_weights_exist",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 118
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_positive_strict_sequence_length_bound",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 157
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_geometric_chain_tail",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 167
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_geometric_strict_alternating",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 178
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_geometric_sequence_length_bound",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 205
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_two_step_chain_tail",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 231
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_alternating_geometric_chains",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 243
+  },
+  {
+    "name": "Paper2Math.WYZReal.real_two_step_sequence_length_bound",
+    "module": "Paper2Math.WYZRealTernary",
+    "file": "Paper2Math/WYZRealTernary.lean",
+    "line": 266
+  }
+]
