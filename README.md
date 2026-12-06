@@ -27,3 +27,17 @@ bash scripts/verify.sh
 
 The script inventories the public theorem declarations, rebuilds the library, checks each proof module with warnings treated as errors, audits theorem signatures and axioms, and runs the regression checks. It accepts only `propext`, `Classical.choice`, and `Quot.sound` in the reported axiom dependencies. After a successful run, `evidence/release14/receipt.json` contains the command exit codes, source digests and log digests. For version 0.14.0, the expected counts are 218 proof modules and 2,277 public theorems.
 
+
+## Cross-platform reproducibility
+
+The primary formal verification has been reproduced
+successfully on Linux and Apple Silicon macOS.
+
+| Environment | Lean version | Proof modules | Public theorems | Status |
+| --- | --- | --- | --- | --- |
+| GitHub Actions (Linux) | 4.36.0 | 218 | 2,277 | Passed |
+| Local macOS (ARM64) | 4.36.0 | 218 | 2,277 | Passed |
+
+- [GitHub Actions verification](https://github.com/Cherine-Fons/compact-density-lean/actions)
+- [Local macOS verification report](verification/macos/2026-12-06/README.md)
+- [Original macOS verification receipt](verification/macos/2026-12-06/receipt.json)

@@ -1,0 +1,3555 @@
+{
+  "release": "0.14.0",
+  "started_utc": "2026-12-06T22:26:11.327301+00:00",
+  "completed_utc": "2026-12-06T22:28:08.555947+00:00",
+  "status": "passed",
+  "proof_modules": 218,
+  "public_theorems": 2277,
+  "standard_axioms_allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "all_commands_exit_zero": true,
+  "sources_unchanged_during_gate": true,
+  "source_sha256": {
+    "Paper2/AcceleratedBranchOutput.lean": "d3c04bc444aceb7637055f798d684f8d747ef29aa09ed67d659874e0a520e12f",
+    "Paper2/AcceleratedReplaySolver.lean": "407b9d1c411fe85d791e873886b65b9aa8d5f208fd2ad4dcccfb3379e7b8bcdb",
+    "Paper2/ActiveEmpty.lean": "efedb7f69d778adef320e402044c41d6d6b236486cb2aab6b6e51139f06e9c43",
+    "Paper2/ActiveIndexCertificate.lean": "95dfafd9e04328c39cdf93c6d39730c53a752ad0a74a0cea1d205ff1b761e610",
+    "Paper2/AggregationCore.lean": "2eae7493a586cacfa1a37ff0919e3f1aa653f974f2d5cca67858d4defee4e725",
+    "Paper2/AggregationCost.lean": "4b2244ad2c601bca1bbd54781893cafc2898b22a0693f5b75a378174026d5d48",
+    "Paper2/AggregationDensity.lean": "019cd74836c14a7809bd85b63b448f8418dcee3ce3b4153a6a4ea30ff589c8a6",
+    "Paper2/AggregationSortCost.lean": "4a52e3a18ed516e943f0d3c275bf6ebaa5309d67e64a65b02f514bfbd14f5403",
+    "Paper2/AtomicCombinations.lean": "5533f8cdd618e8029928317c65be8fec67ef10247f995d47e1dc37939c2ca21f",
+    "Paper2/AtomicCutReduction.lean": "37ed936f851de9df4b105d37143148e92352972967f7910e93c6231be35c37e8",
+    "Paper2/AtomicDomains.lean": "aef94618260332c77eaa725305250e3002fe7b05cdfa1f4544afd251a115b4dc",
+    "Paper2/AtomicEnumeration.lean": "525b05407b15d65e71865990e66d0976650f4cec9ff2f882e1f63e58169390c7",
+    "Paper2/AtomicFamilies.lean": "532907fcef15ccfbbd3d7bd006df886710dc1eab25d09cc0371a6269dc8a20f5",
+    "Paper2/AtomicFeasibility.lean": "ded99f9b72ae100ba64229d842494326ebdd41ed7c448afec7d92fa866b46883",
+    "Paper2/AtomicReplayCertificate.lean": "5c4ebafa7488327a98407570aa9de225f51ebd91ac05096b37f88fe00d860b1a",
+    "Paper2/AtomicResidualSolver.lean": "e281421fd9c104327a725bcb1dff2c4ed1963c175594f67b7d5f5cadb02c110c",
+    "Paper2/BinaryIncidence.lean": "9979bd899933af67d3a43dbb04dec89fa5af269be80787939a7f0cf4a71fb22a",
+    "Paper2/BoundaryCounts.lean": "5eec46dcdef12a225dd124807cfe836b08da48135b74ff439f57acc6428d4eae",
+    "Paper2/BoundedGeometricWeights.lean": "910213b9abf7832ba46587b50847c196dd0723d976a32ec9a1c5005345ec1cf1",
+    "Paper2/BranchFuelCost.lean": "b0491e57f1df1555f8c498ab9201cd39ee7ed2b27e5b8f656b3a3e764afe738c",
+    "Paper2/BranchOptima.lean": "3060236311f349994e28ccd378f3b3224624c975c79ffc9f28ec9162be378b97",
+    "Paper2/BranchResidualAggregation.lean": "f253f348ca078141fd266a8479f89341068041fa1a987135e8e2aaa73f8f191b",
+    "Paper2/BranchSizeBounds.lean": "02d99ea392f43b98c855f0c1d646fbe58270a30b4dfafd1c352603b4474179f7",
+    "Paper2/BranchSpecificOperationBound.lean": "a1066fe87a2bef41d68bce196dde183f9048032808e8d4b088dd710014e3f12b",
+    "Paper2/BranchTransformations.lean": "c49988508165b6832b4230ed121d4e1f9ae0a940ee6e658d7f82c93772b8883e",
+    "Paper2/CachedInitialShore.lean": "ac318bd56318ccd217ccae5b63d47dda1a7e325ea1bb084c50e7b32653f306df",
+    "Paper2/CachedTrimmedInstance.lean": "0277f0701f94c64c38bba619488baa36c7d45e0b6a968453d50ad0ae3b845954",
+    "Paper2/CachedUnitWitness.lean": "671696d56f003111f0b4526f1468772d4bbce16b7bf159ee52ccea819cd0f98d",
+    "Paper2/CapacityClipping.lean": "ea14ba0b2a9b95b3bd86d400e833a18c249aed1170a7706665ab117b6311d7a4",
+    "Paper2/ClearedResidualBounds.lean": "79806a1a0af754a9b6c1151f788509bf9b154e7c384241da1d4dd4cb77fc60dd",
+    "Paper2/ClearedResidualNetwork.lean": "0cd3d313e95dda0189518828482f1df18c7696a7165ab3e13bb321e7b9503e02",
+    "Paper2/ClippedIndexEquivalence.lean": "8654e1f031f7aa7ddd23f1d58e50c1503bcec7c52712db68036123bedac0b741",
+    "Paper2/ClippingExamples.lean": "ba2cca1aa14a734a336c31eee0852e19aae0d9a2a7a6a91261d04a924f14ac8b",
+    "Paper2/ColoringRelabeling.lean": "960b8b73a217802b914ad35c25516cd1870844757a94cf481857036ca2d25763",
+    "Paper2/CompactGraph.lean": "976a4a446e96e680e20010802b55c641edd63cf65a95e610d4acd11329025186",
+    "Paper2/CompactInputBitBound.lean": "4684887486e8f8e6c88678f4c4e28fcd4153e722db27fc183566262f7ea66f9d",
+    "Paper2/CompleteBranchBitBounds.lean": "c80b030980c2e7877e8b5a9df0c6cba04bd0a0975a2e361fff24c0063c2d4107",
+    "Paper2/ConstructionArithmeticBounds.lean": "afcc6c43b628c5192eab9d8a4e9fa825720928c1a73bb1a619c208f62c6926ec",
+    "Paper2/DKNVGeometricBound.lean": "55e8350c9f02f5b787445207b8179ca59892dda81d0a287ce9924a47055d01e1",
+    "Paper2/DKNVPotential.lean": "390d134f6634d978ca55c69541ed3ff8659d4cabd66b82c282691632a0683d03",
+    "Paper2/DKNVRunBridge.lean": "dcd4f2787dd8a84c05bf61896b50d7f335ee38b89d58abd0d859df9ee8cfe130",
+    "Paper2/DKNVTernaryPotential.lean": "c6583dec0e62b052bf8667e2d9263c65ca5d2a65657f80ca061f2ec397732731",
+    "Paper2/DegreeCache.lean": "9f9b5e0f8f483887ea503155bd60b523a2fd96c3de83819bb1fab8bb9301da68",
+    "Paper2/DegreeSums.lean": "a53f27c7588611d39b834f680af1fd1ecd6fd41a1db5ebc9b002488565d71ed9",
+    "Paper2/EmptyDescriptorCharge.lean": "1433f16e223f0dbaefe54f82c20e6edc890de4997d757efb4cb58f96ab4259c9",
+    "Paper2/EndpointAlgebra.lean": "8d92ef4e269f9f78dbf95b5872258429da68b4c9b3be53723b01bc5490f5fc71",
+    "Paper2/EndpointCandidates.lean": "37e5e7c93cd1e04eb10bd502f176447b66e3684736c720e8a25911f31d6b66b2",
+    "Paper2/EndpointOrder.lean": "ff1d95cadf234ef04cb2902d8a55ac4a3006d7045d7ccf03b82289cba72c712f",
+    "Paper2/ExecutableDensityCost.lean": "d5695c09f776654e11c30d721ab4c3daa84d51e365a92a80247764d5ef6dd9e5",
+    "Paper2/ExecutableDensitySolver.lean": "8d13f9bd517e97fa7ec48c75f27635fd94cf89659ff6fd54bc0a4b15baf26132",
+    "Paper2/ExecutableOutputBits.lean": "28968698c089fe55da741bad173dd293331dbe42bb0f349ede6e2f6c8756edf7",
+    "Paper2/ExecutableResidualOracle.lean": "f2dcd6dd19d09659adad37e6cd5c1f9e88c32cbfc97669ac747060e0426c6847",
+    "Paper2/ExpandedCopies.lean": "8bc23a173235a425397b4dd9e44e83b50a4de7d67e626c86f2d6e4864f4cf2e1",
+    "Paper2/ExpandedDensity.lean": "a10070d73ca26209c7702541e8582807e880129979ed721b5190d36d4fc4a894",
+    "Paper2/ExpandedIndexNormalization.lean": "d32ad2c9fbd5c0c7f2bbb92645409cb885a9499bf18de0353ed79d89f43d03e0",
+    "Paper2/FiniteIntegerBoxes.lean": "a5b2c322bc2c123efb85d622c3928fa32cadaee6b04bbf84145327664e990784",
+    "Paper2/FiniteSelections.lean": "ba4344f22a5528d57a2ef53f75b29b18136354544662b49cf7f7ecc153825bfd",
+    "Paper2/FiniteVertexEncoding.lean": "04eeffcdd72d1318eafa9a26a63f811c9a9054cfcbaee4a6bfbb6d0794d55c92",
+    "Paper2/FirstEndpointCost.lean": "ae219a2b5977dc33a880497e2eea460f2ff78c7c778ab1594fff5d712567bbe2",
+    "Paper2/FirstEndpointCounts.lean": "3f779cb165e3d76c054a094871160f80ccecaaed1c36a656f47aeadbbf96ebef",
+    "Paper2/FirstEndpointGlobal.lean": "3fb9b0b89555b83acd04b6d973e5b22309958587ab7c197a2914bd4905bffa24",
+    "Paper2/FirstEndpointMainCertificate.lean": "a3458c305488f91de18178b464c43a7e6e2e0ad5e48763d0ae6c82c7fc6e471a",
+    "Paper2/FirstEndpointSolverCost.lean": "14b86c7adbcb23e584a050e7969e03cd6fd07561e7d244542a5a03a07301eb40",
+    "Paper2/FirstIndexDegree.lean": "ade09b8324a3eaa1388b70000caf2e38f579f46b2e9bd5ed5eeb3f16e875236c",
+    "Paper2/FirstIndexGeneral.lean": "cb868f390478b08607305d52f362f4bf916e4b3b4ba6375bd458d2a945ce1d27",
+    "Paper2/FirstIndexSolver.lean": "9056f28ca0f95f5d4f3ff21876ac1602b772ebe161afe19667cc4f7f2816abd9",
+    "Paper2/FirstPreparedVertex.lean": "60ad7045c2eb211aeae0f99ca691d9fa3464a2655a597cf836d9366ef131d00e",
+    "Paper2/FirstRatioMaximum.lean": "917c98e27652e761a2ed5eaa3979d7fa361ee357dab60f03f13159e2be3656ec",
+    "Paper2/FixedShoreTheorem.lean": "80ec8bf652711f7e68f4b64859c4c027b995ca85e7f4e61c1db85ebee40b66ff",
+    "Paper2/FlowArrayAugmentation.lean": "aa01cec5e839f2544745eb68f2ff9d69b0fe27a47283bda914d8ba682c7b1a15",
+    "Paper2/FlowArrayPredecessor.lean": "232eb8df8968d85edad696ff91a217a6dc7866bc676f9e6abb96fae07d4fd94d",
+    "Paper2/FlowAugmentation.lean": "3df5d5176252b5409ecaa5a62c0dabbebfb44c055d6322c6ff59808c793aaa70",
+    "Paper2/FlowAugmentationCount.lean": "d0a2c5f5dc80993c5ea1d13f5be8eeb788f4bc9f745af81ed79042aece1a5b9b",
+    "Paper2/FlowCriticalArcs.lean": "717ade52b15a4de4e3d671de8206e10bafc5effdb1aeb6aae470d6bcb9d75f2f",
+    "Paper2/FlowCuts.lean": "3d3e1662ddfa7fb54d7de7b696d0ad097fd16d8dfd2a8cf6d05090146a261bf4",
+    "Paper2/FlowDistances.lean": "0e1b303349ed830cb7eaf2bc4876a7cce305f220e683c02e7196bb1cd1e1f659",
+    "Paper2/FlowEdmondsKarp.lean": "22cda33bc5a9b625f76909d1a6c97f3a77a5cf610930e3e270859a4dedb3bde7",
+    "Paper2/FlowEdmondsKarpCost.lean": "566304103f5084894af7be90a9ce9805077aca3e21b5596dc2bc80a7a363ffd0",
+    "Paper2/FlowLoopCost.lean": "d4bb3ddf8b199969abdfd9a452e75161f7af87ea916dd169f1041b57381c876e",
+    "Paper2/FlowMaximumCapacityBits.lean": "b9bfd5b5fccf285a25f1d52bbef1f2bf93ba0901087f64148655a82c3bf8ddee",
+    "Paper2/FlowMoves.lean": "30dfd41bfcc6408020a72587c052bee11a28b5790ed13cc4e06cc47b694ed5da",
+    "Paper2/FlowNetwork.lean": "0e4a3808e5c42b35a37f190b75d5cab668216fe3fe09c82f439e70bb053a4e15",
+    "Paper2/FlowPathAugmentation.lean": "972e69f453a1b2923cf7c5a2da27c55f0214feaba3e6f5388d5189e1a491324a",
+    "Paper2/FlowPredecessor.lean": "5c9c3fae922cdc7aa20fdbb95e5cb1d6e8a1ae91dfc0adf26d225b630d20c989",
+    "Paper2/FlowQueueBFS.lean": "8d2cd549f15f33f9a920131cbe9c70fcb0593c9decc5413c3573e8ae592b0d73",
+    "Paper2/FlowQueueCounts.lean": "840b1258f8dd1a99c3da26241ce3b95a01437e10324ded2f1b2e4e8804a0e6c2",
+    "Paper2/FlowQueueMachine.lean": "4a093a97c4cbf32e95e7cec77d8933390d9c1ef3b84c9981a29edc13a03b3feb",
+    "Paper2/FlowQueueMemory.lean": "e3a24cd5d17dfd659ed5cc763ef1b09f4ed7282ef3859efc540c3f1d54ec1076",
+    "Paper2/FlowQueueStorage.lean": "2501c2440b970b533ce80b3a82eadd7a87213461f81033ca9a95b3043b4685f4",
+    "Paper2/FlowReachability.lean": "27e10903131a08c66b2bc80c85b40045b25bae1fd2781ac4da70f150ac59f6c8",
+    "Paper2/FlowRuntimeBounds.lean": "7dee7f3bc0fca3604e69ef05a2d44e62cd684527813271d505dc722779c5fd2d",
+    "Paper2/FlowSearchMachine.lean": "350d4dd7bb2d5799c4426f1be926b3ec7a95404239e0f7544b735b32d22fedcb",
+    "Paper2/FlowSearchResult.lean": "db6d20777838f71db4ea02b68e35b57a1399848a25128b54f12351ca4f394211",
+    "Paper2/FlowShortestAugmentation.lean": "6d170d8ded53d0dc63b6c095e99ff26d3f1080919515b8955c8df756bc1cce22",
+    "Paper2/FlowSolver.lean": "5bc6e0d6b36cf040d9d32066ca5bf9f5ac38ca3ee6400e9827f69ca464e925b1",
+    "Paper2/FlowStateBitBounds.lean": "7883f68fcd112fc47317bc2d5204a81267bf57bdbe2679a785e2f36c6d2e14f3",
+    "Paper2/FlowTermination.lean": "70b8874b2174a340a5ea4176b9140f75148a4515a3536b4d035f6179bb0c36c9",
+    "Paper2/ForcedContraction.lean": "85003c6c25a7dfab7eb5d0301b53f00fe42da65e237efc1702c98be616364f17",
+    "Paper2/ForcedCutMinimization.lean": "2eeb28245e5aeb24146dff296761950719b533cde955c3cd2ce0a3ec67354908",
+    "Paper2/FractionalColoring.lean": "a5a08c3fdec5981c4780b99103c71a6b15103bbb4329e9e03797c17537625a17",
+    "Paper2/FractionalCoverBounds.lean": "5f9e7a03f011baf76f19a33c8f2120d04ffef22c0198696aa3ba8d7b66ea7cff",
+    "Paper2/FractionalDegree.lean": "30f5429434f47300ad4ee7d6a85a84bc8847dc575dee387eb714cf8682b8a8dc",
+    "Paper2/FractionalIndexCharacterization.lean": "a1838b6689f87dea52a6b99351ddeec857798e3b7cd899f735343963703af625",
+    "Paper2/FractionalIteration.lean": "ac2abf8d70908fd49bcf94878c0a9befe28e2d48abad53d9f98cb47cda090adf",
+    "Paper2/FractionalTermination.lean": "e1f7781f69cb8b87bb3cfc5ec3ef6e64b14a0c344b6c2fe11057af68fef6f61b",
+    "Paper2/FractionalWitnesses.lean": "f2b62732d8ef741bd24dba4f0afa955305bebd2cc457637c46ada68dafab6da9",
+    "Paper2/FullRankTightSubsystem.lean": "ee15e7f9bd792ba2083b57b692156db1c2f8f8c82cf43d8f128532b4c70472ba",
+    "Paper2/GRParityReduction.lean": "7069305863104f25c8ae9cc684f95b2575c69f0bb45e594db76936197e819937",
+    "Paper2/GeneralEndpointDifference.lean": "3db291dc09a7355d55d3d73566c62d102ea7304dfa34e65f2120554a08970096",
+    "Paper2/GeneralIndexBits.lean": "fb4ede1e1e36bd67cfad83bd6a21df63b0e3658533ffb57253a7324ee4d6c145",
+    "Paper2/GeneralIndexCost.lean": "87bf2d51ffc8c99c0cc6e34e64c95b6f059d47fb2ba1f4edec0a50f7bab5bfe8",
+    "Paper2/GeneralIndexSolver.lean": "4a7414329dc3e54e8e69b92699bfc50d023bbcd90f940dc591f5369ab9dd609d",
+    "Paper2/GeometricPolyhedron.lean": "38e0c4480d338a0e966409d6b530232d1096a1bd87163c15ca5804490f67efd7",
+    "Paper2/GeometricSequence.lean": "0ccb30492586803ee17a0ff54834b1855776e1bacfdb20dcdb5b319a97bab1a1",
+    "Paper2/GlobalBranchReduction.lean": "e9232a6a455ac3bafd5f1060902d476dd5c00be7eef5bc69412f80254cbf101a",
+    "Paper2/GlobalDensity.lean": "d950945f6deb99d029348b9c352362f8a958de8eb22c72eb081328abb9b76ae0",
+    "Paper2/GlobalOutputSpecification.lean": "c963bbea4a87449196c8941061c5ea70224604e191f5945246ebf1c4285044ba",
+    "Paper2/GlobalSolver.lean": "4aed0bf01c811aad96d506ff5e6f319e696d01072cb1723d9b30d24260fdd68d",
+    "Paper2/GlobalSolverCost.lean": "704671a4180856defb03736533f9b4a9a0cca487e76ed1368ad5c0dc4b8db936",
+    "Paper2/GraphEndpointReduction.lean": "d6675cb3409d9c3ef3f23b0934715160ee9a364a7cb9c652fdfa6571382c41e5",
+    "Paper2/GraphIntegerBridge.lean": "5691aa58c01560475f0c5c2ae2dc553c8539a118a37d6f025358f7a2d77ef998",
+    "Paper2/H2Witness.lean": "841928343ccf689549c2202f52d9eb788e95fe7747d2b6348820d11bd2c4a500",
+    "Paper2/H2WitnessCost.lean": "9488d4c64ff586f6946caeb8f780ddeea4c68ae1ef44d0d8127374203e67990f",
+    "Paper2/IndexDegreeSolver.lean": "7ac54a5ddd03eddc7907bd17d8bf2cc61f0ab45edf6225bdd5974d2f98f9a1b1",
+    "Paper2/IndexFormulaSolver.lean": "2e62a36bf9c93fff2d2a571400468dbd95c5acb4c2b72ece18ae42791c0a539b",
+    "Paper2/IndexNormalization.lean": "948044d9de87a3c2d5413d551410d40f5a21a381fdd94a1a16218e78b3225ba0",
+    "Paper2/IndexOperationBound.lean": "22a16555cdc9103585ee34001aae32f51e3c46d2a921157b31aa9b4b74bd90b2",
+    "Paper2/IndexOutputBits.lean": "29806d275d97a056798b99a7346fd0f698a437f2b030b2d4d3f3be94b1688dc3",
+    "Paper2/InitialUnitWitness.lean": "d80ab8a11a606890e25bae7175db6974631e239d18e190b6c2d202813fce42d6",
+    "Paper2/IntegerBoundaryCounts.lean": "b64d052442c826706405eaed01add8c5524ded6ce94c755d7d85365d8cebb3e7",
+    "Paper2/IntegerDependenceBound.lean": "760df1668f1fc6fbd980414fa0b7d7c893ded27d7efdaf6f814538e23566c185",
+    "Paper2/IntegerImageCollision.lean": "8b8eba28a03ee601d6731a00ca65b17fb9b63069e658abac0df5075dcbafb390",
+    "Paper2/IntegerMinimization.lean": "a7f692144c3f3310e0afe123b3e2ca6dd537c3e79c1c5ced5970ea6d7d33c889",
+    "Paper2/IntermediateArithmeticBounds.lean": "bf0ccb70b362836d627bdfb7c63c92355e8d38d1b159315b0a3a82985c2797a9",
+    "Paper2/IsolateRemoval.lean": "59d38351ce3c62d4bc64223d0ba0b5b85c07b8e1878adf2c869f7f7dde432bec",
+    "Paper2/MainCertificate.lean": "0940d63503e22dff9f482b90049c009c9f2bb873a7fc2ba4e0471bf86f6a6903",
+    "Paper2/MainOperationBound.lean": "85a19542f952e5168a62d320fcee3b1b44b3ca5fa92c45bbc1e60c4642ee407c",
+    "Paper2/ManuscriptBitMeasure.lean": "51e0381fa19ddc2e45b3ebd27c14ab3a27f619a1c095b78e221b603d394d03ef",
+    "Paper2/MatchingDensitySolver.lean": "45bfa45eed3147d8b1029bf31a49946d450e6f686229edf5e9692f21d8fcc8ef",
+    "Paper2/MatchingIndexSolver.lean": "6f4e94fa328ab547f21c8771d9d75e0bd75ba86dfe50ab93fed439b61a5f2a00",
+    "Paper2/MatchingInitializer.lean": "d82dff744f13f7c8343c4fd66209e36deb9fd895b1b5e80241060c2cc8ac6506",
+    "Paper2/MatchingPolytopeBoundary.lean": "4a91e116a08eb16eb5c587650e89179336b14fa666d5ffb791e509e3e27d6724",
+    "Paper2/MatchingSeed.lean": "58ed5bf7c88530f6a0609edd12a416c9b6c457126a20441ea69cb89531acd7a5",
+    "Paper2/MatchingShoreBounds.lean": "62278b93302801b7eb28579299e225a54c47f3771877aa1c80a1ad0c8e9a54a2",
+    "Paper2/MatchingWitnessTransport.lean": "d43a82e15a84aa75c2ce909e7ffe759edd51f55d373a0f1012fffae0ed207808",
+    "Paper2/OracleAtomEnumerationCost.lean": "a973018fa005f02cd45f7cdc1dd7f2c5eda0347058b036420eae84670875fefd",
+    "Paper2/OracleAtomicConstructionCost.lean": "a034a17d9b67ae2a00fcc7af2178369f2780e52a57ed1782966dc7967c6b8813",
+    "Paper2/OracleAtomicCost.lean": "b715a7e9c332593ff13be5e1f055a09f0efe1e0897c59294c33ad80226654287",
+    "Paper2/OracleBitBounds.lean": "b6a8774f256c51a0971801edea31eeace37e78efe43bee418506753b290348d4",
+    "Paper2/OracleBranchCost.lean": "359808f2339e44c2b1dabae50b306e815b488957bdd6245255566cf348e61303",
+    "Paper2/OracleBranchSelectionCost.lean": "1d1dd998f784e1c4afb16c40d9a2b5475f281444207babd237856bbb4afbb348",
+    "Paper2/OracleForcedCost.lean": "a30d4ec33f58d4e86e1c209ce75d041764170df0f4ab8c1629d3778cf1f087de",
+    "Paper2/OracleIntegerBounds.lean": "0f37db0f30a2320f2aedca007e2656bc6a5e9b4b83604d2950c850d2b0b902cb",
+    "Paper2/OracleOperationCost.lean": "2f8252d3122366c2c30cc58c257cac2f051a4ea50e8098a365eff9236b61e81a",
+    "Paper2/OracleParityCost.lean": "19d20586cad6c4d6ae21a673f886aa9db973bc06f567d30ea60ee87faccfd77b",
+    "Paper2/OraclePolynomialBound.lean": "cf66bc0163c49f559131346386ec487ceb733fb0c1d50eb9a3fade877db71954",
+    "Paper2/OracleScalarCost.lean": "5fd466eedb96d6cb5a0ae5c7267e2be5a63622e1d9bd5469d38923b7a7b1882d",
+    "Paper2/OracleSelectionCost.lean": "db0e57fbdcc60fc538a95f5012a03e46e049772d2699032a4123aeac05bf36b6",
+    "Paper2/OracleTerminalCost.lean": "59d776258fe10e160d87f5d22447adaf08563b20baf0db8cea2620e1839cecde",
+    "Paper2/OutputBitBounds.lean": "5b9fe9b5959626c9584b3e5589d920a945521e3ccb773441ca66aef2f0a3576a",
+    "Paper2/OutputContract.lean": "599cce1f893a994c9a1f8fa5e2da96073574846cf843f84511c8b908db64b04b",
+    "Paper2/ParameterBitBounds.lean": "29e46a3bf6126a46dfcd1dc7e5bb1b3176f71b27000d559f13a7a6357d2e4096",
+    "Paper2/ParityContraction.lean": "8ca3e6a14da2508b13ca0f549dd969eca9e34d2214ab26691f51121c11b0bd6d",
+    "Paper2/ParityCutSolver.lean": "37b810f9dceb4b8a60bfa0f60f7b2455c240053f52bc9e55c64ae6e21b617f1d",
+    "Paper2/ParityEndpoints.lean": "f3af177985659e661a291053f02a38a5a1c9452dfd7a114dc9d8158df18997ba",
+    "Paper2/PreparedInputBits.lean": "0a80ce9fd9dc5fd61da8629393dadb734e02b72f64e2f35c55bdcbafa5df97bc",
+    "Paper2/RationalPolyhedralFace.lean": "561a6c66410f6e66e73b3765112d0530756dac6fe539e5075815684010473217",
+    "Paper2/RationalRowBasis.lean": "45ead84a3e5bd788315b9afb7a4925ab87b069fbc77a0749e49dccf52831e858",
+    "Paper2/ReplayAtomicCost.lean": "080c11ff1cf1e1aff02239f85639a4a31c1642389f41308dcb2a9645b0a6614c",
+    "Paper2/ReplayBranchCost.lean": "3f122e8eb542f290ccf92fe62eec27afabdfdb84e568422b4588c3a3db9db50c",
+    "Paper2/ReplayCutRecoveryCost.lean": "e7c140e49955de382c42a36ebde45032d18097f5e3d2a29d7f8d2b2ff9f6342d",
+    "Paper2/ReplayEligibilityCost.lean": "831dc14f6a8173c06e26246df955f8f8199bcb73132733b11fb40f0780995489",
+    "Paper2/ResidualNetwork.lean": "579c23f04be612a21f1f81326f34d052dfc6733496c4a86d413783b8fee38309",
+    "Paper2/ResidualSearch.lean": "af3edcfabaf9dd4cc5c08a2448fefa339de4004d89376279fab41306a4738672",
+    "Paper2/ShoreCapacity.lean": "6d328d9d9f0f23efdb3d20de50fc744ccb835d51d135d33a174d077a61e03f03",
+    "Paper2/SignRouting.lean": "8c78e6c04bae019be18a0a6dd59eafb3a9b4dd0be9d61b591372f6fbf0ca9973",
+    "Paper2/SingletonSeedOrder.lean": "4bc01434814c8585e6a37553da188878278ea47b3dad8b96f9ac75a69c7cda9f",
+    "Paper2/SpecializedFractional.lean": "d69ce23a9465be4a483825aa38b42d978decef2115a3c146076141dc6abb6814",
+    "Paper2/StandardBitBounds.lean": "d6b1a73ab6ccb235b7fcf163769b1d274e6d9bb7bcf3cef5cabea3eae6ab1c8d",
+    "Paper2/StandardBranchCertificate.lean": "77d6312ed2abd40af4637070bf0e762638ec5b594a38e4252d00b14dc590d090",
+    "Paper2/StandardBranchFuel.lean": "61ef74ef8a6f4c53f268e1ef21d07ab741accb33aaed62a21cc1bda716df756e",
+    "Paper2/StandardBranchRAM.lean": "9831a81edad4dbf4e7d0ee14b45ccf90fb5895c64967bbec1715bbc10d1e7350",
+    "Paper2/StandardControlBits.lean": "b19f3470b94794a570a486056e88cf9a273ceedf261a5750a50ea60867d91972",
+    "Paper2/StandardFlowBitBounds.lean": "28b38b8aad74c7db1fde1bbf20ce6cbd343638630c8aefc05805d9f0b37ea60b",
+    "Paper2/StandardIteration.lean": "57bff493d7acc097433b272609be6051876dcde7c8ecb05595c5f9e7a81d14ee",
+    "Paper2/StandardOracleBits.lean": "d9010d9313b6bd08d8389a23afd513d9d9db419baf6102e0a7b85256ba5e0136",
+    "Paper2/StandardReversal.lean": "205053590528e4e4a7cfed7c1d610efe1aca3f98b2fbc7d76e753a8b7df9095b",
+    "Paper2/StandardRunTrace.lean": "61799ee2442bcc18a7ab7c877938e09dd496cd6cdd64c86a6ad35ea85de7fac6",
+    "Paper2/StandardStoredLoop.lean": "7ac5343da72ca266764e3b66b031959a959333ab2fd3eb944b88983705d2bbca",
+    "Paper2/StandardStrongSolver.lean": "b59085b3e45e3f0d4697d81f601d35308544ff85d21bb2e6666a5f6f7b18e509",
+    "Paper2/StoredBranchIteration.lean": "d2511eeb1a572d15023c9c8180d36a0fcee0f88c3a46ad8554e31a727fd42330",
+    "Paper2/StoredBranchLoop.lean": "dd136abbed195a1c67645a748dc97697b4d8b8bd7fabd1c2ff0e217cd72c020d",
+    "Paper2/StoredDKNVBridge.lean": "921dff433f6d3a7e1843fb21bad6d02fbf903feb1dac09615f9813a0caa0cedb",
+    "Paper2/StoredDensityMainBound.lean": "787dc510d62540d1741baf0f2541c542b34d6c247ea0bd465d5e50f3096c79b7",
+    "Paper2/StoredDensitySolverCost.lean": "51eddcd7b84fc023c4b438a677cc7a58bfa5cbc411b3d8cc6b4db71c0439768d",
+    "Paper2/StoredExecutionBounds.lean": "c9514f23ae9801ec77df74761f8d943d54037dc3b178cb57b3fa47fb5068393a",
+    "Paper2/StoredRunTrace.lean": "10ee0ec30e770fdc627b262a5ad48a97c515eba752d5b212f090acf6784f0c63",
+    "Paper2/StoredShoreBitBounds.lean": "52b7f0fae1fe6e005b5f91cb27f864ae01abd688b311ebca908c48d377b56369",
+    "Paper2/StoredShoreCost.lean": "6878e1c1346ac522062d85d7efc96018445ea6abb074ef5353061384bb6f29a9",
+    "Paper2/StoredWitnessReconstruction.lean": "b4bd8748c2f606c14ccc8fc759be17b191fcacf6f1c37714d6e4ab02db814a27",
+    "Paper2/StrongBranchComplexity.lean": "34ac5f8ac025f2496cae7cf87622b10815b7e3ca8aa60172acbdfddca54bf5df",
+    "Paper2/StrongBranchRAM.lean": "0494813beae84ce81b2f91c534870d24e0ae27746abd6f480294d8eef924d2ab",
+    "Paper2/StrongBranchSolver.lean": "f2e50648b0928b07e336e75aa6b1cfb2abc5141974dd9dd067c579f393142a67",
+    "Paper2/TrimCache.lean": "7b25e3775935d5b259e8752fb79a788f40c4f088b6406d6d500b918147fbe96d",
+    "Paper2/TrimIntermediateBits.lean": "e339a0727c6efb30af0e1960ca294ba457d3966277542dfd31942585cdadfb67",
+    "Paper2/TrimPreprocessingCost.lean": "e8fb3aee1899a62d0da4d97a7ab84f013b99c9090e28bb85c6659661f80eeef3",
+    "Paper2/TutteSubdivision.lean": "ec7110b6b6775ab08250ce197058ed82405433ab04c5d9ff45573a80a03f4a25",
+    "Paper2/UnitWitness.lean": "334f5e140f7a00d6715b05d8cca0f0c52b0a49a11d02794725016a07ca7ff739",
+    "Paper2/UnitWitnessCost.lean": "747bcffa1c816e63b569c00e21f2e28407c193a1bd5589b3b2fc3c73fec1f3b4",
+    "Paper2/UnreducedParameters.lean": "ab48bb1197b8cf5f1fa066de44a6a867291e453cd115ef22f7dd645e56303b41",
+    "Paper2/WYZBilinear.lean": "6f79ca4d110b4e20bdbd3bf71d285ce9c7ff83905ce1622fce0118254a5e8eac",
+    "Paper2/WYZProgress.lean": "429926da87f0e416d5801eb40c6584441c21bd2d0c5dd1239a9dee49c26fb38f",
+    "Paper2/WYZRunBound.lean": "d6ee9661a06ba1c13ca603ec2e168c56dac7db2317b966bc6b6dde7b7198a9db",
+    "Paper2/WholeClassDomain.lean": "c4eea9cb6e3b90506ef63db8817dc823db819ec1c27b1571243d6aa75ae3be3b",
+    "Paper2/WholeClassEncoding.lean": "63215de63ba533a9afacb34dae950c7a760a151df8d231b1a99ac3d5c0d20b82",
+    "Paper2/WholeClassIndex.lean": "b928e5e5938df2db4d462d2dc9b9db8a9b022dcbdbb7c44d9f45cf89e9aac394",
+    "Paper2/WholeClassRadialConstraints.lean": "d0bdedba07d4fec18c5719ed691f5720b1e9692180f2fd28390b8a14aceaba30",
+    "Paper2/WholeClassResidual.lean": "425a0818b96b9c0e1d017830e22dbc1691cd1d7edb36f547dfc013c0fc41b6c4",
+    "Paper2.lean": "5e7c67e67b5b9fd16c5e58054082d938206a3206c402b17f2a7df6d4134f2bc8",
+    "StatementAudit.lean": "2921bd6984d693bfcbd21f62e8a8ae12eb1b5b9b48b8977afc4150988e2186b4",
+    "AxiomAudit.lean": "3c6105b783d772c06b3483f7dc8dd6e7ab05a2056900edf5f64ff7be8f3b849e",
+    "ReleaseExecutionChecks.lean": "3e4bdaf1bbbb03396db410515bccb8f33445a5f3f1019336d10ce0b447d5cdf1",
+    "ReleaseIndexExecutionChecks.lean": "932bbec6b3be2867c367108697697fe34f5406132664454a97b4038ef382b9f7",
+    "tests/StandardExecutionChecks.lean": "50dc80d073357431f10ac632300188557c6eff1e8bf88d0c14dedf9277c959f7",
+    "tests/StoredWitnessExecutionChecks.lean": "4640e83fa380e5ed3ce1c1ddedb3684b9f4d9391adfe9a5503b4602604a345cc",
+    "tests/FirstEndpointExecutionChecks.lean": "997fae624835333d7c4edaaab9d3bff6d86744a07e928a2ce8bb7ec9c2fec452",
+    "tests/FirstIndexExecutionChecks.lean": "713b7c78aacabae5f4c59f2b0c4f3d63d15517e09e83edfcc6a32e28db6d7ad1",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.toml": "be3ac5ca633c7da938098f2e2df403ed9e55a93a83ce6e7415f1b976d4c6e754",
+    "scripts/verify_release.py": "d9740d4729067ec1d1ffadba53b482a5ec3107a3d4b9cbb4b978a3329d70eaff",
+    "scripts/rebuild_lean_audits.py": "d638d86faf552faa4fd19fee7b16c7e696514c1c86791ebd2053c2562747849d",
+    "scripts/check_axioms.py": "d1765552fb8aa28d81bcd8697ded3a866aa337aa17b29dd2d8f5bcb9f82524c1",
+    "tests/AcceleratedOutput14Checks.lean": "d44ac31d23d663dac7ff61aab31e5a7adf3f63bb8aa8e4614ee9bdede86f9502",
+    "tests/MatchingInitialization14Checks.lean": "715635f7064026c954e4e4e3ab0d87d2502c6fa94bcfe885791d5d2666cf9f0b",
+    "tests/OracleReplay14Checks.lean": "75976b4c26012a5de5fdcbdd96f569d52ac554933ef6e2ef08650560940e4197"
+  },
+  "commands": [
+    {
+      "label": "axiom_gate",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "scripts/check_axioms.py",
+        "evidence/release14/axioms.log"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.037,
+      "log": "evidence/release14/axiom_gate.log",
+      "log_sha256": "5f83fd9f1e72d0a1227edc5055371996fbd5a2f01c1eec79616d7a99eeebd05d"
+    },
+    {
+      "label": "axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "AxiomAudit.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.486,
+      "log": "evidence/release14/axioms.log",
+      "log_sha256": "373be37b7f1edd6e77f2af6686c7a03af74fd788f45daff0fea5e5a3136d0374"
+    },
+    {
+      "label": "clean_build_artifacts",
+      "command": [
+        "lake",
+        "clean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.054,
+      "log": "evidence/release14/clean_build_artifacts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "ReleaseExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.851,
+      "log": "evidence/release14/execution_checks.log",
+      "log_sha256": "fb8f9c1a8f997bbbefa485e51ede872ff6213cf6a46caa300271983482b20309"
+    },
+    {
+      "label": "first_endpoint_execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/FirstEndpointExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 11.957,
+      "log": "evidence/release14/first_endpoint_execution_checks.log",
+      "log_sha256": "89c9131991e36b33a4faf7974df6667780b0b386f8d9897df25eee3bd953bcfd"
+    },
+    {
+      "label": "first_index_execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/FirstIndexExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.866,
+      "log": "evidence/release14/first_index_execution_checks.log",
+      "log_sha256": "199e723e4d75b3773d83bbccea074d494de504723ba73eba92b96233fee9af47"
+    },
+    {
+      "label": "index_execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "ReleaseIndexExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.823,
+      "log": "evidence/release14/index_execution_checks.log",
+      "log_sha256": "e61a19d1fde1a5bc4a0d652546f8c4f84546f0ea6ef95dc347d1d6d590cdfd6e"
+    },
+    {
+      "label": "integrated_build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 44.583,
+      "log": "evidence/release14/integrated_build.log",
+      "log_sha256": "3df4cc27cddb200cb898fd46737ee4f3c73ed4574ea54ef39aa971b885ffd74f"
+    },
+    {
+      "label": "lake_version",
+      "command": [
+        "lake",
+        "--version"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.057,
+      "log": "evidence/release14/lake_version.log",
+      "log_sha256": "8c62ce15e83418b092c8f6a95b63dda816652ca483a9052d458cf85fbd21023d"
+    },
+    {
+      "label": "lean_version",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.111,
+      "log": "evidence/release14/lean_version.log",
+      "log_sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    },
+    {
+      "label": "module_AcceleratedBranchOutput",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/AcceleratedBranchOutput.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.041,
+      "log": "evidence/release14/module_AcceleratedBranchOutput.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AcceleratedReplaySolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/AcceleratedReplaySolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.103,
+      "log": "evidence/release14/module_AcceleratedReplaySolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ActiveEmpty",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ActiveEmpty.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.122,
+      "log": "evidence/release14/module_ActiveEmpty.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ActiveIndexCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ActiveIndexCertificate.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.975,
+      "log": "evidence/release14/module_ActiveIndexCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AggregationCore",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AggregationCore.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.624,
+      "log": "evidence/release14/module_AggregationCore.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AggregationCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AggregationCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.85,
+      "log": "evidence/release14/module_AggregationCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AggregationDensity",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AggregationDensity.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.863,
+      "log": "evidence/release14/module_AggregationDensity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AggregationSortCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AggregationSortCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.98,
+      "log": "evidence/release14/module_AggregationSortCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicCombinations",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicCombinations.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.53,
+      "log": "evidence/release14/module_AtomicCombinations.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicCutReduction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicCutReduction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.605,
+      "log": "evidence/release14/module_AtomicCutReduction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicDomains",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicDomains.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.76,
+      "log": "evidence/release14/module_AtomicDomains.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicEnumeration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicEnumeration.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.798,
+      "log": "evidence/release14/module_AtomicEnumeration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicFamilies",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicFamilies.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.831,
+      "log": "evidence/release14/module_AtomicFamilies.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicFeasibility",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicFeasibility.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.597,
+      "log": "evidence/release14/module_AtomicFeasibility.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicReplayCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/AtomicReplayCertificate.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.525,
+      "log": "evidence/release14/module_AtomicReplayCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_AtomicResidualSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/AtomicResidualSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.627,
+      "log": "evidence/release14/module_AtomicResidualSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BinaryIncidence",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BinaryIncidence.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.802,
+      "log": "evidence/release14/module_BinaryIncidence.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BoundaryCounts",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BoundaryCounts.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.794,
+      "log": "evidence/release14/module_BoundaryCounts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BoundedGeometricWeights",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BoundedGeometricWeights.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.738,
+      "log": "evidence/release14/module_BoundedGeometricWeights.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchFuelCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchFuelCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.608,
+      "log": "evidence/release14/module_BranchFuelCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchOptima",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchOptima.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.58,
+      "log": "evidence/release14/module_BranchOptima.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchResidualAggregation",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchResidualAggregation.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.708,
+      "log": "evidence/release14/module_BranchResidualAggregation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchSizeBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchSizeBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.984,
+      "log": "evidence/release14/module_BranchSizeBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchSpecificOperationBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchSpecificOperationBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.166,
+      "log": "evidence/release14/module_BranchSpecificOperationBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_BranchTransformations",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/BranchTransformations.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.903,
+      "log": "evidence/release14/module_BranchTransformations.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CachedInitialShore",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CachedInitialShore.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.605,
+      "log": "evidence/release14/module_CachedInitialShore.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CachedTrimmedInstance",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CachedTrimmedInstance.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.463,
+      "log": "evidence/release14/module_CachedTrimmedInstance.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CachedUnitWitness",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CachedUnitWitness.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.639,
+      "log": "evidence/release14/module_CachedUnitWitness.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CapacityClipping",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CapacityClipping.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.787,
+      "log": "evidence/release14/module_CapacityClipping.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ClearedResidualBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ClearedResidualBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.888,
+      "log": "evidence/release14/module_ClearedResidualBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ClearedResidualNetwork",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ClearedResidualNetwork.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.731,
+      "log": "evidence/release14/module_ClearedResidualNetwork.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ClippedIndexEquivalence",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ClippedIndexEquivalence.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.498,
+      "log": "evidence/release14/module_ClippedIndexEquivalence.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ClippingExamples",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ClippingExamples.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.515,
+      "log": "evidence/release14/module_ClippingExamples.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ColoringRelabeling",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ColoringRelabeling.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.838,
+      "log": "evidence/release14/module_ColoringRelabeling.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CompactGraph",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CompactGraph.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.823,
+      "log": "evidence/release14/module_CompactGraph.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CompactInputBitBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CompactInputBitBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.832,
+      "log": "evidence/release14/module_CompactInputBitBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_CompleteBranchBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/CompleteBranchBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.715,
+      "log": "evidence/release14/module_CompleteBranchBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ConstructionArithmeticBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ConstructionArithmeticBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.157,
+      "log": "evidence/release14/module_ConstructionArithmeticBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DKNVGeometricBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DKNVGeometricBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.794,
+      "log": "evidence/release14/module_DKNVGeometricBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DKNVPotential",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DKNVPotential.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.911,
+      "log": "evidence/release14/module_DKNVPotential.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DKNVRunBridge",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DKNVRunBridge.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.726,
+      "log": "evidence/release14/module_DKNVRunBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DKNVTernaryPotential",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DKNVTernaryPotential.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.781,
+      "log": "evidence/release14/module_DKNVTernaryPotential.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DegreeCache",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DegreeCache.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.649,
+      "log": "evidence/release14/module_DegreeCache.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_DegreeSums",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/DegreeSums.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.668,
+      "log": "evidence/release14/module_DegreeSums.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_EmptyDescriptorCharge",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/EmptyDescriptorCharge.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.631,
+      "log": "evidence/release14/module_EmptyDescriptorCharge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_EndpointAlgebra",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/EndpointAlgebra.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.712,
+      "log": "evidence/release14/module_EndpointAlgebra.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_EndpointCandidates",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/EndpointCandidates.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.737,
+      "log": "evidence/release14/module_EndpointCandidates.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_EndpointOrder",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/EndpointOrder.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.845,
+      "log": "evidence/release14/module_EndpointOrder.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExecutableDensityCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExecutableDensityCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.813,
+      "log": "evidence/release14/module_ExecutableDensityCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExecutableDensitySolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExecutableDensitySolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.579,
+      "log": "evidence/release14/module_ExecutableDensitySolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExecutableOutputBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExecutableOutputBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.683,
+      "log": "evidence/release14/module_ExecutableOutputBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExecutableResidualOracle",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExecutableResidualOracle.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.724,
+      "log": "evidence/release14/module_ExecutableResidualOracle.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExpandedCopies",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExpandedCopies.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.891,
+      "log": "evidence/release14/module_ExpandedCopies.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExpandedDensity",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExpandedDensity.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.728,
+      "log": "evidence/release14/module_ExpandedDensity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ExpandedIndexNormalization",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ExpandedIndexNormalization.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.637,
+      "log": "evidence/release14/module_ExpandedIndexNormalization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FiniteIntegerBoxes",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FiniteIntegerBoxes.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.565,
+      "log": "evidence/release14/module_FiniteIntegerBoxes.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FiniteSelections",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FiniteSelections.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.646,
+      "log": "evidence/release14/module_FiniteSelections.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FiniteVertexEncoding",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FiniteVertexEncoding.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.763,
+      "log": "evidence/release14/module_FiniteVertexEncoding.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstEndpointCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstEndpointCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.834,
+      "log": "evidence/release14/module_FirstEndpointCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstEndpointCounts",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstEndpointCounts.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.712,
+      "log": "evidence/release14/module_FirstEndpointCounts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstEndpointGlobal",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstEndpointGlobal.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.645,
+      "log": "evidence/release14/module_FirstEndpointGlobal.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstEndpointMainCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstEndpointMainCertificate.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.145,
+      "log": "evidence/release14/module_FirstEndpointMainCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstEndpointSolverCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstEndpointSolverCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.813,
+      "log": "evidence/release14/module_FirstEndpointSolverCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstIndexDegree",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstIndexDegree.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.722,
+      "log": "evidence/release14/module_FirstIndexDegree.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstIndexGeneral",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstIndexGeneral.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.641,
+      "log": "evidence/release14/module_FirstIndexGeneral.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstIndexSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstIndexSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.697,
+      "log": "evidence/release14/module_FirstIndexSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstPreparedVertex",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstPreparedVertex.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.729,
+      "log": "evidence/release14/module_FirstPreparedVertex.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FirstRatioMaximum",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FirstRatioMaximum.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.794,
+      "log": "evidence/release14/module_FirstRatioMaximum.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FixedShoreTheorem",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FixedShoreTheorem.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.727,
+      "log": "evidence/release14/module_FixedShoreTheorem.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowArrayAugmentation",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowArrayAugmentation.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.63,
+      "log": "evidence/release14/module_FlowArrayAugmentation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowArrayPredecessor",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowArrayPredecessor.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.741,
+      "log": "evidence/release14/module_FlowArrayPredecessor.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowAugmentation",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowAugmentation.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.826,
+      "log": "evidence/release14/module_FlowAugmentation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowAugmentationCount",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowAugmentationCount.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.808,
+      "log": "evidence/release14/module_FlowAugmentationCount.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowCriticalArcs",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowCriticalArcs.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.617,
+      "log": "evidence/release14/module_FlowCriticalArcs.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowCuts",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowCuts.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.539,
+      "log": "evidence/release14/module_FlowCuts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowDistances",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowDistances.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.775,
+      "log": "evidence/release14/module_FlowDistances.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowEdmondsKarp",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowEdmondsKarp.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.736,
+      "log": "evidence/release14/module_FlowEdmondsKarp.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowEdmondsKarpCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowEdmondsKarpCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.762,
+      "log": "evidence/release14/module_FlowEdmondsKarpCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowLoopCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowLoopCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.324,
+      "log": "evidence/release14/module_FlowLoopCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowMaximumCapacityBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowMaximumCapacityBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.706,
+      "log": "evidence/release14/module_FlowMaximumCapacityBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowMoves",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowMoves.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.701,
+      "log": "evidence/release14/module_FlowMoves.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowNetwork",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowNetwork.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.583,
+      "log": "evidence/release14/module_FlowNetwork.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowPathAugmentation",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowPathAugmentation.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.668,
+      "log": "evidence/release14/module_FlowPathAugmentation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowPredecessor",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowPredecessor.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.797,
+      "log": "evidence/release14/module_FlowPredecessor.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowQueueBFS",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowQueueBFS.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.926,
+      "log": "evidence/release14/module_FlowQueueBFS.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowQueueCounts",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowQueueCounts.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.901,
+      "log": "evidence/release14/module_FlowQueueCounts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowQueueMachine",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowQueueMachine.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.512,
+      "log": "evidence/release14/module_FlowQueueMachine.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowQueueMemory",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowQueueMemory.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.513,
+      "log": "evidence/release14/module_FlowQueueMemory.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowQueueStorage",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowQueueStorage.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.823,
+      "log": "evidence/release14/module_FlowQueueStorage.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowReachability",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowReachability.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.82,
+      "log": "evidence/release14/module_FlowReachability.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowRuntimeBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowRuntimeBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.835,
+      "log": "evidence/release14/module_FlowRuntimeBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowSearchMachine",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowSearchMachine.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.692,
+      "log": "evidence/release14/module_FlowSearchMachine.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowSearchResult",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowSearchResult.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.744,
+      "log": "evidence/release14/module_FlowSearchResult.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowShortestAugmentation",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowShortestAugmentation.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.765,
+      "log": "evidence/release14/module_FlowShortestAugmentation.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.855,
+      "log": "evidence/release14/module_FlowSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowStateBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowStateBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.94,
+      "log": "evidence/release14/module_FlowStateBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FlowTermination",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FlowTermination.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.588,
+      "log": "evidence/release14/module_FlowTermination.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ForcedContraction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ForcedContraction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.595,
+      "log": "evidence/release14/module_ForcedContraction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ForcedCutMinimization",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ForcedCutMinimization.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.604,
+      "log": "evidence/release14/module_ForcedCutMinimization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalColoring",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalColoring.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.664,
+      "log": "evidence/release14/module_FractionalColoring.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalCoverBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalCoverBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.726,
+      "log": "evidence/release14/module_FractionalCoverBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalDegree",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/FractionalDegree.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.742,
+      "log": "evidence/release14/module_FractionalDegree.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalIndexCharacterization",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalIndexCharacterization.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.684,
+      "log": "evidence/release14/module_FractionalIndexCharacterization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalIteration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalIteration.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.715,
+      "log": "evidence/release14/module_FractionalIteration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalTermination",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalTermination.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.631,
+      "log": "evidence/release14/module_FractionalTermination.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FractionalWitnesses",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FractionalWitnesses.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.674,
+      "log": "evidence/release14/module_FractionalWitnesses.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_FullRankTightSubsystem",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/FullRankTightSubsystem.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.658,
+      "log": "evidence/release14/module_FullRankTightSubsystem.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GRParityReduction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GRParityReduction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.924,
+      "log": "evidence/release14/module_GRParityReduction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeneralEndpointDifference",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeneralEndpointDifference.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.728,
+      "log": "evidence/release14/module_GeneralEndpointDifference.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeneralIndexBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeneralIndexBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.699,
+      "log": "evidence/release14/module_GeneralIndexBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeneralIndexCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeneralIndexCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.65,
+      "log": "evidence/release14/module_GeneralIndexCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeneralIndexSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeneralIndexSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.771,
+      "log": "evidence/release14/module_GeneralIndexSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeometricPolyhedron",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeometricPolyhedron.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.903,
+      "log": "evidence/release14/module_GeometricPolyhedron.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GeometricSequence",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GeometricSequence.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.902,
+      "log": "evidence/release14/module_GeometricSequence.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GlobalBranchReduction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GlobalBranchReduction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.769,
+      "log": "evidence/release14/module_GlobalBranchReduction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GlobalDensity",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GlobalDensity.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.518,
+      "log": "evidence/release14/module_GlobalDensity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GlobalOutputSpecification",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GlobalOutputSpecification.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.719,
+      "log": "evidence/release14/module_GlobalOutputSpecification.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GlobalSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GlobalSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.892,
+      "log": "evidence/release14/module_GlobalSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GlobalSolverCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GlobalSolverCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.193,
+      "log": "evidence/release14/module_GlobalSolverCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GraphEndpointReduction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GraphEndpointReduction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.686,
+      "log": "evidence/release14/module_GraphEndpointReduction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_GraphIntegerBridge",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/GraphIntegerBridge.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.546,
+      "log": "evidence/release14/module_GraphIntegerBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_H2Witness",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/H2Witness.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.507,
+      "log": "evidence/release14/module_H2Witness.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_H2WitnessCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/H2WitnessCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.622,
+      "log": "evidence/release14/module_H2WitnessCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IndexDegreeSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/IndexDegreeSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.77,
+      "log": "evidence/release14/module_IndexDegreeSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IndexFormulaSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IndexFormulaSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.825,
+      "log": "evidence/release14/module_IndexFormulaSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IndexNormalization",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IndexNormalization.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.885,
+      "log": "evidence/release14/module_IndexNormalization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IndexOperationBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IndexOperationBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.641,
+      "log": "evidence/release14/module_IndexOperationBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IndexOutputBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IndexOutputBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.644,
+      "log": "evidence/release14/module_IndexOutputBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_InitialUnitWitness",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/InitialUnitWitness.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.598,
+      "log": "evidence/release14/module_InitialUnitWitness.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IntegerBoundaryCounts",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IntegerBoundaryCounts.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.69,
+      "log": "evidence/release14/module_IntegerBoundaryCounts.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IntegerDependenceBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IntegerDependenceBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.747,
+      "log": "evidence/release14/module_IntegerDependenceBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IntegerImageCollision",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IntegerImageCollision.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.732,
+      "log": "evidence/release14/module_IntegerImageCollision.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IntegerMinimization",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IntegerMinimization.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.674,
+      "log": "evidence/release14/module_IntegerMinimization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IntermediateArithmeticBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IntermediateArithmeticBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.723,
+      "log": "evidence/release14/module_IntermediateArithmeticBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_IsolateRemoval",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/IsolateRemoval.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.651,
+      "log": "evidence/release14/module_IsolateRemoval.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MainCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/MainCertificate.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.625,
+      "log": "evidence/release14/module_MainCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MainOperationBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/MainOperationBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 3.009,
+      "log": "evidence/release14/module_MainOperationBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ManuscriptBitMeasure",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ManuscriptBitMeasure.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.644,
+      "log": "evidence/release14/module_ManuscriptBitMeasure.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingDensitySolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/MatchingDensitySolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.369,
+      "log": "evidence/release14/module_MatchingDensitySolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingIndexSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/MatchingIndexSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.626,
+      "log": "evidence/release14/module_MatchingIndexSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingInitializer",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/MatchingInitializer.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.507,
+      "log": "evidence/release14/module_MatchingInitializer.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingPolytopeBoundary",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/MatchingPolytopeBoundary.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.505,
+      "log": "evidence/release14/module_MatchingPolytopeBoundary.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingSeed",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/MatchingSeed.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.462,
+      "log": "evidence/release14/module_MatchingSeed.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingShoreBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/MatchingShoreBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.618,
+      "log": "evidence/release14/module_MatchingShoreBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_MatchingWitnessTransport",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/MatchingWitnessTransport.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.641,
+      "log": "evidence/release14/module_MatchingWitnessTransport.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleAtomEnumerationCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleAtomEnumerationCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.791,
+      "log": "evidence/release14/module_OracleAtomEnumerationCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleAtomicConstructionCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleAtomicConstructionCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.623,
+      "log": "evidence/release14/module_OracleAtomicConstructionCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleAtomicCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleAtomicCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.75,
+      "log": "evidence/release14/module_OracleAtomicCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.489,
+      "log": "evidence/release14/module_OracleBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleBranchCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleBranchCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.573,
+      "log": "evidence/release14/module_OracleBranchCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleBranchSelectionCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleBranchSelectionCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.733,
+      "log": "evidence/release14/module_OracleBranchSelectionCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleForcedCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleForcedCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.022,
+      "log": "evidence/release14/module_OracleForcedCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleIntegerBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleIntegerBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.841,
+      "log": "evidence/release14/module_OracleIntegerBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleOperationCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleOperationCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.609,
+      "log": "evidence/release14/module_OracleOperationCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleParityCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleParityCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.659,
+      "log": "evidence/release14/module_OracleParityCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OraclePolynomialBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OraclePolynomialBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.094,
+      "log": "evidence/release14/module_OraclePolynomialBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleScalarCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleScalarCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.95,
+      "log": "evidence/release14/module_OracleScalarCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleSelectionCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleSelectionCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.931,
+      "log": "evidence/release14/module_OracleSelectionCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OracleTerminalCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OracleTerminalCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.804,
+      "log": "evidence/release14/module_OracleTerminalCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OutputBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OutputBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.899,
+      "log": "evidence/release14/module_OutputBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_OutputContract",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/OutputContract.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.851,
+      "log": "evidence/release14/module_OutputContract.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ParameterBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ParameterBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.986,
+      "log": "evidence/release14/module_ParameterBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ParityContraction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ParityContraction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.045,
+      "log": "evidence/release14/module_ParityContraction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ParityCutSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ParityCutSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.577,
+      "log": "evidence/release14/module_ParityCutSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ParityEndpoints",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ParityEndpoints.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.92,
+      "log": "evidence/release14/module_ParityEndpoints.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_PreparedInputBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/PreparedInputBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.787,
+      "log": "evidence/release14/module_PreparedInputBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_RationalPolyhedralFace",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/RationalPolyhedralFace.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.875,
+      "log": "evidence/release14/module_RationalPolyhedralFace.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_RationalRowBasis",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/RationalRowBasis.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.597,
+      "log": "evidence/release14/module_RationalRowBasis.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ReplayAtomicCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/ReplayAtomicCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.884,
+      "log": "evidence/release14/module_ReplayAtomicCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ReplayBranchCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/ReplayBranchCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.921,
+      "log": "evidence/release14/module_ReplayBranchCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ReplayCutRecoveryCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/ReplayCutRecoveryCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.366,
+      "log": "evidence/release14/module_ReplayCutRecoveryCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ReplayEligibilityCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/ReplayEligibilityCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.873,
+      "log": "evidence/release14/module_ReplayEligibilityCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ResidualNetwork",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ResidualNetwork.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.519,
+      "log": "evidence/release14/module_ResidualNetwork.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ResidualSearch",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ResidualSearch.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.616,
+      "log": "evidence/release14/module_ResidualSearch.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_ShoreCapacity",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/ShoreCapacity.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.533,
+      "log": "evidence/release14/module_ShoreCapacity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_SignRouting",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/SignRouting.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.554,
+      "log": "evidence/release14/module_SignRouting.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_SingletonSeedOrder",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/SingletonSeedOrder.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.83,
+      "log": "evidence/release14/module_SingletonSeedOrder.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_SpecializedFractional",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/SpecializedFractional.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.806,
+      "log": "evidence/release14/module_SpecializedFractional.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.913,
+      "log": "evidence/release14/module_StandardBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardBranchCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardBranchCertificate.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.911,
+      "log": "evidence/release14/module_StandardBranchCertificate.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardBranchFuel",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardBranchFuel.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.742,
+      "log": "evidence/release14/module_StandardBranchFuel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardBranchRAM",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardBranchRAM.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.786,
+      "log": "evidence/release14/module_StandardBranchRAM.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardControlBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardControlBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.919,
+      "log": "evidence/release14/module_StandardControlBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardFlowBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardFlowBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.578,
+      "log": "evidence/release14/module_StandardFlowBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardIteration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardIteration.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.637,
+      "log": "evidence/release14/module_StandardIteration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardOracleBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardOracleBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.587,
+      "log": "evidence/release14/module_StandardOracleBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardReversal",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardReversal.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.662,
+      "log": "evidence/release14/module_StandardReversal.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardRunTrace",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardRunTrace.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.686,
+      "log": "evidence/release14/module_StandardRunTrace.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardStoredLoop",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardStoredLoop.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.716,
+      "log": "evidence/release14/module_StandardStoredLoop.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StandardStrongSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StandardStrongSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.688,
+      "log": "evidence/release14/module_StandardStrongSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredBranchIteration",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StoredBranchIteration.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.73,
+      "log": "evidence/release14/module_StoredBranchIteration.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredBranchLoop",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StoredBranchLoop.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.695,
+      "log": "evidence/release14/module_StoredBranchLoop.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredDKNVBridge",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StoredDKNVBridge.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.722,
+      "log": "evidence/release14/module_StoredDKNVBridge.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredDensityMainBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/StoredDensityMainBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.941,
+      "log": "evidence/release14/module_StoredDensityMainBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredDensitySolverCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/StoredDensitySolverCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.65,
+      "log": "evidence/release14/module_StoredDensitySolverCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredExecutionBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StoredExecutionBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.724,
+      "log": "evidence/release14/module_StoredExecutionBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredRunTrace",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StoredRunTrace.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.503,
+      "log": "evidence/release14/module_StoredRunTrace.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredShoreBitBounds",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/StoredShoreBitBounds.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.542,
+      "log": "evidence/release14/module_StoredShoreBitBounds.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredShoreCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/StoredShoreCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.698,
+      "log": "evidence/release14/module_StoredShoreCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StoredWitnessReconstruction",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "Paper2/StoredWitnessReconstruction.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.606,
+      "log": "evidence/release14/module_StoredWitnessReconstruction.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StrongBranchComplexity",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StrongBranchComplexity.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.524,
+      "log": "evidence/release14/module_StrongBranchComplexity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StrongBranchRAM",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StrongBranchRAM.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.886,
+      "log": "evidence/release14/module_StrongBranchRAM.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_StrongBranchSolver",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/StrongBranchSolver.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.626,
+      "log": "evidence/release14/module_StrongBranchSolver.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_TrimCache",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/TrimCache.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.609,
+      "log": "evidence/release14/module_TrimCache.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_TrimIntermediateBits",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/TrimIntermediateBits.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.513,
+      "log": "evidence/release14/module_TrimIntermediateBits.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_TrimPreprocessingCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/TrimPreprocessingCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.713,
+      "log": "evidence/release14/module_TrimPreprocessingCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_TutteSubdivision",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/TutteSubdivision.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.206,
+      "log": "evidence/release14/module_TutteSubdivision.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_UnitWitness",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/UnitWitness.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.728,
+      "log": "evidence/release14/module_UnitWitness.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_UnitWitnessCost",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/UnitWitnessCost.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.915,
+      "log": "evidence/release14/module_UnitWitnessCost.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_UnreducedParameters",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/UnreducedParameters.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.544,
+      "log": "evidence/release14/module_UnreducedParameters.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WYZBilinear",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WYZBilinear.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.776,
+      "log": "evidence/release14/module_WYZBilinear.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WYZProgress",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WYZProgress.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.823,
+      "log": "evidence/release14/module_WYZProgress.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WYZRunBound",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WYZRunBound.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.831,
+      "log": "evidence/release14/module_WYZRunBound.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WholeClassDomain",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WholeClassDomain.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.831,
+      "log": "evidence/release14/module_WholeClassDomain.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WholeClassEncoding",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WholeClassEncoding.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.487,
+      "log": "evidence/release14/module_WholeClassEncoding.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WholeClassIndex",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WholeClassIndex.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.827,
+      "log": "evidence/release14/module_WholeClassIndex.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WholeClassRadialConstraints",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WholeClassRadialConstraints.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.743,
+      "log": "evidence/release14/module_WholeClassRadialConstraints.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "module_WholeClassResidual",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Paper2/WholeClassResidual.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.811,
+      "log": "evidence/release14/module_WholeClassResidual.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "regression_AcceleratedOutput14Checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/AcceleratedOutput14Checks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.163,
+      "log": "evidence/release14/regression_AcceleratedOutput14Checks.log",
+      "log_sha256": "e9e76a92390023455cc02aee55963f75e3693660a26379ec49365ee1570fae10"
+    },
+    {
+      "label": "regression_MatchingInitialization14Checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/MatchingInitialization14Checks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.911,
+      "log": "evidence/release14/regression_MatchingInitialization14Checks.log",
+      "log_sha256": "e2a0f61bc371bdc602c39d675b5bd99d33351cdf29437bd071ab5d6cd9f7bfc9"
+    },
+    {
+      "label": "regression_OracleReplay14Checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/OracleReplay14Checks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.983,
+      "log": "evidence/release14/regression_OracleReplay14Checks.log",
+      "log_sha256": "fa6e62f66f0599ad73d8b078a6402439a830b571f85813be5875812e958baa6e"
+    },
+    {
+      "label": "signatures",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "StatementAudit.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.555,
+      "log": "evidence/release14/signatures.log",
+      "log_sha256": "4762afb7c66512bf128c62eb46592ba6dd13bdc57ed5012e3fddb59103c897bf"
+    },
+    {
+      "label": "standard_execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "tests/StandardExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.99,
+      "log": "evidence/release14/standard_execution_checks.log",
+      "log_sha256": "10c0f203027855c79f42ac4d57ca801837623419261c42a27dc27d1caef22e5e"
+    },
+    {
+      "label": "stored_witness_execution_checks",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "tests/StoredWitnessExecutionChecks.lean"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.737,
+      "log": "evidence/release14/stored_witness_execution_checks.log",
+      "log_sha256": "1883eae3382025ebd217853d536bdeb464768a8f34b89d66f08fab2aa815e66f"
+    }
+  ]
+}
