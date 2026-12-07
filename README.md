@@ -29,6 +29,22 @@ bash scripts/verify.sh
 The script inventories the public theorem declarations, rebuilds the library, checks each proof module with warnings treated as errors, audits theorem signatures and axioms, and runs the regression checks. It accepts only `propext`, `Classical.choice`, and `Quot.sound` in the reported axiom dependencies. After a successful run, `evidence/release14/receipt.json` contains the command exit codes, source digests and log digests. For version 0.14.0, the expected counts are 218 proof modules and 2,277 public theorems.
 
 
+### Research provenance and acknowledgments
+
+This repository accompanies the author's original mathematical research on strongly polynomial algorithms for modified set-pair density under compact multiplicities.
+
+The formalization was developed under the author's direction, including the establishment of its mathematical scope, specification of verification objectives, determination of the required correspondence between the manuscript and its formal representation, review of verification findings, and resolution of mathematical and implementation issues.
+
+Generative AI tools, including ChatGPT, assisted in translating the mathematical development into Lean, constructing and refining formal proofs, developing verification infrastructure, and preparing technical documentation.
+
+The author independently reproduced the complete primary and companion verification pipelines on Apple Silicon macOS, inspected principal theorem statements and their logical dependencies, and executed regression checks to assess implementation behavior. Both projects were also successfully reproduced through automated Linux verification.
+
+Formal proof checking is performed by Lean using pinned compiler and library versions. Verification receipts, theorem inventories, axiom audits, and regression results are retained as reproducible evidence within the documented scope of the formalization.
+
+The author retains responsibility for the mathematical claims, the fidelity of their formal representation, and the interpretation of the verification results.
+
+Third-party mathematical foundations and software dependencies are documented separately with their corresponding provenance, attribution, and licensing information.
+
 ## Cross-platform reproducibility
 
 The primary formal verification has been reproduced
